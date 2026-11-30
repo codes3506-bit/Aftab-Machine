@@ -7,7 +7,7 @@ import json, os, sys
 from fontTools.ttLib import TTFont
 from fontTools.pens.recordingPen import RecordingPen
 
-TEXT = "DRONE TRG COMPLEX - 44 DIV"
+TEXT = "DRONE SIMULATOR TRG COMPLEX - 44 DIV"
 font = TTFont(os.path.join(os.path.dirname(__file__), '..', 'build', 'cache', 'Arialbd.TTF'))
 gs, cmap = font.getGlyphSet(), font.getBestCmap()
 CAP = getattr(font['OS/2'], 'sCapHeight', 0) or 1466

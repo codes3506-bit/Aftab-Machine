@@ -1,4 +1,4 @@
-// DRONE TRG COMPLEX - 44 DIV : proposal video timeline v4 (30 fps, 0.5 s crossfades, 4K).
+// DRONE SIMULATOR TRG COMPLEX - 44 DIV : proposal video timeline v5 (30 fps, 0.5 s crossfades, 4K, 2 min).
 // Each clip returns the full renderer state for a local time t (seconds). ENU metres; label offsets in px.
 const XF = 0.5;
 const SLOW = 1 / 0.75;                 // interior shots at 0.75x speed
@@ -17,7 +17,7 @@ function kf(keys, t) { if (t <= keys[0][0]) return keys[0][1]; for (let i = 1; i
 // sun position from local solar hour (GR latitude 25.3 N, late November: noon elevation ~ 44 deg)
 function sunAt(hour) { const h = ((hour % 24) + 24) % 24, a = (h - 12) / 12 * Math.PI; const el = Math.asin(Math.sin(25.3 * Math.PI / 180) * Math.sin(-21 * Math.PI / 180) + Math.cos(25.3 * Math.PI / 180) * Math.cos(-21 * Math.PI / 180) * Math.cos(a)) * 180 / Math.PI;
   const az = 180 + Math.atan2(Math.sin(a), Math.cos(a) * Math.sin(25.3 * Math.PI / 180) - Math.tan(-21 * Math.PI / 180) * Math.cos(25.3 * Math.PI / 180)) * 180 / Math.PI; return [az, el]; }
-const CARD = { title: 'PROPOSAL DRONE TRG COMPLEX - 44 DIV', sub: '23 Engineer Battalion Kashmir Sappers' };
+const CARD = { title: 'DRONE SIMULATOR TRG COMPLEX - 44 DIV', sub: 'A PROJECT OF 23 ENGRS BN (<i>KASHMIR SAPPERS</i>)' };
 
 const EMPTY = { pad: 0, land: 0, core: 0, interior: 0, road: 0, finish: -1, hShell: 0, hRoof: 0, hCol: 0, foot: 0, crane: 0, beam: 0, scaf: 0, shutter: 0, plant: 0, chalk: 0 };
 const GR = 'GR 25°19\'47.62"N   62°30\'33.00"E';
@@ -40,14 +40,14 @@ function towerShot(k, dur, title, sub, items) {
 }
 
 const DAY = { sun: [219.9, 32.3] };
-const CON_PH = [[0, 2.8, 'SITE CLEARANCE & SETTING OUT', 'Grubbing and clearance · compound 110 m × 92 m and building lines set out from the GR'],
-                [2.8, 6.6, 'EARTHWORK', 'Cut ≈ 7,500 m³ · fill ≈ 5,000 m³ · compacted in 200 mm layers to 95 % MDD (Modified AASHTO)'],
+const CON_PH = [[0, 2.6, 'SITE CLEARANCE & SETTING OUT', 'Grubbing and clearance · compound 110 m × 92 m and building lines set out from the GR'],
+                [2.6, 6.6, 'EARTHWORK & KACHA TRACK', 'Dirt road / kacha track 410 m × 8 m graded and compacted · cut ≈ 7,500 m³ · fill ≈ 5,000 m³ in 200 mm layers'],
                 [6.6, 9.8, 'FOUNDATIONS & PLINTH', 'PCC 1:4:8 blinding · RCC 4000 psi footings & plinth beam · bitumen + APP membrane, anti-termite (coastal saline zone)'],
-                [9.8, 13.8, 'RCC FRAME', 'Rebar cages lifted by mobile crane · column formwork · RCC 4000 psi columns & ring beams · Grade 60 steel'],
-                [13.8, 17.4, 'MASONRY & ROTOR TOWERS', 'Stone masonry in CM 1:4 from scaffolding · four rotor-tower drums with RCC ring beams'],
-                [17.4, 19.8, 'ROOF SLAB', 'Shuttering and top/bottom rebar mesh · RCC slab poured · insulation + waterproofing'],
-                [19.8, 22.4, 'DRONE CORE, GLASS DOME & ROTOR PODS', 'Steel-framed glass dome · composite arms · motor housings and 11 m propellers lifted into place'],
-                [22.4, 27.5, 'FINISHES, SERVICES & LANDSCAPING', 'Weather-shield paint · tiles & terrazzo · E&M services · roads, lawns and flying field']];
+                [9.8, 13.2, 'RCC FRAME', 'Rebar cages lifted by mobile crane · column formwork · RCC 4000 psi columns & ring beams · Grade 60 steel'],
+                [13.2, 16.4, 'MASONRY & ROTOR TOWERS', 'Stone masonry in CM 1:4 from scaffolding · four rotor-tower drums with RCC ring beams'],
+                [16.4, 18.6, 'ROOF SLAB', 'Shuttering and top/bottom rebar mesh · RCC slab poured · insulation + waterproofing'],
+                [18.6, 23.0, 'DRONE CORE, GLASS DOME & ROTOR PODS', 'Built in place on the roof: dome ribs and glazing rise from the hub, composite arms extend to the towers, motor pods and 11 m propellers fitted'],
+                [23.0, 27.5, 'FINISHES, SERVICES & LANDSCAPING', 'Weather-shield paint · tiles & terrazzo · E&M services · roads, lawns and flying field']];
 const CS = 27.5;
 // time-lapse clock and weather: two nights, a dust storm and a rain shower
 const HOUR = [[0, 8.5], [4.4, 17.3], [5.6, 19.2], [8.4, 28.6], [9.6, 31.0], [18.4, 41.2], [19.6, 43.4], [21.6, 52.4], [22.6, 54.9], [27.75, 61.5]];
@@ -58,18 +58,23 @@ const WET = [[0, 0], [15.6, 0], [16.6, 1], [18.5, 1], [21.0, 0.25], [24, 0]];
 const titleCard = (t, a0) => ({ ban: ramp(t, a0, a0 + 0.8), logo: ramp(t, a0 + 0.4, a0 + 1.6), title: ramp(t, a0 + 1.1, a0 + 2.3), rule: ramp(t, a0 + 1.9, a0 + 2.9), subA: ramp(t, a0 + 2.4, a0 + 3.4), ...CARD });
 
 const CLIPS = [
-  { name: 'title', dur: 6.5, fn: t => ({
-      eye: path([[-1100, -1500, 950], [-980, -1330, 860]], t / 6.5), look: [0, 0, 0], fov: 45, near: 2, build: EMPTY, rpm: 0, shadowR: 200, ao: false, card: titleCard(t, 0.2) }) },
-  { name: 'site_location', dur: 10.0, fn: t => {
-      const u = easeIO(t / 10);
-      const L = [lab('pin', 'Proposed site', 'Drone Trg Complex - 44 Div', [0, 0, 8], 1.0, [90, -90]),
-                 lab('road', 'Existing metalled road', null, [-407, 560, 0], 3.4, [-40, -60]),
-                 lab('appr', 'Proposed approach road', '≈ 410 m to site', [-230, 61, 0.5], 5.4, [-60, 70]),
-                 lab('area', 'Demarcated area', '110 m × 92 m  (≈ 1.01 ha)', [55, 52, 1], 6.6, [110, -70]),
-                 lab('mtn', 'Hill ranges to the north', 'up to ≈ 950 m', [-2500, 14500, 1400], 7.2, [0, -60], { occ: false }),
-                 lab('lvl', 'Ground level 23.8 m', 'Mean slope 2° · relief 5.7 m within 100 m', [55, -40, 1], 7.8, [120, 60])];
-      return { eye: path([[-2600, -9600, 10500], [-1300, -4300, 4200], [-420, -1300, 1050], [-150, -330, 190]], u), look: path([[0, 0, 0], [0, 600, 0], [0, 900, 120], [0, 300, 40]], u), fov: 45, near: t < 6 ? 6 : 0.5,
-               build: { ...EMPTY, road: 1 }, demarc: 1, rpm: 0, shadowR: 160, north: 1, hdr: hdr('SITE LOCATION', GR, t), labels: labels(L, t, 10) }; } },
+  { name: 'title', dur: 6.0, fn: t => ({
+      eye: path([[-1100, -1500, 950], [-980, -1330, 860]], t / 6.0), look: [0, 0, 0], fov: 45, near: 2, build: EMPTY, rpm: 0, shadowR: 200, ao: false, card: titleCard(t, 0.2) }) },
+  { name: 'site_location', dur: 14.0, fn: t => {
+      // plan view (north up) of the whole route, then down the dirt road / kacha track to the site
+      const D = 14, u1 = easeIO(clamp(t / 5.2)), u2 = easeIO(clamp((t - 5.2) / (D - 5.2)));
+      const eye = t < 5.2 ? path([[-230, -260, 1900], [-215, -150, 1150]], u1) : path([[-215, -150, 1150], [-330, -40, 260], [-180, 10, 95], [-70, -60, 70], [-60, -120, 75]], u2);
+      const look = t < 5.2 ? path([[-215, 60, 0], [-205, 50, 0]], u1) : path([[-205, 50, 0], [-250, 60, 0], [-60, 55, 2], [0, 10, 3], [0, 4, 4]], u2);
+      const ch = [[0, -410, 61], [100, -310, 61], [200, -210, 61], [300, -110, 61], [400, -10.4, 60.3]];
+      const L = [lab('jn', 'Existing track', 'junction  ·  CH 0+000', [-410, 61, 0.5], 0.6, [-90, -80]),
+                 lab('kt', 'Dirt road / Kacha track', '≈ 410 m long  ·  8 m wide  ·  compacted earth', [-235, 61, 0.5], 1.1, [0, 110]),
+                 lab('pin', 'Proposed site', 'Drone Simulator Trg Complex - 44 Div', [0, 0, 8], 1.6, [110, -90]),
+                 lab('area', 'Demarcated area', '110 m × 92 m  (≈ 1.01 ha)', [55, -40, 1], 2.2, [120, 60]),
+                 lab('mtn', 'Hill ranges to the north', 'up to ≈ 950 m', [-2500, 14500, 1400], 2.8, [0, -60], { occ: false }),
+                 ...ch.slice(1, 4).map(([c, x, y], i) => lab('ch' + c, 'CH 0+' + String(c).padStart(3, '0'), null, [x, y + 6, 6.5], 6.4 + i * 0.5, [0, -60])),
+                 lab('lvl', 'Ground level 23.8 m', 'Mean slope 2°  ·  relief 5.7 m within 100 m', [40, 30, 1], 10.2, [130, -40])];
+      return { eye, look, fov: 45, near: t < 7 ? 4 : 0.5, build: { ...EMPTY, road: 1 }, demarc: 1, route: Math.max(1.6, Math.min(14, eye[2] / 110)), rpm: 0, shadowR: t < 7 ? 260 : 160, shadowAt: t < 7 ? [-200, 50, 0] : [-40, 40, 0], north: 1,
+               hdr: hdr('SITE LOCATION & APPROACH', GR, t), labels: labels(L, t, D).map(l => (l.id.startsWith('ch') || l.id === 'lvl') && t > 12.8 ? { ...l, a: l.a * (1 - ramp(t, 12.8, 13.4)) } : l) }; } },
   { name: 'construction', dur: 28.0, fn: t => {
       const s = clamp(t - 0.25, 0, CS);
       let pi = CON_PH.findIndex(p => s < p[1]); if (pi < 0) pi = CON_PH.length - 1;
@@ -80,33 +85,33 @@ const CLIPS = [
                   hShell: s < Q(2) - 0.4 ? 0 : s < P(4) ? lerp(0.01, 0.3, ramp(s, Q(2) - 0.4, Q(2) + 0.8)) : lerp(0.3, 7.6, ramp(s, P(4), Q(4))),
                   hCol: s > P(3) ? lerp(0.3, 7.45, ramp(s, P(3) + 0.6, Q(3) - 0.6)) : 0, beam: ramp(s, Q(3) - 0.8, Q(3)),
                   scaf: s < P(7) ? ramp(s, P(4) - 0.2, P(4) + 0.6) : 1 - ramp(s, P(7), P(7) + 0.7), shutter: s > P(5) && s < Q(5) ? (s > P(5) + 0.5 ? 1 : 0.2) : 0,
-                  hRoof: lerp(5.3, 6.75, ramp(s, P(5) + 0.4, Q(5))), core: ramp(s, P(6) + 0.3, Q(6)), finish: lerp(-0.5, 12, ramp(s, P(7) + 0.2, P(7) + 3.0)),
-                  land: ramp(s, P(7) + 0.5, Q(7) - 0.6), interior: s > P(7) ? 1 : 0, road: s > P(7) + 0.4 ? 1 : 0 };
+                  hRoof: lerp(5.3, 6.75, ramp(s, P(5) + 0.4, Q(5))), core: ramp(s, P(6) + 0.2, Q(6) - 0.15), finish: lerp(-0.5, 12, ramp(s, P(7) + 0.2, P(7) + 3.0)),
+                  land: ramp(s, P(7) + 0.5, Q(7) - 0.6), interior: s > P(7) ? 1 : 0, road: s > P(1) + 1.6 ? 1 : 0 };
       const u = easeIO(t / 28);
       const hour = kf(HOUR, t), sun = sunAt(hour);
       return { eye: orbitPt(lerp(96, 66, u), lerp(52, 26, u), lerp(-150, -38, u)), look: [0, lerp(-4, 4, u), 3], fov: 44, build: b, site: { s, ph: pi, u: pu },
                demarc: s < P(1) + 0.4 ? 1 : 0, dust: s > P(1) && s < Q(1) ? 1 : 0, rpm: lerp(0, 80, ramp(s, P(7), P(7) + 1.5)), shadowR: 105, shadowAt: [0, 0, 0],
                env: { sun, moon: [150, 48], cloud: kf(CLOUD, t), dust: kf(DUST, t), rain: kf(RAIN, t), wet: kf(WET, t), skySpeed: 7, wind: 1.4, windows: s > P(7) ? 1 : 0 },
                hdr: hdr('CONSTRUCTION SEQUENCE', 'Time-lapse  ·  day and night, all weather', t),
-               prog: { month: clamp(s / CS) * 12 * 0.999, phase: pi, a: ramp(t, 0.3, 0.9) },
+               prog: { month: clamp(s / CS) * 6 * 0.999, phase: pi, a: ramp(t, 0.3, 0.9) },
                cap: { n: String(pi + 1), h: p[2], d: p[3], a: capA } }; } },
-  { name: 'night_reveal', dur: 10.0, fn: t => {
-      const u = easeIO(t / 10);
+  { name: 'night_reveal', dur: 8.0, fn: t => {
+      const u = easeIO(t / 8);
       return { eye: path([[34, 74, 5.5], [10, 72, 9], [-26, 64, 13], [-54, 40, 16]], u), look: path([[4, 6, 6], [0, 4, 6.5], [-2, 2, 6.5], [-4, 0, 6]], u), fov: 42, shadowR: 90, shadowAt: [0, 0, 0],
                env: { sun: [250, -32], moon: [215, 24], cloud: 0.12, skySpeed: 0.4, exposure: 1.05 }, rpm: 60,
                hdr: hdr('NIGHT VIEW', 'Under moonlight  ·  facade and site lighting', t) }; } },
-  { name: 'scope_of_work', dur: 8.0, fn: t => {
-      const u = easeIO(t / 8);
+  { name: 'scope_of_work', dur: 7.0, fn: t => {
+      const u = easeIO(t / 7);
       const rows = [['MAIN BUILDING', null], ['Covered area (incl. rotor towers)', '932 m²'], ['Lecture hall — 100 seats, stage', '302 m²'],
                     ['Simulator complex — 8 stations', '279 m²'], ['Foyer & reception', '158 m²'], ['Office (NE tower)', '≈ 22 m²'],
                     ['Community washrooms × 3 (NW tower)', '≈ 22 m²'], ['Drone & equipment store (SE tower)', '≈ 22 m²'],
                     ['Battery charging & maint room (SW tower)', '≈ 22 m²'], ['Glass dome (steel frame) over drone core', 'Ø 9.2 m'], ['SITE', null], ['Demarcated plot', '110 × 92 m · 1.01 ha'],
                     ['Drone flying field — 2 pads, 4 race gates', '25 × 56 m'], ['GCS vehicle bay · comms mast 18 m', '—'],
-                    ['Parking', '6 bays'], ['Boundary wall with main gate', '404 m'], ['Approach road (8 m wide)', '410 m']];
+                    ['Parking', '6 bays'], ['Boundary wall with main gate', '404 m'], ['Approach dirt road / kacha track', '410 m × 8 m']];
       const th = lerp(-125, -85, u) * Math.PI / 180, c = orbitPt(lerp(84, 74, u), lerp(32, 26, u), th * 180 / Math.PI);
       const rx = -Math.sin(th) * 17, ry = Math.cos(th) * 17;
       return { eye: [c[0] + rx, c[1] + ry, c[2]], look: [rx, ry, 4], fov: 42, shadowR: 90, env: { sun: [205, 40] },
-               hdr: hdr('SCOPE OF WORK', 'Drone Trg Complex - 44 Div', t), scope: { rows, a: ramp(t, 0.3, 1.0), rowsA: ramp(t, 0.6, 4.2) } }; } },
+               hdr: hdr('SCOPE OF WORK', 'Drone Simulator Trg Complex - 44 Div', t), scope: { rows, a: ramp(t, 0.3, 1.0), rowsA: ramp(t, 0.6, 4.2) } }; } },
   { name: 'fly_exterior', dur: 8.0, fn: t => {
       const u = easeIO(t / 8);
       const L = [lab('ne', 'Office', null, [16.42, 10.42, 10.6], 0.6, [110, -60], { occ: false }), lab('nw', 'Community washrooms × 3', null, [-16.42, 10.42, 9.6], 1.0, [-110, -60]),
@@ -121,14 +126,14 @@ const CLIPS = [
                  lab('sock', 'Windsock', null, [51.3, 17.5, 5.9], 2.4, [90, -50]), lab('mast', 'Comms mast 18 m', null, [48, 40, 17.5], 2.8, [100, 40])];
       return { eye: path([[66, -54, 11], [65, -16, 10], [60, 16, 13]], u), look: path([[38, -26, 1], [37, -6, 2], [34, 6, 4]], u), fov: 52, shadowR: 60,
                hdr: hdr('FLY-THROUGH', 'Drone flying field', t), labels: labels(L, t, 5) }; } },
-  { name: 'fly_cutaway', dur: 6.0, fn: t => {
-      const u = easeIO(t / 6), o = { occ: false };
+  { name: 'fly_cutaway', dur: 5.0, fn: t => {
+      const u = easeIO(t / 5), o = { occ: false };
       const L = [lab('lh', 'Lecture hall', '100 students', [-9, 0, 2], 0.5, [0, -60], o), lab('sc', 'Simulator complex', '8 pilot stations', [11, 0, 2], 0.8, [0, -60], o),
                  lab('fy', 'Foyer & reception', null, [0.5, 4, 1.5], 1.1, [0, 70], o), lab('ne2', 'Office', null, [16.42, 10.42, 1.5], 1.4, [70, -40], o),
                  lab('nw2', 'Washrooms × 3', null, [-16.42, 10.42, 1.5], 1.6, [-70, -40], o), lab('se2', 'Store', null, [16.42, -10.42, 1.5], 1.8, [70, 40], o),
                  lab('sw2', 'Battery room', null, [-16.42, -10.42, 1.5], 2.0, [-70, 40], o)];
       return { eye: orbitPt(lerp(40, 34, u), lerp(46, 40, u), lerp(-112, -72, u)), look: [0, 0, 0], fov: 44, noRoof: 1, interior: 1, shadowR: 45, env: { sun: [200, 52] },
-               hdr: hdr('LAYOUT', 'Roof removed', t), labels: labels(L, t, 6) }; } },
+               hdr: hdr('LAYOUT', 'Roof removed', t), labels: labels(L, t, 5) }; } },
   { name: 'foyer', dur: 3.5 * SLOW, fn: t => {
       const D = 3.5 * SLOW, u = easeIO(t / D);
       const L = [lab('rec', 'Reception', null, [0.5, 1.6, 1.2], 0.5, [-80, -60]), lab('dq', 'Display quadcopter', null, [0.5, 6.8, 1.6], 0.9, [110, -50]),
@@ -157,11 +162,11 @@ const CLIPS = [
                  lab('av', 'AV control desk', null, [-4.0, 8.6, 1.3], 0.5, [70, 60]), lab('ent2', 'Entry from foyer', null, [-3.1, 5.2, 2.6], 0.5, [-80, -50]),
                  lab('led', 'LED ceiling lighting', null, [-11.0, -6.0, 5.32], 0.5, [0, 60])];
       return { eye, look, fov: 74, interior: 1, shadowR: 30, shadowAt: [-9, 0, 2], hdr: hdr('MAIN LECTURE HALL', '100 students  ·  360° view', t), labels: labels(L, t, D) }; } },
-  { name: 'dusk_closing', dur: 11.0, fn: t => {
-      const u = easeIO(t / 11), el = lerp(5, -9, clamp(t / 7.5));
+  { name: 'dusk_closing', dur: 9.0, fn: t => {
+      const u = easeIO(t / 9), el = lerp(5, -9, clamp(t / 5.5));
       return { eye: path([[-46, 70, 6], [-10, 86, 12], [30, 104, 24], [70, 150, 48]], u), look: path([[-4, 10, 6], [0, 8, 7], [0, 4, 7], [0, 0, 6]], u), fov: 44, shadowR: 110, shadowAt: [0, 0, 0],
                env: { sun: [252, el], moon: [120, 30], cloud: 0.3, skySpeed: 1.2 }, rpm: 70, ao: t < 6.8,
-               card: t > 6.0 ? Object.assign(titleCard(t, 6.0), { tint: ramp(t, 6.0, 7.2) }) : null }; } },
+               card: t > 4.6 ? Object.assign(titleCard(t, 4.6), { tint: ramp(t, 4.6, 5.8) }) : null }; } },
 ];
 // tower rooms (6 s at 0.75x = 8 s each), fixture labels: [id, title, sub, angle from outward axis, distance from centre, z, t0, offset]
 const TD_ = 7.0;
@@ -187,6 +192,12 @@ const towerClips = {
     ['b7', 'Ventilation louver', null, 0, 3.15, 2.85, 5.0, [60, -30]]]),
 };
 for (const c of CLIPS) if (towerClips[c.name]) { c.dur = TD_; c.fn = towerClips[c.name]; }
+
+// v5: interiors are reused from the v4 4K render (frames dir, first frame, frame count)
+const V4 = '../proposal4/frames/';
+const REUSE = { foyer: ['08', 0, 140], simulator: ['09', 0, 160], tower_office: ['10', 30, 150], tower_store: ['11', 30, 150],
+                tower_washrooms: ['12', 30, 150], tower_battery: ['13', 30, 150], hall_360: ['14', 0, 150] };
+for (const c of CLIPS) if (REUSE[c.name]) { const [d, f0, n] = REUSE[c.name]; c.reuse = { dir: V4 + d, f0, n }; c.dur = n / 30; }
 // order: interiors flow foyer -> simulator -> office (NE) -> store (SE) -> washrooms (NW) -> battery (SW) -> lecture hall
 const total = CLIPS.reduce((a, c) => a + c.dur, 0) - XF * (CLIPS.length - 1);
 module.exports = { CLIPS, XF, total };

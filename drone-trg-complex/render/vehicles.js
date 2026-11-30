@@ -8,8 +8,28 @@ const V = {};
 const cache = {};
 function M(hex, o) {
   const k = hex + JSON.stringify(o || {});
-  if (!cache[k]) cache[k] = new THREE.MeshStandardMaterial(Object.assign({ color: new THREE.Color(hex).convertSRGBToLinear(), roughness: 0.55, metalness: 0.05, envMapIntensity: 0.7 }, o || {}));
+  if (!cache[k]) { const oo = Object.assign({}, o || {}), clean = oo.clean; delete oo.clean;
+    const m = cache[k] = new THREE.MeshStandardMaterial(Object.assign({ color: new THREE.Color(hex).convertSRGBToLinear(), roughness: 0.55, metalness: 0.05, envMapIntensity: 0.7 }, oo));
+    if (!(clean || oo.transparent || oo.emissive)) weather(m); }
   return cache[k];
+}
+// field weathering for plant and vehicles: desert dust settling in blotches, streaks and on lower panels (world-space noise, no UVs)
+function weather(m) {
+  m.onBeforeCompile = sh => {
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWW; varying vec3 vWN;').replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvWW = (modelMatrix * vec4(transformed, 1.0)).xyz; vWN = normalize(mat3(modelMatrix) * objectNormal);');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
+      varying vec3 vWW; varying vec3 vWN;
+      float wh(vec3 p){ p = fract(p * 0.3183099 + 0.1); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+      float wn(vec3 x){ vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 * f);
+        return mix(mix(mix(wh(i), wh(i + vec3(1,0,0)), f.x), mix(wh(i + vec3(0,1,0)), wh(i + vec3(1,1,0)), f.x), f.y), mix(mix(wh(i + vec3(0,0,1)), wh(i + vec3(1,0,1)), f.x), mix(wh(i + vec3(0,1,1)), wh(i + vec3(1,1,1)), f.x), f.y), f.z); }`)
+      .replace('#include <color_fragment>', `#include <color_fragment>
+      { float n = wn(vWW * 2.2) * 0.6 + wn(vWW * 7.0) * 0.4, streak = wn(vec3(vWW.x * 9.0, vWW.y * 0.8, vWW.z * 9.0));
+        float up = clamp(vWN.y, 0.0, 1.0), d = clamp(0.10 + 0.30 * smoothstep(0.45, 0.85, n) + 0.22 * up * n + 0.12 * smoothstep(0.6, 0.9, streak) * (1.0 - up), 0.0, 0.62);
+        vec3 dust = vec3(0.62, 0.53, 0.40); float l = dot(diffuseColor.rgb, vec3(0.3, 0.59, 0.11));
+        diffuseColor.rgb = mix(mix(diffuseColor.rgb, vec3(l), 0.08), dust * (0.45 + l), d * 0.5) * (0.88 + 0.12 * n); }`)
+      .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\n roughnessFactor = min(1.0, roughnessFactor + 0.25 * smoothstep(0.4, 0.8, wn(vWW * 2.2)));');
+  };
+  m.customProgramCacheKey = () => 'weather';
 }
 const MAT = {
   cat: () => M(0xf3b51a, { roughness: 0.42, envMapIntensity: 0.9 }), yel: () => M(0xf0b414, { roughness: 0.45, envMapIntensity: 0.9 }),
@@ -128,36 +148,59 @@ function stripes(w, h, nStripe = 4) {     // red / white chevron safety panel te
   const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return new THREE.MeshStandardMaterial({ map: t, roughness: 0.5 });
 }
 
-/* ---------- people ---------- */
-const skin = () => M(0x8a5a3c, { roughness: 0.7 });
+/* ---------- people: anatomically proportioned (1.74 m), capsule limbs, jointed hips/knees/shoulders/elbows ---------- */
+const skin = () => M(0x8d5e44, { roughness: 0.62, clean: true });
+let pSeed = 7; const pr = () => (pSeed = (pSeed * 16807) % 2147483647) / 2147483647;
+function cap(r, len, mat, x, y, z, parent) { const g = new THREE.CapsuleGeometry(r, Math.max(0.001, len - 2 * r), 6, 12); g.rotateX(Math.PI / 2); return mesh(g, mat, x, y, z, parent); }
 function person(o) {          // o: {uniform:'worker'|'soldier', seated, rifle}
   const g = new THREE.Group(), sol = o.uniform === 'soldier';
-  const cloth = sol ? M(0x5f6440, { roughness: 0.95 }) : M(0x4a5d78, { roughness: 0.9 }), vest = sol ? M(0x4c5233, { roughness: 0.9 }) : M(0xff7a12, { roughness: 0.6, emissive: 0x401800, emissiveIntensity: 0.2 });
-  const hat = sol ? M(0x50553a, { roughness: 0.85 }) : M(0xffffff, { roughness: 0.35 }), boot = M(0x2a2018, { roughness: 0.8 });
-  const hip = new THREE.Group(); hip.position.z = o.seated ? 0.48 : 0.92; g.add(hip);
+  const shirtC = sol ? 0x5b6040 : [0x7d8a96, 0x8a7a62, 0x5f6f7f, 0x9a9384, 0x6d665a][Math.floor(pr() * 5)];
+  const trouC = sol ? 0x565b3c : [0x3d4250, 0x4a4438, 0x56524a][Math.floor(pr() * 3)];
+  const shirt = M(shirtC, { roughness: 0.95 }), trou = M(trouC, { roughness: 0.95 });
+  const vest = sol ? M(0x4c5233, { roughness: 0.9 }) : M(pr() < 0.6 ? 0xf27a1a : 0xc6e01e, { roughness: 0.65, emissive: 0x201000, emissiveIntensity: 0.15 });
+  const refl = M(0xdedcd4, { roughness: 0.25, metalness: 0.3 }), boot = M(0x2b2219, { roughness: 0.75 }), hair = M(0x17120e, { roughness: 0.8, clean: true });
+  const hatC = sol ? 0x50553a : [0xf2f2ee, 0xf4c21c, 0xf2f2ee][Math.floor(pr() * 3)], hat = M(hatC, { roughness: 0.35 });
+  const H = o.seated ? 0.5 : 0.94;
+  const hip = new THREE.Group(); hip.position.z = H; g.add(hip);
+  cap(0.15, 0.3, trou, 0, 0, 0.02, hip).scale.set(0.72, 1.12, 0.6);                    // pelvis
   const legs = [];
   for (const s of [-1, 1]) {
-    const L = new THREE.Group(); L.position.set(0, s * 0.1, 0); hip.add(L);
-    rbox(0.16, 0.15, 0.46, 0.05, cloth, 0, 0, -0.23, L); const kn = new THREE.Group(); kn.position.z = -0.46; L.add(kn);
-    rbox(0.14, 0.13, 0.44, 0.05, cloth, 0, 0, -0.22, kn); rbox(0.26, 0.12, 0.1, 0.03, boot, 0.05, 0, -0.46, kn);
+    const L = new THREE.Group(); L.position.set(0, s * 0.095, -0.02); hip.add(L);
+    cap(0.074, 0.46, trou, 0, 0, -0.22, L);                                              // thigh
+    const kn = new THREE.Group(); kn.position.z = -0.44; L.add(kn);
+    cap(0.058, 0.44, trou, 0, 0, -0.2, kn);                                              // shin
+    const ft = rbox(0.27, 0.11, 0.1, 0.035, boot, 0.05, 0, -0.43, kn);                   // boot
     if (o.seated) { L.rotation.y = -Math.PI / 2; kn.rotation.y = Math.PI / 2; }
     legs.push({ L, kn });
   }
-  const torso = new THREE.Group(); hip.add(torso);
-  rbox(0.24, 0.38, 0.56, 0.08, cloth, 0, 0, 0.3, torso); rbox(0.27, 0.41, 0.4, 0.07, vest, 0, 0, 0.33, torso);
-  if (!sol) for (const z of [0.25, 0.4]) rbox(0.275, 0.415, 0.04, 0.01, M(0xd8d8d0, { roughness: 0.2, metalness: 0.3, emissive: 0x666660, emissiveIntensity: 0.3 }), 0, 0, z, torso);
-  mesh(new THREE.SphereGeometry(0.105, 16, 12), skin(), 0.02, 0, 0.72, torso);
-  if (sol) { const h = mesh(new THREE.SphereGeometry(0.135, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), hat, 0.0, 0, 0.75, torso); h.rotation.x = Math.PI / 2; h.scale.set(1, 0.8, 1); }
-  else { const h = mesh(new THREE.SphereGeometry(0.13, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), hat, 0.01, 0, 0.77, torso); h.rotation.x = Math.PI / 2; cylZ(0.17, 0.015, hat, 0.03, 0, 0.775, torso, 18); }
+  const torso = new THREE.Group(); torso.position.z = 0.06; hip.add(torso);
+  const chestG = new THREE.CylinderGeometry(0.205, 0.165, 0.5, 20); chestG.rotateX(Math.PI / 2); const chest = mesh(chestG, shirt, 0, 0, 0.27, torso); chest.scale.set(0.6, 1, 1);
+  const shG = new THREE.SphereGeometry(0.2, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2); shG.rotateX(Math.PI / 2); const sh = mesh(shG, shirt, 0, 0, 0.5, torso); sh.scale.set(0.6, 1.02, 0.35);
+  if (!sol || o.vest !== false) { const vG = new THREE.CylinderGeometry(0.215, 0.18, 0.4, 20, 1, true); vG.rotateX(Math.PI / 2); const v = mesh(vG, vest, 0, 0, 0.3, torso); v.scale.set(0.64, 1.02, 1); v.material = vest; vest.side = THREE.DoubleSide;
+    if (!sol) for (const z of [0.2, 0.34]) { const bG = new THREE.CylinderGeometry(0.217, 0.2, 0.035, 20, 1, true); bG.rotateX(Math.PI / 2); const bnd = mesh(bG, refl, 0, 0, z, torso); bnd.scale.set(0.645, 1.03, 1); refl.side = THREE.DoubleSide; } }
+  cylZ(0.052, 0.1, skin(), 0.0, 0, 0.56, torso, 10);                                    // neck
+  const head = new THREE.Group(); head.position.z = 0.69; torso.add(head);
+  const hd = mesh(new THREE.SphereGeometry(0.1, 20, 16), skin(), 0, 0, 0, head); hd.scale.set(1.05, 0.86, 1.16);
+  mesh(new THREE.SphereGeometry(0.034, 8, 6), skin(), 0.095, 0, -0.02, head);           // nose
+  for (const s of [-1, 1]) mesh(new THREE.SphereGeometry(0.022, 8, 6), skin(), 0.0, s * 0.088, 0.0, head);  // ears
+  if (sol) { const hG = new THREE.SphereGeometry(0.128, 20, 10, 0, Math.PI * 2, 0, Math.PI * 0.55); hG.rotateX(Math.PI / 2); const h = mesh(hG, hat, -0.005, 0, 0.03, head); h.scale.set(1.08, 0.98, 0.95); }
+  else { const hG = new THREE.SphereGeometry(0.122, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2); hG.rotateX(Math.PI / 2); const h = mesh(hG, hat, 0, 0, 0.035, head); h.scale.set(1.08, 0.98, 0.9);
+    const br = cylZ(0.145, 0.012, hat, 0.035, 0, 0.04, head, 24); br.scale.set(1.12, 0.92, 1); const ridge = rbox(0.24, 0.03, 0.03, 0.01, hat, 0, 0, 0.14, head); }
+  mesh(new THREE.SphereGeometry(0.098, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), hair, -0.012, 0, 0.0, head).rotation.x = Math.PI / 2;
   const arms = [];
-  for (const s of [-1, 1]) { const A = new THREE.Group(); A.position.set(0, s * 0.23, 0.55); torso.add(A); rbox(0.11, 0.11, 0.3, 0.04, cloth, 0, 0, -0.15, A); const el = new THREE.Group(); el.position.z = -0.3; A.add(el); rbox(0.1, 0.1, 0.28, 0.04, cloth, 0, 0, -0.14, el); mesh(new THREE.SphereGeometry(0.05, 8, 6), skin(), 0, 0, -0.3, el); arms.push({ A, el }); }
-  if (o.rifle) { const r = new THREE.Group(); r.position.set(0.22, 0, 0.32); r.rotation.y = -1.1; torso.add(r); rbox(0.75, 0.05, 0.08, 0.01, M(0x1b1b1b, { roughness: 0.5, metalness: 0.4 }), 0, 0, 0, r); rbox(0.1, 0.05, 0.18, 0.01, M(0x1b1b1b), 0.05, 0, -0.1, r);
+  for (const s of [-1, 1]) { const A = new THREE.Group(); A.position.set(0, s * 0.215, 0.49); torso.add(A);
+    cap(0.05, 0.3, shirt, 0, 0, -0.14, A); const el = new THREE.Group(); el.position.z = -0.29; A.add(el);
+    cap(0.042, 0.27, sol ? shirt : skin(), 0, 0, -0.12, el); const hand = mesh(new THREE.SphereGeometry(0.046, 10, 8), skin(), 0.01, 0, -0.27, el); hand.scale.set(0.8, 0.55, 1.2);
+    A.rotation.x = s * 0.06; arms.push({ A, el }); }
+  if (o.rifle) { const r = new THREE.Group(); r.position.set(0.24, 0, 0.3); r.rotation.y = -1.1; torso.add(r); rbox(0.75, 0.05, 0.08, 0.01, M(0x1b1b1b, { roughness: 0.5, metalness: 0.4 }), 0, 0, 0, r); rbox(0.1, 0.05, 0.18, 0.01, M(0x1b1b1b), 0.05, 0, -0.1, r);
     arms[0].A.rotation.y = -0.9; arms[0].el.rotation.y = -0.8; arms[1].A.rotation.y = -0.6; arms[1].el.rotation.y = -1.2; }
   if (o.seated) { arms.forEach(a => { if (!o.rifle) { a.A.rotation.y = -0.4; a.el.rotation.y = -0.9; } }); }
   g.traverse(m => { if (m.isMesh) m.castShadow = true; });
-  return { g, walk(ph, amp = 1) { if (o.seated) return; legs.forEach((l, i) => { const s = Math.sin(ph + i * Math.PI) * 0.45 * amp; l.L.rotation.y = s; l.kn.rotation.y = Math.max(0, -s) * 1.1; });
-    if (!o.rifle) arms.forEach((a, i) => { a.A.rotation.y = -Math.sin(ph + i * Math.PI) * 0.4 * amp; a.el.rotation.y = -0.25; }); hip.position.z = 0.92 + Math.abs(Math.sin(ph)) * 0.025 * amp; },
-    work(ph) { arms.forEach((a, i) => { a.A.rotation.y = -1.0 - Math.sin(ph * 2 + i) * 0.35; a.el.rotation.y = -0.6; }); torso.rotation.y = 0.35 + Math.sin(ph * 2) * 0.12; } };
+  return { g, walk(ph, amp = 1) { if (o.seated) return; legs.forEach((l, i) => { const s = Math.sin(ph + i * Math.PI); l.L.rotation.y = s * 0.42 * amp; l.kn.rotation.y = Math.max(0, Math.sin(ph + i * Math.PI - 0.9)) * 0.75 * amp; });
+    if (!o.rifle) arms.forEach((a, i) => { a.A.rotation.y = -Math.sin(ph + i * Math.PI) * 0.32 * amp; a.el.rotation.y = -0.18 - Math.max(0, -Math.sin(ph + i * Math.PI)) * 0.25; });
+    hip.position.z = H + Math.abs(Math.cos(ph)) * 0.02 * amp - 0.01; torso.rotation.z = Math.sin(ph) * 0.05 * amp; torso.rotation.y = 0.04; },
+    work(ph) { legs.forEach((l, i) => { l.L.rotation.y = 0.25 + i * 0.1; l.kn.rotation.y = 0.45; }); hip.position.z = H - 0.06;
+      arms.forEach((a, i) => { a.A.rotation.y = -1.05 - Math.sin(ph * 2 + i * 0.6) * 0.4; a.el.rotation.y = -0.55 - Math.sin(ph * 2 + i) * 0.2; }); torso.rotation.y = 0.45 + Math.sin(ph * 2) * 0.12; } };
 }
 V.person = person;
 

@@ -176,7 +176,7 @@ def build_shell(root):
     band = add(shell, node('Title_Band'))
     band['parts'].append(prism([[12.6, 4.45], [-12.6, 4.45], [-12.6, 6.45], [12.6, 6.45]], D, 0.08, 'Title_Band', ax='y'))
     title = add(shell, node('Title_DRONE_TRG_COMPLEX_44_DIV'))
-    title['parts'] = title_parts('DRONE TRG COMPLEX - 44 DIV', D + 0.08, 0.16, 4.62, 6.28, 23.6)
+    title['parts'] = title_parts('DRONE SIMULATOR TRG COMPLEX - 44 DIV', D + 0.08, 0.16, 4.62, 6.28, 23.6)
     # entrance canopy, columns and steps
     ent = add(shell, node('Entrance'))
     ep = ent['parts']
@@ -738,7 +738,7 @@ def build_site(root, height_fn):
     fl = add(site, node('Flag'))
     fl['parts'] += [cyl(0, 31.5, 0.06, 0.55, 0.5, 'Concrete', 20), cyl(0, 31.5, 0.56, 0.08, 11.5, 'Aluminium', 12),
                     lathe(0, 31.5, 12.06, [[0, 0.14], [0.12, 0.14], [0.22, 0]], 'Aluminium', 12)]
-    fl['parts'] += flag_parts(0.09, 31.5, 9.4, 3.6, 2.4)
+    fl['parts'] += flag_parts(0.09, 31.5, 11.94, 3.6, 2.4)
     # parking (west) with vehicles
     park = add(site, node('Parking'))
     park['parts'].append(prism([[-50, -6], [-28, -6], [-28, 21], [-50, 21]], 0, 0.03, 'Asphalt'))

@@ -19,6 +19,7 @@ const alive = pid => { try { process.kill(pid, 0); return true; } catch (e) { re
 function claim() {
   for (const ci of ORDER) {
     const n = Math.round(CLIPS[ci].dur * FPS); fs.mkdirSync(dirOf(ci), { recursive: true });
+    if (CLIPS[ci].reuse) continue;
     for (let c0 = 0; c0 < n; c0 += CH) {
       const c1 = Math.min(n, c0 + CH); let todo = false;
       for (let f = c0; f < c1; f++) if (!fs.existsSync(frameFile(ci, f))) { todo = true; break; }
@@ -35,7 +36,7 @@ function claim() {
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: SS });
   p.on('pageerror', e => console.error('pageerror', e.message));
-  await p.goto(`http://localhost:${PORT}/render/proposal.html?ss=${SS}`);
+  await p.goto(`http://localhost:${PORT}/render/proposal.html?ss=${SS}${process.env.QS || ''}`);
   await p.waitForFunction('window.R && window.R.ready', null, { timeout: 240000 });
   let done = 0, job;
   while (done < MAX && (job = claim())) {
