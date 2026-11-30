@@ -132,7 +132,7 @@ const CLIPS = [
                  lab('fy', 'Foyer & reception', null, [0.5, 4, 1.5], 1.1, [0, 70], o), lab('ne2', 'Office', null, [16.42, 10.42, 1.5], 1.4, [70, -40], o),
                  lab('nw2', 'Washrooms × 3', null, [-16.42, 10.42, 1.5], 1.6, [-70, -40], o), lab('se2', 'Store', null, [16.42, -10.42, 1.5], 1.8, [70, 40], o),
                  lab('sw2', 'Battery room', null, [-16.42, -10.42, 1.5], 2.0, [-70, 40], o)];
-      return { eye: orbitPt(lerp(40, 34, u), lerp(46, 40, u), lerp(-112, -72, u)), look: [0, 0, 0], fov: 44, noRoof: 1, interior: 1, shadowR: 45, env: { sun: [200, 52] },
+      return { eye: orbitPt(lerp(40, 34, u), lerp(46, 40, u), lerp(-112, -72, u)), look: [0, 0, 0], fov: 44, near: 4, far: 6000, noRoof: 1, interior: 1, shadowR: 45, env: { sun: [200, 52] },
                hdr: hdr('LAYOUT', 'Roof removed', t), labels: labels(L, t, 5) }; } },
   { name: 'foyer', dur: 3.5 * SLOW, fn: t => {
       const D = 3.5 * SLOW, u = easeIO(t / D);
@@ -195,7 +195,7 @@ for (const c of CLIPS) if (towerClips[c.name]) { c.dur = TD_; c.fn = towerClips[
 
 // v5: interiors are reused from the v4 4K render (frames dir, first frame, frame count)
 const V4 = '../proposal4/frames/';
-const REUSE = { foyer: ['08', 0, 140], simulator: ['09', 0, 160], tower_office: ['10', 30, 150], tower_store: ['11', 30, 150],
+const REUSE = { simulator: ['09', 0, 160], tower_office: ['10', 30, 150], tower_store: ['11', 30, 150],
                 tower_washrooms: ['12', 30, 150], tower_battery: ['13', 30, 150], hall_360: ['14', 0, 146] };
 for (const c of CLIPS) if (REUSE[c.name]) { const [d, f0, n] = REUSE[c.name]; c.reuse = { dir: V4 + d, f0, n }; c.dur = n / 30; }
 // order: interiors flow foyer -> simulator -> office (NE) -> store (SE) -> washrooms (NW) -> battery (SW) -> lecture hall
