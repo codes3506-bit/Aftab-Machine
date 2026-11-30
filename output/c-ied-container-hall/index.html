@@ -1,0 +1,740 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"></head><body>
+<title>C-IED Container Hall</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: drawing-sheet page. 3D viewer on top, then the plan to scale, then the build schedule in columns */
+:root{
+  --bg:#ece7d8; --panel:#f8f5ec; --ink:#23251c; --muted:#5d5f4e; --line:#cdc4aa;
+  --olive:#4b5a29; --red:#ad252a; --dim:#4a4944; --sky:#e4dfcf; --chip:#e3dcc6;
+  --pl-left:#efe9d6; --pl-right:#5b5952; --pl-hall:#f7f3e8; --pl-court:#ddd2b4; --pl-site:#e6dfc8;
+  --display:"Big Shoulders Stencil Display","Impact","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#15160f; --panel:#1f2017; --ink:#ebe5d1; --muted:#a3a18c; --line:#3a3b2b;
+  --olive:#a3b86c; --red:#e2575c; --dim:#8e8b80; --sky:#1a1b14; --chip:#2a2b20;
+  --pl-left:#3a3a2c; --pl-right:#121210; --pl-hall:#2b2b21; --pl-court:#4a4535; --pl-site:#22231a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#15160f; --panel:#1f2017; --ink:#ebe5d1; --muted:#a3a18c; --line:#3a3b2b;
+  --olive:#a3b86c; --red:#e2575c; --dim:#8e8b80; --sky:#1a1b14; --chip:#2a2b20;
+  --pl-left:#3a3a2c; --pl-right:#121210; --pl-hall:#2b2b21; --pl-court:#4a4535; --pl-site:#22231a; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.5}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+header.wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:6px 24px;padding-block:14px 10px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,4vw,44px);line-height:.95;margin:0;text-wrap:balance}
+.sub{color:var(--olive);font-weight:500;margin-top:4px;font-size:13.5px}
+.meta{font-family:var(--mono);font-size:11px;color:var(--muted);text-align:right;line-height:1.55}
+.meta b{color:var(--ink);font-weight:500;letter-spacing:.14em}
+#stage{position:relative;height:min(72vh,760px);min-height:420px;border-block:1px solid var(--line);overflow:hidden}
+#stage canvas{display:block}
+#labels{position:absolute;inset:0;pointer-events:none}
+.lbl{font-family:var(--mono);font-size:10.5px;line-height:1.25;text-align:center;color:#24261d;background:rgba(248,245,236,.9);
+  border:1px solid rgba(0,0,0,.18);padding:2px 6px;white-space:nowrap;border-radius:2px}
+.lbl.dark{background:rgba(40,39,35,.9);color:#e9e3cf;border-color:rgba(255,255,255,.15)}
+.lbl.c{background:#2c3120;color:#efe9d6;font-weight:500;letter-spacing:.06em}
+.zone{font-family:var(--display);font-weight:800;font-size:24px;text-align:center;line-height:1;text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.zone small{display:block;font-family:var(--body);font-weight:500;font-size:11px;margin-top:3px;color:#3a3b31;text-shadow:none}
+.zone.l{color:#4b5a29}.zone.b{color:#ad252a}.zone.r{color:#3e3d39}
+.hide-labels .lbl,.walking .lbl,.walking .zone{display:none}
+.panel{position:absolute;background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.12)}
+#dock{left:max(12px,env(safe-area-inset-left,0px));bottom:12px;padding:10px;display:flex;flex-direction:column;gap:8px;max-width:calc(100% - 24px)}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cap{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);min-width:44px}
+button{font:500 12.5px var(--body);color:var(--ink);background:var(--chip);border:1px solid var(--line);padding:6px 10px;cursor:pointer;border-radius:2px}
+button:hover{border-color:var(--olive)}
+button[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button.wire{background:var(--red);color:#fff;border-color:var(--red)}
+button.wire[aria-pressed="true"]{background:var(--ink);border-color:var(--ink)}
+#info{right:max(12px,env(safe-area-inset-right,0px));top:12px;width:300px;max-width:calc(100% - 24px);padding:14px 16px}
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.eyebrow i{display:inline-block;width:8px;height:8px;margin-right:6px;font-style:normal}
+#info h2{font-family:var(--display);font-weight:800;font-size:28px;line-height:1;margin:6px 0 2px}
+#info .dims{font-family:var(--mono);font-size:11.5px;color:var(--olive);font-variant-numeric:tabular-nums}
+#info p{margin:8px 0 0;font-size:13px}
+#info .hint{color:var(--muted);font-size:12px;margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+#walkbar{position:absolute;left:0;right:0;top:0;height:3px}
+#walkbar div{height:100%;width:0;background:var(--red)}
+@media (max-width:720px){
+  #info{top:auto;bottom:12px;left:12px;right:12px;width:auto;padding:10px 12px}
+  #info p{display:none} #info h2{font-size:22px}
+  #dock{top:12px;bottom:auto;left:12px;right:12px}
+  .meta{text-align:left}
+}
+main.wrap{padding-block:28px 48px;display:flex;flex-direction:column;gap:36px}
+h3{font-family:var(--display);font-weight:800;font-size:28px;margin:0 0 4px;letter-spacing:.01em}
+.lead{color:var(--muted);margin:0 0 14px;max-width:70ch}
+.plan-box{overflow-x:auto;background:var(--panel);border:1px solid var(--line);padding:12px}
+.plan-box svg{display:block;min-width:860px;width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px}
+.grid > *{min-width:0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;padding:1px 6px;border:1px solid var(--line);border-radius:2px;margin-right:4px}
+.tag.l{background:var(--pl-left)} .tag.r{background:var(--pl-right);color:#e9e3cf} .tag.b{color:var(--red);border-color:var(--red)}
+.tbl{overflow-x:auto}
+ol,ul{margin:0;padding-left:20px} li{margin:5px 0}
+.note{border-left:3px solid var(--red);padding:8px 12px;background:var(--panel);font-size:13px}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.stats b{display:block;font-family:var(--display);font-size:26px;color:var(--ink);font-weight:800;line-height:1.1}
+footer.wrap{font-family:var(--mono);font-size:11px;color:var(--muted);padding-block:0 32px;text-align:center;letter-spacing:.14em}
+svg text{font-family:var(--mono)}
+.s-left{fill:var(--pl-left);stroke:var(--ink);stroke-width:1.5}
+.s-right{fill:var(--pl-right);stroke:var(--ink);stroke-width:1.5}
+.s-hall{fill:var(--pl-hall);stroke:var(--ink);stroke-width:1;stroke-dasharray:6 4}
+.s-court{fill:var(--pl-court);stroke:var(--ink);stroke-width:1.5}
+.s-site{fill:var(--pl-site);stroke:var(--muted);stroke-width:1;stroke-dasharray:5 4}
+.s-part{stroke:var(--ink);stroke-width:1}
+.s-wire{stroke:var(--red);stroke-width:3}
+.s-ring{fill:none;stroke:var(--red);stroke-width:1.5;stroke-dasharray:6 5}
+.s-roof{fill:none;stroke:var(--olive);stroke-width:1;stroke-dasharray:2 4}
+.s-t{fill:var(--ink);font-size:10px}
+.s-tl{fill:#e9e3cf;font-size:10px}
+.s-tb{fill:var(--ink);font-size:12px;font-weight:500}
+.halo{paint-order:stroke;stroke:var(--pl-hall);stroke-width:4px;stroke-linejoin:round}
+.halo-c{paint-order:stroke;stroke:var(--pl-court);stroke-width:4px;stroke-linejoin:round}
+.s-dim{stroke:var(--muted);stroke-width:1}
+.s-dt{fill:var(--muted);font-size:10px}
+</style>
+
+<header class="wrap">
+  <div>
+    <h1>C-IED TRAINING HALL — CONTAINER BUILD</h1>
+    <div class="sub">3 × 40 ft ISO containers · “Left of Boom” route kept: follow the wire, break the chain, remember the fallen</div>
+  </div>
+  <div class="meta"><b>RESTD</b><br>Adaptation of Anx A line plan · HQ 44 Div<br>Concept design · final dims by MES</div>
+</header>
+
+<div id="stage">
+  <div id="labels"></div>
+  <div id="walkbar"><div></div></div>
+  <div class="panel" id="info" aria-live="polite">
+    <div class="eyebrow" id="i-zone"><i style="background:#4b5a29"></i>Overview</div>
+    <h2 id="i-name">Three boxes, one route</h2>
+    <div class="dims" id="i-dims">≈ 1,600 sft covered + 700 sft shaded court</div>
+    <p id="i-desc">Containers A and B stand 16 ft apart under one fly roof. The gap between them becomes the hall: the Briefing area and the wire corridor, with the six attack-chain bays cut into the container walls on either side. The wire leads out to an open Boom Court. Container C is the dim right wing, ending at the Honour Hall, and its cargo doors open onto the practical lane.</p>
+    <div class="hint" id="i-hint">Drag to orbit · scroll or pinch to zoom · click a room for its brief.</div>
+  </div>
+  <div class="panel" id="dock">
+    <div class="row"><span class="cap">View</span>
+      <button id="v-ext">Exterior</button>
+      <button id="v-cut" aria-pressed="true">Cutaway</button>
+      <button id="v-plan">Plan</button>
+      <button id="v-walk" class="wire">Follow the wire ▶</button>
+    </div>
+    <div class="row"><span class="cap">Show</span>
+      <button id="t-roof" aria-pressed="false">Fly roof</button>
+      <button id="t-lbl" aria-pressed="true">Labels</button>
+      <button id="t-dusk" aria-pressed="false">Dusk</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section>
+    <h3>Line plan · container layout</h3>
+    <p class="lead">Drawn to scale from the same dimensions as the 3D model. The containers are shaded, the dashed area is the roofed hall between A and B, and the red line is the command wire.</p>
+    <div class="stats" style="margin-bottom:14px">
+      <span><b>110 ft</b>gate to exit</span>
+      <span><b>32 × 40 ft</b>west block (A + hall + B)</span>
+      <span><b>Ø 30 ft</b>Boom Court</span>
+      <span><b>40</b>seats in briefing</span>
+      <span><b>≈ 1,600 sft</b>covered</span>
+    </div>
+    <div class="plan-box" id="plan"></div>
+  </section>
+
+  <section class="grid">
+    <div>
+      <h3>What goes in each container</h3>
+      <p class="lead">Internal size of a 40 ft container is about 39.5 × 7.7 ft with 7.8 ft headroom. Bays are 10.5 ft long and open to the hall.</p>
+      <div class="tbl"><table>
+        <thead><tr><th>Box</th><th>Space</th><th>Length</th><th>Fit-out</th></tr></thead>
+        <tbody>
+          <tr><td><span class="tag l">A</span></td><td>OIC / AV ctrl</td><td class="num">8 ft</td><td>Cargo doors to forecourt; window into the hall</td></tr>
+          <tr><td><span class="tag l">A</span></td><td>L1 · Network</td><td class="num">10.5 ft</td><td>Who plans attacks in the AOR</td></tr>
+          <tr><td><span class="tag l">A</span></td><td>L3 · Emplace</td><td class="num">10.5 ft</td><td>Culvert, roadside, bldg scenarios</td></tr>
+          <tr><td><span class="tag l">A</span></td><td>L5 · Search</td><td class="num">10.5 ft</td><td>Detectors, ECM, robot, bomb suit</td></tr>
+          <tr><td><span class="tag l">B</span></td><td>Exhibit store</td><td class="num">8 ft</td><td>Secure; cargo doors are the only access; padlock + alarm</td></tr>
+          <tr><td><span class="tag l">B</span></td><td>L2 · Device</td><td class="num">10.5 ft</td><td>IED types, inert and marked</td></tr>
+          <tr><td><span class="tag l">B</span></td><td>L4 · Spot</td><td class="num">10.5 ft</td><td>Ground sign and indicators</td></tr>
+          <tr><td><span class="tag l">B</span></td><td>L6 · Clear</td><td class="num">10.5 ft</td><td>Route and VP clearance drills</td></tr>
+          <tr><td><span class="tag">Hall</span></td><td>Briefing + wire corridor</td><td class="num">16 × 40 ft</td><td>40 stacking seats in the west 16 ft; screen above the entry</td></tr>
+          <tr><td><span class="tag b">Court</span></td><td>Boom Court</td><td class="num">Ø 30 ft</td><td>Open slab, shade-sail with oculus, cordon rings, inert device</td></tr>
+          <tr><td><span class="tag r">C</span></td><td>R1 Care · R2 Exploit</td><td class="num">13 ft</td><td>Facing displays in a dim gallery</td></tr>
+          <tr><td><span class="tag r">C</span></td><td>R3 · Learn</td><td class="num">12 ft</td><td>Case studies and lessons</td></tr>
+          <tr><td><span class="tag r">C</span></td><td>Honour Hall</td><td class="num">14 ft</td><td>Shuhada wall, roof skylight; cargo doors open to the lane</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div>
+      <h3>How to build it</h3>
+      <ol>
+        <li><b>Base.</b> Place 12 RCC pads, 2 × 2 × 1.5 ft, under the corner castings of each container. Level to ±5 mm. A and B are 16 ft apart (inside faces), with a 4 in RCC slab between them for the hall.</li>
+        <li><b>Openings.</b> Cut the hall-facing side walls of A and B into three 9 ft bay fronts. Keep the corner posts and the top and bottom rails. Frame every cut with 100 × 100 × 5 mm RHS welded to the rails. Cut a 3 ft high window band in the outer walls. In C, cut only a door at the west end, two narrow slits per side and a 4 × 8 ft roof skylight.</li>
+        <li><b>Fly roof.</b> Put steel portal frames at 10 ft centres over A, the hall and B, standing on their own posts so no load goes on the container walls. Eaves at 11.5 ft, ridge at 14 ft, insulated sandwich sheet, and a translucent ridge strip over the wire corridor. Give C its own fly roof, painted dark. A gap of 2 ft or more above the boxes keeps them cool.</li>
+        <li><b>Gables.</b> Clad the west gable of the hall with an 8 ft entry door and the screen above it. Leave the east gable open 10 ft wide to the Boom Court.</li>
+        <li><b>Insulation.</b> Line the inside of each container with 50 mm PUF panel or spray foam, then a gypsum or ply finish. Fit whirlybird vents. Paint A and B white inside and C matt charcoal.</li>
+        <li><b>Boom Court.</b> Pour a 30 ft circular slab and saw-cut the crack lines into it. Paint three dashed red cordon rings. Stretch a shade-sail on 8 masts with a 6 ft open oculus over the device. Add a 2 ft sandbag ring wall with gaps to the east and west.</li>
+        <li><b>Finish.</b> Inlay the command wire as a red resin strip from the gate to the device. Paint the outside of A and B in sand and stone; give C a blast-scarred dark render effect. Earth all three boxes. Put a generator and UPS on a pad behind C.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div>
+      <h3>Main materials (indicative)</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Item</th><th>Qty</th><th>Use</th></tr></thead>
+        <tbody>
+          <tr><td>40 ft ISO containers</td><td class="num">3 no</td><td>Held by the unit</td></tr>
+          <tr><td>RCC corner pads</td><td class="num">12 no</td><td>2 × 2 × 1.5 ft</td></tr>
+          <tr><td>RHS 100 × 100 × 5 mm</td><td class="num">≈ 260 rft</td><td>Frames round the cut openings</td></tr>
+          <tr><td>Portal frames, steel</td><td class="num">5 + 5 no</td><td>Fly roofs over the west block and C</td></tr>
+          <tr><td>Sandwich roof sheet</td><td class="num">≈ 2,100 sft</td><td>Fly roofs (incl. overhangs)</td></tr>
+          <tr><td>Translucent sheet</td><td class="num">≈ 160 sft</td><td>Ridge strip over the wire corridor</td></tr>
+          <tr><td>PUF panel 50 mm</td><td class="num">≈ 3,000 sft</td><td>Lining the walls and ceilings of the containers</td></tr>
+          <tr><td>RCC slab 4 in</td><td class="num">≈ 1,350 sft</td><td>Hall floor (640) + Boom Court (≈ 710)</td></tr>
+          <tr><td>Shade-sail + 8 masts</td><td class="num">1 set</td><td>Boom Court canopy</td></tr>
+          <tr><td>Sandbags</td><td class="num">≈ 600 no</td><td>2 ft ring wall round the court</td></tr>
+          <tr><td>Red resin / epoxy strip</td><td class="num">≈ 70 rft</td><td>Command wire in the floor</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div>
+      <h3>Points to watch</h3>
+      <ul>
+        <li><b>Heat.</b> A bare container gets very hot in summer. The fly roof, the 2 ft air gap and the PUF lining are not optional.</li>
+        <li><b>Strength.</b> The corrugated walls carry load. Never cut a corner post or a rail, and frame every opening before you cut the next one.</li>
+        <li><b>Fire and exits.</b> The hall has two exits: the west door and the open east gable. Container C exits through its cargo doors, which must be kept unlocked whenever the hall is in use. Put an extinguisher in every container.</li>
+        <li><b>Exhibits.</b> Use EOD-certified inert items only, marked INERT / DRILL. Displays stay at recognition level, with no construction detail.</li>
+        <li><b>Services.</b> Use the unit's existing WC block. The generator and UPS sit outside, behind container C.</li>
+      </ul>
+      <p class="note" style="margin-top:14px">This is a concept for the unit's planning. Siting, north point, structural checks and final dimensions are to be done by MES.</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">RESTD</footer>
+
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+/* ================= DATA (1 unit = 1 ft; x along the route W→E, z across, north = −z) ================= */
+const CL = 40, CW = 8, CH = 8.5;                 // 40 ft ISO container, external
+const A = { x: 0, z: -12, name: 'A' };           // north box, centre z
+const B = { x: 0, z: 12, name: 'B' };            // south box
+const C = { x: 78, z: 0, name: 'C' };            // right wing box
+const BC = { x: 59, z: 0, r: 15 };               // Boom Court
+const EAVE = 11.5, RIDGE = 14;
+
+const ZONES = {
+  out: { name: 'Approach', col: '#7a6f4e' }, left: { name: 'Left of boom · Detect · Prevent', col: '#4b5a29' },
+  boom: { name: 'Boom · The moment', col: '#ad252a' }, right: { name: 'Right of boom · Respond · Remember', col: '#3e3d39' },
+  lane: { name: 'Practical lane', col: '#6f7a46' },
+};
+const ROOMS = [
+  { id: 'fore', zone: 'out', name: 'Forecourt ICP', dims: 'Open · outer cordon', x1: -34, x2: -5, z1: -22, z2: 22, site: 1,
+    desc: 'Laid out as an Incident Control Point at the outer cordon. Cordon tape posts lead visitors to the gate. The red wire starts at the gate.' },
+  { id: 'oic', zone: 'left', name: 'OIC / AV Ctrl', dims: 'Container A · 8 ft', x1: 0, x2: 8, z1: -16, z2: -8, desc: 'Office and AV control. The original cargo doors face the forecourt; a window looks into the hall.' },
+  { id: 'L1', zone: 'left', name: 'L1 · Network', dims: 'Container A · 10.5 × 7.7 ft', x1: 8, x2: 18.5, z1: -16, z2: -8, desc: 'Who plans attacks in the AOR. The bay is open to the hall.' },
+  { id: 'L3', zone: 'left', name: 'L3 · Emplace', dims: 'Container A · 10.5 × 7.7 ft', x1: 18.5, x2: 29, z1: -16, z2: -8, desc: 'Culvert, roadside and building scenarios.' },
+  { id: 'L5', zone: 'left', name: 'L5 · Search', dims: 'Container A · 10.5 × 7.7 ft', x1: 29, x2: 39.5, z1: -16, z2: -8, desc: 'Detectors, ECM, robot and bomb suit.' },
+  { id: 'store', zone: 'left', name: 'Exhibit Store', dims: 'Container B · 8 ft · secure', x1: 0, x2: 8, z1: 8, z2: 16, desc: 'Secure store, reached only through the original cargo doors. EOD-certified inert items only, marked INERT / DRILL.' },
+  { id: 'L2', zone: 'left', name: 'L2 · Device', dims: 'Container B · 10.5 × 7.7 ft', x1: 8, x2: 18.5, z1: 8, z2: 16, desc: 'IED types, inert and marked. Displays stay at recognition level, with no construction detail.' },
+  { id: 'L4', zone: 'left', name: 'L4 · Spot', dims: 'Container B · 10.5 × 7.7 ft', x1: 18.5, x2: 29, z1: 8, z2: 16, desc: 'Ground sign and indicators.' },
+  { id: 'L6', zone: 'left', name: 'L6 · Clear', dims: 'Container B · 10.5 × 7.7 ft', x1: 29, x2: 39.5, z1: 8, z2: 16, desc: 'Route and VP clearance drills.' },
+  { id: 'brief', zone: 'left', name: 'Briefing Hall', dims: '40 seats · 16 × 16 ft', x1: 0, x2: 16, z1: -8, z2: 8,
+    desc: 'The roofed gap between containers A and B. 40 stacking seats face the screen above the entry: the threat and the attack chain.' },
+  { id: 'wire', zone: 'left', name: 'Wire Corridor', dims: '16 × 24 ft · translucent ridge', x1: 16, x2: 40, z1: -8, z2: 8,
+    desc: 'The red command wire runs down the hall between the open bays, Network → Device → Emplace → Spot → Search → Clear, and out through the open east gable.' },
+  { id: 'boom', zone: 'boom', name: 'Boom Court', dims: 'Ø 30 ft · open sky oculus', x1: 44, x2: 74, z1: -15, z2: 15,
+    desc: 'The moment of the blast. An open slab with saw-cut crack lines, three red cordon rings and the inert device under a shade-sail oculus. The 5 Cs drill is taught here.' },
+  { id: 'R12', zone: 'right', name: 'R1 Care · R2 Exploit', dims: 'Container C · 13 ft', x1: 78, x2: 91, z1: -4, z2: 4,
+    desc: 'Dim gallery. North wall: blast injuries and CASEVAC. South wall: post-blast actions and reporting.' },
+  { id: 'R3', zone: 'right', name: 'R3 · Learn', dims: 'Container C · 12 ft', x1: 91, x2: 103, z1: -4, z2: 4, desc: 'Case studies and lessons.' },
+  { id: 'honour', zone: 'right', name: 'Honour Hall', dims: 'Container C · 14 ft · skylight', x1: 103, x2: 117.5, z1: -4, z2: 4,
+    desc: 'The route ends here. The Shuhada wall sits under one roof skylight. The cargo doors open onto the practical lane.' },
+  { id: 'lane', zone: 'lane', name: 'Practical Lane', dims: 'Open · not to scale', x1: 128, x2: 210, z1: -30, z2: 30, site: 1,
+    desc: 'Route search lane 250–300 m, VP stand (culvert), VCP / vehicle and cordon & ICP stands. Trainees leave the Honour Hall and practise the drills straight away.' },
+];
+const ROOM = Object.fromEntries(ROOMS.map(r => [r.id, r]));
+
+/* ================= 2D PLAN (SVG, to scale) ================= */
+(function drawPlan() {
+  const S = 6.5, X0 = -36, Z0 = -24, W = (176 - X0) * S, H = 54 * S;
+  const X = x => (x - X0) * S, Z = z => (z - Z0) * S;
+  const e = [];
+  const rect = (x1, z1, x2, z2, cls) => e.push(`<rect class="${cls}" x="${X(x1)}" y="${Z(z1)}" width="${(x2 - x1) * S}" height="${(z2 - z1) * S}"/>`);
+  const line = (x1, z1, x2, z2, cls) => e.push(`<line class="${cls}" x1="${X(x1)}" y1="${Z(z1)}" x2="${X(x2)}" y2="${Z(z2)}"/>`);
+  const text = (t, x, z, cls = 's-t', anchor = 'middle') => e.push(`<text class="${cls}" x="${X(x)}" y="${Z(z)}" text-anchor="${anchor}" dominant-baseline="middle">${t}</text>`);
+  rect(-34, -22, -5, 22, 's-site'); text('FORECOURT ICP', -19.5, -18, 's-tb');
+  rect(128, -20, 172, 20, 's-site'); text('PRACTICAL LANE', 150, -16, 's-tb'); text('not to scale', 150, -12.5, 's-dt');
+  ['Route search lane', '250–300 m', 'VP stand · culvert', 'VCP · vehicle', 'Cordon & ICP'].forEach((t, i) => text(t, 150, -6 + i * 3.2));
+  rect(-1.5, -17.5, 41.5, 17.5, 's-roof'); rect(77, -5.5, 119, 5.5, 's-roof');
+  rect(0, -8, 40, 8, 's-hall');
+  rect(0, -16, 40, -8, 's-left'); rect(0, 8, 40, 16, 's-left'); rect(78, -4, 118, 4, 's-right');
+  e.push(`<circle class="s-court" cx="${X(BC.x)}" cy="${Z(0)}" r="${BC.r * S}"/>`);
+  [5, 9.5, 13].forEach(r => e.push(`<circle class="s-ring" cx="${X(BC.x)}" cy="${Z(0)}" r="${r * S}"/>`));
+  [8, 18.5, 29].forEach(x => { line(x, -16, x, -8, 's-part'); line(x, 8, x, 16, 's-part'); });
+  line(91, -4, 91, 4, 's-part'); line(103, -4, 103, 4, 's-part');
+  line(-5, 0, BC.x - 2, 0, 's-wire');
+  e.push(`<circle cx="${X(BC.x)}" cy="${Z(0)}" r="${2 * S}" fill="#2a2a26"/>`);
+  e.push(`<text x="${X(BC.x)}" y="${Z(0)}" text-anchor="middle" dominant-baseline="middle" fill="#e0b422" font-size="8">INERT</text>`);
+  ROOMS.forEach(r => {
+    if (r.site || r.id === 'boom') return;
+    const cx = (r.x1 + r.x2) / 2, cz = (r.z1 + r.z2) / 2, dark = r.zone === 'right';
+    const parts = r.name.split(' · ');
+    if (r.id === 'brief') { text('BRIEFING · 40 SEATS', 8, -7.2, 's-tb halo'); return; }
+    if (r.id === 'wire') { text('WIRE CORRIDOR', cx, cz - 3.2, 's-tb halo'); return; }
+    if (r.id === 'oic') { text('OIC /', cx, cz - 1.2, 's-tb'); text('AV ctrl', cx, cz + 1.6); return; }
+    if (r.id === 'store') { text('Exhibit', cx, cz - 1.2, 's-tb'); text('store', cx, cz + 1.6); return; }
+    if (parts.length > 1 && r.id !== 'R12') { text(parts[0], cx, cz - 1.2, dark ? 's-tl' : 's-tb'); text(parts[1], cx, cz + 1.6, dark ? 's-tl' : 's-t'); }
+    else text(r.id === 'R12' ? 'R1 · R2' : r.name, cx, cz, dark ? 's-tl' : 's-t');
+  });
+  text('BOOM COURT', BC.x, -17, 's-tb'); text('Ø 30 ft · open sky oculus', BC.x, 17, 's-dt');
+  text('A', -1.2, -12, 's-tb', 'end'); text('B', -1.2, 12, 's-tb', 'end'); text('C', 120, -7, 's-tb');
+  // briefing seats
+  for (let r = 0; r < 5; r++) for (let c = 0; c < 8; c++) if (c !== 3 && c !== 4 || true) {
+    const z = -7 + c * 1.75 + (c > 3 ? .5 : -.5), x = 4 + r * 2.4;
+    e.push(`<rect x="${X(x)}" y="${Z(z)}" width="${1.4 * S}" height="${1.3 * S}" fill="none" stroke="currentColor" opacity=".45"/>`);
+  }
+  text('GATE', -4.5, -7.5, 's-t'); line(-4, -5, -4, 5, 's-wire');
+  text('EXIT →', 123, 0, 's-tb');
+  e.push(`<rect x="${X(106)}" y="${Z(-2)}" width="${8 * S}" height="${4 * S}" fill="none" stroke="#e9e3cf" stroke-dasharray="3 3"/>`);
+  // dimensions
+  const dimY = 19.5;
+  line(0, dimY, 118, dimY, 's-dim'); [0, 40, 78, 118].forEach(x => line(x, dimY - 1, x, dimY + 1, 's-dim'));
+  text('40 ft', 20, dimY + 2.2, 's-dt'); text('38 ft (court + gaps)', 59, dimY + 2.2, 's-dt'); text('40 ft', 98, dimY + 2.2, 's-dt');
+  line(42.5, -16, 42.5, 16, 's-dim'); text('32 ft', 42.5, -17.5, 's-dt');
+  // scale bar
+  const sx = -34, sz = 25; for (let i = 0; i < 5; i++) e.push(`<rect x="${X(sx + i * 5)}" y="${Z(sz)}" width="${5 * S}" height="5" fill="${i % 2 ? 'none' : 'currentColor'}" stroke="currentColor"/>`);
+  text('0 — 25 ft', sx + 31, sz + .4, 's-dt', 'start');
+  text('N ↑ TBC by MES', 150, 17, 's-dt');
+  document.getElementById('plan').innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line plan of the three-container C-IED hall, to scale" style="color:var(--ink)">${e.join('')}</svg>`;
+})();
+
+/* ================= 3D ================= */
+const stage = document.getElementById('stage'), labelsEl = document.getElementById('labels');
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.prepend(renderer.domElement);
+const css = new CSS2DRenderer({ element: labelsEl });
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, 1, .3, 2000);
+camera.position.set(40, 95, 95);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(58, 0, 2); controls.enableDamping = true; controls.maxPolarAngle = Math.PI * .495;
+controls.minDistance = 6; controls.maxDistance = 500;
+
+/* ---- textures ---- */
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+function tex(w, h, draw, rep = true) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); if (rep) t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return t;
+}
+const noise = (g, w, h, n, a, light) => { for (let i = 0; i < n; i++) { g.fillStyle = `rgba(${light ? '255,255,255' : '0,0,0'},${rnd() * a})`; g.fillRect(rnd() * w, rnd() * h, 1 + rnd() * 2, 1 + rnd() * 2); } };
+function crack(g, x, y, a, len, wd, col) {
+  g.strokeStyle = col; g.lineWidth = wd; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y);
+  const n = 12; for (let i = 0; i < n; i++) { a += (rnd() - .5) * .7; x += Math.cos(a) * len / n; y += Math.sin(a) * len / n; g.lineTo(x, y);
+    if (rnd() < .15 && wd > .8) { g.stroke(); crack(g, x, y, a + (rnd() - .5) * 1.8, len * .35, wd * .6, col); g.beginPath(); g.moveTo(x, y); } }
+  g.stroke();
+}
+// corrugation: 256px = 2 ft (trapezoidal ribs ≈ 1 ft pitch); greyscale, tinted by material colour
+function corrugation(g, w, h) {
+  for (let x = 0; x < w; x++) {
+    const p = (x % 128) / 128; let v;
+    if (p < .3) v = 235; else if (p < .4) v = 235 - (p - .3) / .1 * 70; else if (p < .8) v = 165; else if (p < .9) v = 165 + (p - .8) / .1 * 90; else v = 255;
+    g.fillStyle = `rgb(${v},${v},${v})`; g.fillRect(x, 0, 1, h);
+  }
+}
+const texCorrA = tex(256, 256, (g, w, h) => { corrugation(g, w, h); noise(g, w, h, 3000, .06, false); });
+const texCorrC = tex(512, 512, (g, w, h) => {
+  for (let i = 0; i < 2; i++) { g.save(); g.translate(i * 256, 0); corrugation(g, 256, h); g.restore(); }
+  for (let i = 0; i < 40; i++) { const r = 6 + rnd() * 36, x = rnd() * w, y = rnd() * h, gr = g.createRadialGradient(x, y, 0, x, y, r);
+    gr.addColorStop(0, rnd() < .55 ? 'rgba(0,0,0,.6)' : 'rgba(255,240,220,.35)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); }
+  for (let i = 0; i < 30; i++) { const x = rnd() * w, y = rnd() * h, r = 2 + rnd() * 5; g.fillStyle = 'rgba(255,245,230,.5)'; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.fillStyle = 'rgba(0,0,0,.75)'; g.beginPath(); g.arc(x + 1, y + 1, r * .55, 0, 7); g.fill(); }
+  for (let i = 0; i < 5; i++) crack(g, rnd() * w, rnd() * h, rnd() * 6.3, 150, 1.5, 'rgba(0,0,0,.8)');
+  noise(g, w, h, 12000, .2, false);
+});
+const tile = (b, l) => tex(256, 256, (g, w, h) => { g.fillStyle = b; g.fillRect(0, 0, w, h); noise(g, w, h, 2500, .05, false); g.fillStyle = l; g.fillRect(0, 0, w, 2); g.fillRect(0, 0, 2, h); g.fillRect(0, 127, w, 2); g.fillRect(127, 0, 2, h); });
+const texFloorL = tile('#ece7d9', '#d3cbb6'), texFloorR = tile('#4f4d48', '#43413c'), texSlab = tile('#d9d3c2', '#c7c0ab');
+const texGround = tex(512, 512, (g, w, h) => { g.fillStyle = '#cfc5a6'; g.fillRect(0, 0, w, h); noise(g, w, h, 30000, .1, false); noise(g, w, h, 15000, .1, true); });
+const texStripe = tex(128, 128, (g, w, h) => { g.fillStyle = '#f4f1e8'; g.fillRect(0, 0, w, h); g.fillStyle = '#b3262b'; for (let i = -2; i < 4; i++) { g.beginPath(); g.moveTo(i * 64, 0); g.lineTo(i * 64 + 32, 0); g.lineTo(i * 64 + 160, h); g.lineTo(i * 64 + 128, h); g.fill(); } });
+const texSand = tex(256, 128, (g, w, h) => { g.fillStyle = '#b9a77c'; g.fillRect(0, 0, w, h); for (let r = 0; r < 4; r++) for (let c = -1; c < 5; c++) { const v = 160 + rnd() * 30; g.fillStyle = `rgb(${v + 20},${v + 8},${v - 30})`; g.beginPath(); g.roundRect(c * 64 + (r % 2) * 32 + 2, r * 32 + 2, 60, 28, 10); g.fill(); } noise(g, w, h, 4000, .1, false); });
+const texCourt = tex(1024, 1024, (g, w, h) => {
+  const cx = w / 2, cy = h / 2, ft = w / 30;
+  const gr = g.createRadialGradient(cx, cy, 0, cx, cy, w / 2); gr.addColorStop(0, '#9c927a'); gr.addColorStop(.2, '#c9c0a6'); gr.addColorStop(1, '#ddd5bd');
+  g.fillStyle = gr; g.fillRect(0, 0, w, h); noise(g, w, h, 40000, .08, false);
+  const sc = g.createRadialGradient(cx, cy, 0, cx, cy, 4 * ft); sc.addColorStop(0, 'rgba(25,22,18,.85)'); sc.addColorStop(1, 'rgba(25,22,18,0)'); g.fillStyle = sc; g.beginPath(); g.arc(cx, cy, 4 * ft, 0, 7); g.fill();
+  for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2 + (rnd() - .5) * .3; crack(g, cx + Math.cos(a) * 2 * ft, cy + Math.sin(a) * 2 * ft, a, (11 + rnd() * 3) * ft, i % 2 ? 2.4 : 3.6, 'rgba(38,33,27,.85)'); }
+  g.strokeStyle = '#b3262b'; g.lineWidth = 8; g.setLineDash([28, 20]); [5, 9.5, 13].forEach(r => { g.beginPath(); g.arc(cx, cy, r * ft, 0, 7); g.stroke(); }); g.setLineDash([]);
+  g.fillStyle = 'rgba(179,38,43,.9)'; g.font = '600 28px "IBM Plex Mono", monospace'; g.textAlign = 'center';
+  ['CONFIRM', 'CLEAR', 'CORDON', 'CHECK', 'CONTROL'].forEach((t, i) => { const a = (i * 72 - 90) * Math.PI / 180; g.save(); g.translate(cx + Math.cos(a) * 11.2 * ft, cy + Math.sin(a) * 11.2 * ft); g.rotate(a + Math.PI / 2); g.fillText(t, 0, 0); g.restore(); });
+}, false);
+const textTex = (lines, w, h, bg, fg) => tex(w, h, g => { g.fillStyle = bg; g.fillRect(0, 0, w, h); g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; lines.forEach(([t, f, y]) => { g.font = f; g.fillText(t, w / 2, y); }); }, false);
+
+/* ---- materials ---- */
+const std = (o) => new THREE.MeshStandardMaterial(Object.assign({ roughness: .85 }, o));
+const M = {
+  boxA: std({ map: texCorrA, color: 0xd9cdab, roughness: .7, metalness: .15 }),      // sand / stone paint
+  boxC: std({ map: texCorrC, color: 0x8a867c, roughness: .9, metalness: .1 }),       // blast-scarred dark
+  inL: std({ color: 0xf4f1e8 }), inR: std({ color: 0x3b3a36, roughness: .95 }),
+  rhs: std({ color: 0x3f4235, roughness: .5, metalness: .6 }), steel: std({ color: 0x6a6c64, roughness: .45, metalness: .65 }),
+  roof: std({ color: 0xbfb69c, side: THREE.DoubleSide, roughness: .7, metalness: .2 }), roofC: std({ color: 0x3a3935, side: THREE.DoubleSide, metalness: .2 }),
+  clear: new THREE.MeshPhysicalMaterial({ color: 0xdfe8e4, roughness: .3, transparent: true, opacity: .35, side: THREE.DoubleSide, depthWrite: false }),
+  glass: new THREE.MeshPhysicalMaterial({ color: 0xbfd6da, roughness: .05, transparent: true, opacity: .3, side: THREE.DoubleSide, depthWrite: false }),
+  wire: std({ color: 0xc0262c, emissive: 0xd0141c, emissiveIntensity: 1.3 }), stripe: std({ map: texStripe, roughness: .7 }),
+  seat: std({ color: 0x4b5a29 }), board: std({ color: 0x2f3324 }), wood: std({ color: 0x8a6a45 }),
+  plaque: std({ color: 0x1b2a1c, roughness: .4 }), gold: std({ color: 0xc9a24a, roughness: .35, metalness: .8, emissive: 0x3a2a08, emissiveIntensity: .5 }),
+  inert: std({ color: 0x3a4a2a, roughness: .6 }), yellow: std({ color: 0xe0b422, emissive: 0x3d2c00, emissiveIntensity: .3 }),
+  sail: std({ color: 0xe7e0cc, side: THREE.DoubleSide, roughness: .95 }), sand: std({ map: texSand, roughness: 1 }),
+  tent: std({ color: 0x6e7340, side: THREE.DoubleSide, roughness: .95 }), dark: std({ color: 0x1d1d1b }), vehicle: std({ color: 0x5b6440, roughness: .7 }),
+  road: std({ color: 0x8f8775, roughness: 1 }), lane: std({ color: 0xb8a985, roughness: 1 }), conc: std({ color: 0xa9a291, roughness: .95 }),
+};
+
+/* ---- geometry helpers ---- */
+function boxGeo(w, h, d, s) {
+  const g = new THREE.BoxGeometry(w, h, d); if (!s) return g;
+  const uv = g.attributes.uv, dims = [[d, h], [d, h], [w, d], [w, d], [w, h], [w, h]];
+  for (let f = 0; f < 6; f++) for (let i = 0; i < 4; i++) { const k = f * 4 + i; uv.setXY(k, uv.getX(k) * dims[f][0] / s, uv.getY(k) * dims[f][1] / s); }
+  return g;
+}
+const scaleOf = m => m === M.boxA ? 2 : m === M.boxC ? 4 : m === M.stripe ? 3 : m === M.sand ? 2 : 0;
+function box(p, w, h, d, mat, x, y, z, cast = true) { const m = new THREE.Mesh(boxGeo(w, h, d, scaleOf(mat)), mat); m.position.set(x, y, z); m.castShadow = cast; m.receiveShadow = true; p.add(m); return m; }
+function wall(p, axis, a1, a2, c, y0, h, mat, opens = [], th = .25) {
+  const seg = (s, e, b, t) => { const L = e - s, H = t - b; if (L < .05 || H < .05) return; if (axis === 'x') box(p, L, H, th, mat, (s + e) / 2, y0 + (b + t) / 2, c); else box(p, th, H, L, mat, c, y0 + (b + t) / 2, (s + e) / 2); };
+  let cur = a1;
+  [...opens].sort((u, v) => u.c - v.c).forEach(o => {
+    const s = o.c - o.w / 2, e = o.c + o.w / 2, b = o.b || 0, t = Math.min(o.t || 7, h);
+    seg(cur, s, 0, h); if (b > 0) seg(s, e, 0, b); seg(s, e, t, h); cur = e;
+    if (o.glass) { const g = new THREE.Mesh(new THREE.PlaneGeometry(o.w, t - b), M.glass); g.position.set(axis === 'x' ? o.c : c, y0 + (b + t) / 2, axis === 'x' ? c : o.c); if (axis === 'z') g.rotation.y = Math.PI / 2; p.add(g); }
+    if (o.frame) { // RHS frame round the cut opening
+      if (axis === 'x') { box(p, .35, t - b, .4, M.rhs, s, y0 + (b + t) / 2, c); box(p, .35, t - b, .4, M.rhs, e, y0 + (b + t) / 2, c); box(p, o.w, .35, .4, M.rhs, o.c, y0 + t, c); }
+      else { box(p, .4, t - b, .35, M.rhs, c, y0 + (b + t) / 2, s); box(p, .4, t - b, .35, M.rhs, c, y0 + (b + t) / 2, e); box(p, .4, .35, o.w, M.rhs, c, y0 + t, o.c); }
+    }
+  });
+  seg(cur, a2, 0, h);
+}
+
+const building = new THREE.Group(), roofs = new THREE.Group(), site = new THREE.Group();
+scene.add(building, roofs, site);
+const pickables = [];
+
+/** One 40 ft ISO container lying along x from x0, centred on z. Openings per side; door end at west (x0). */
+function container(x0, zc, mat, inMat, { north = [], south = [], west = [], east = [], cargo = 'west', top = [] } = {}) {
+  const g = new THREE.Group(); building.add(g);
+  const x1 = x0 + CL, zN = zc - CW / 2, zS = zc + CW / 2, y0 = .5; // sits on pads 0.5 ft high
+  const sideH = CH - .7; // between bottom and top rails
+  wall(g, 'x', x0 + .3, x1 - .3, zN + .12, y0 + .45, sideH, mat, north);
+  wall(g, 'x', x0 + .3, x1 - .3, zS - .12, y0 + .45, sideH, mat, south);
+  wall(g, 'z', zN + .3, zS - .3, x0 + .12, y0 + .45, sideH, mat, west);
+  wall(g, 'z', zN + .3, zS - .3, x1 - .12, y0 + .45, sideH, mat, east);
+  // inner lining (paint colour of the wing) – thin skin on the inside faces
+  wall(g, 'x', x0 + .4, x1 - .4, zN + .4, y0 + .45, sideH, inMat, north, .06);
+  wall(g, 'x', x0 + .4, x1 - .4, zS - .4, y0 + .45, sideH, inMat, south, .06);
+  // corner posts, rails, roof
+  [[x0, zN], [x0, zS], [x1, zN], [x1, zS]].forEach(([x, z]) => box(g, .55, CH, .55, M.rhs, x + (x === x0 ? .27 : -.27), y0 + CH / 2, z + (z === zN ? .27 : -.27)));
+  [zN, zS].forEach(z => { box(g, CL, .45, .4, M.rhs, x0 + CL / 2, y0 + .22, z + (z === zN ? .2 : -.2)); box(g, CL, .4, .4, M.rhs, x0 + CL / 2, y0 + CH - .2, z + (z === zN ? .2 : -.2)); });
+  // roof panel with optional skylight cut-outs (along x)
+  const roofY = y0 + CH - .1;
+  let cur = x0; [...top].sort((a, b) => a.c - b.c).forEach(o => {
+    const s = o.c - o.w / 2, e = o.c + o.w / 2;
+    box(g, s - cur, .2, CW, mat, (cur + s) / 2, roofY, zc);
+    box(g, o.w, .2, (CW - o.d) / 2, mat, o.c, roofY, zN + (CW - o.d) / 4); box(g, o.w, .2, (CW - o.d) / 2, mat, o.c, roofY, zS - (CW - o.d) / 4);
+    const gl = new THREE.Mesh(new THREE.PlaneGeometry(o.w, o.d), M.glass); gl.rotation.x = -Math.PI / 2; gl.position.set(o.c, roofY + .12, zc); g.add(gl); cur = e;
+  });
+  box(g, x1 - cur, .2, CW, mat, (cur + x1) / 2, roofY, zc);
+  // cargo doors: two leaves with lock bars
+  const cx = cargo === 'west' ? x0 + .05 : x1 - .05;
+  if (cargo) {
+    const leaf = (z, open) => {
+      const d = new THREE.Group(); d.position.set(cx, y0 + .45, z);
+      const panel = box(d, .15, sideH, CW / 2 - .35, mat, 0, sideH / 2, 0); panel.rotation.y = 0;
+      [-1, 1].forEach(k => box(d, .2, sideH - .4, .12, M.steel, cargo === 'west' ? -.15 : .15, sideH / 2, k * .9));
+      if (open) { d.rotation.y = (z < zc ? -1 : 1) * (cargo === 'west' ? 1 : -1) * Math.PI * .45; }
+      g.add(d); return d;
+    };
+    // hinge offset
+    [zN + CW / 4 + .1, zS - CW / 4 - .1].forEach(z => leaf(z, false));
+  }
+  // concrete pads under corners
+  [[x0 + 1, zN + 1], [x0 + 1, zS - 1], [x1 - 1, zN + 1], [x1 - 1, zS - 1], [x0 + CL / 2, zN + 1], [x0 + CL / 2, zS - 1]].forEach(([x, z]) => box(g, 2, .5, 2, M.conc, x, .25, z, false));
+  // floor
+  const f = box(g, CL - .6, .1, CW - .8, inMat === M.inL ? M.inL : M.inR, x0 + CL / 2, y0 + .45, zc, false);
+  return g;
+}
+
+/* ---- floors (pickable) ---- */
+const floorMat = (base, w, d) => { const t = base.clone(); t.needsUpdate = true; t.repeat.set(w / 4, d / 4); return std({ map: t }); };
+ROOMS.forEach(r => {
+  if (r.id === 'boom') return;
+  const w = r.x2 - r.x1, d = r.z2 - r.z1, inBox = /^(oic|store|L\d|R12|R3|honour)$/.test(r.id);
+  const base = r.site ? null : (r.zone === 'right' ? texFloorR : inBox ? texFloorL : texSlab);
+  const mat = base ? floorMat(base, w, d) : std({ map: (() => { const t = texGround.clone(); t.needsUpdate = true; t.repeat.set(w / 20, d / 20); return t; })(), roughness: 1 });
+  const inset = inBox ? .45 : 0;
+  const f = new THREE.Mesh(new THREE.PlaneGeometry(w - (inBox ? .8 : 0), d - (inBox ? .9 : 0)), mat);
+  f.rotation.x = -Math.PI / 2; f.position.set((r.x1 + r.x2) / 2, inBox ? 1.02 : (r.site ? .03 : .12), (r.z1 + r.z2) / 2);
+  f.receiveShadow = true; f.userData.room = r.id; (r.site ? site : building).add(f); pickables.push(f); r.floor = f;
+});
+// hall slab
+box(building, 40, .2, 16, M.conc, 20, .02, 0, false);
+
+/* ---- container A (north) & B (south): sand/stone paint, bays open to the hall ---- */
+const bay = (c) => ({ c, w: 9, t: 7.4, frame: true });
+const winBand = (c) => ({ c, w: 8, b: 4, t: 7, glass: true, frame: true });
+container(0, A.z, M.boxA, M.inL, {
+  south: [{ c: 4, w: 4, b: 3, t: 6.5, glass: true, frame: true }, { c: 6.8, w: 2.6, t: 7, frame: true }, bay(13.25), bay(23.75), bay(34.25)],
+  north: [winBand(13.25), winBand(23.75), winBand(34.25)], cargo: 'west',
+});
+container(0, B.z, M.boxA, M.inL, {
+  north: [bay(13.25), bay(23.75), bay(34.25)],
+  south: [winBand(13.25), winBand(23.75), winBand(34.25)], cargo: 'west',
+});
+// partitions inside A & B
+[8, 18.5, 29].forEach(x => { [A.z, B.z].forEach(z => box(building, .2, 7.4, 7.2, M.inL, x, 1.05 + 3.7, z)); });
+/* ---- container C: blast-scarred, dim, ends at the Honour Hall ---- */
+container(C.x, C.z, M.boxC, M.inR, {
+  west: [{ c: 0, w: 3.6, t: 7, frame: true }],
+  north: [{ c: 85, w: 1, b: 3, t: 7, glass: true, frame: true }, { c: 97, w: 1, b: 3, t: 7, glass: true, frame: true }],
+  south: [{ c: 85, w: 1, b: 3, t: 7, glass: true, frame: true }, { c: 97, w: 1, b: 3, t: 7, glass: true, frame: true }],
+  east: [{ c: 0, w: 6.6, t: 7.6 }], cargo: null, top: [{ c: 110, w: 8, d: 4 }],
+});
+// C: cargo doors swung open at the east end (exit to the lane)
+[-1, 1].forEach(k => { const d = new THREE.Group(); d.position.set(C.x + CL, .95, k * (CW / 2 - .2)); box(d, 3.7, 7.8, .15, M.boxC, 1.85, 3.9, 0); d.rotation.y = k * -Math.PI * .4 * -1; building.add(d); });
+// C partitions: curtains / thin walls with openings
+[91, 103].forEach(x => wall(building, 'z', -3.6, 3.6, x, 1.05, 7.4, M.inR, [{ c: 0, w: 3.4, t: 7 }], .15));
+
+/* ---- fly roofs (independent portal frames) ---- */
+function flyRoof(x1, x2, z1, z2, mat, clear) {
+  const g = new THREE.Group(); roofs.add(g);
+  const zc = (z1 + z2) / 2, half = (z2 - z1) / 2, slope = Math.hypot(half, RIDGE - EAVE), ang = Math.atan2(RIDGE - EAVE, half);
+  [-1, 1].forEach(s => {
+    const p = new THREE.Mesh(new THREE.BoxGeometry(x2 - x1, .15, slope), mat);
+    p.position.set((x1 + x2) / 2, (EAVE + RIDGE) / 2, zc + s * half / 2); p.rotation.x = s * ang; p.castShadow = true; p.receiveShadow = true; g.add(p);
+    if (clear) { const c = new THREE.Mesh(new THREE.PlaneGeometry(24, 2.4), M.clear); c.position.set(28, RIDGE - .55, zc + s * 1.25); c.rotation.x = -Math.PI / 2 + s * ang; g.add(c); }
+  });
+  for (let x = x1 + .5; x <= x2; x += 10) {
+    [-1, 1].forEach(s => box(site, .5, EAVE, .5, M.rhs, Math.min(x, x2 - .5), EAVE / 2, zc + s * (half - .4)));
+    [-1, 1].forEach(s => { const r = box(g, .4, .6, slope, M.rhs, Math.min(x, x2 - .5), (EAVE + RIDGE) / 2 - .4, zc + s * half / 2); r.rotation.x = s * ang; });
+  }
+  return g;
+}
+const westRoof = flyRoof(-1.5, 41.5, -17.5, 17.5, M.roof, true);
+flyRoof(77, 119, -5.5, 5.5, M.roofC, false);
+// clear the translucent strip (cut visual: brighter panel already overlays). Gables:
+wall(building, 'z', -8, 8, -.1, 0, EAVE, M.boxA, [{ c: 0, w: 8, t: 8 }], .3);
+{ // projection screen above the entry, inside
+  const s = new THREE.Mesh(new THREE.PlaneGeometry(10, 3.2), std({ color: 0xf8f8f2, emissive: 0x444440 })); s.position.set(.3, 9.8, 0); s.rotation.y = Math.PI / 2; building.add(s);
+  const sign = textTex([['C-IED TRAINING HALL', '800 84px "Big Shoulders Stencil Display", Impact, sans-serif', 64], ['44 DIV · LEFT OF BOOM', '500 36px "IBM Plex Mono", monospace', 140]], 1024, 180, '#2c3120', '#efe9d6');
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(13, 2.3), std({ map: sign })); p.position.set(-.3, 10.15, 0); p.rotation.y = -Math.PI / 2; building.add(p);
+}
+
+/* ---- Boom Court ---- */
+{
+  const f = new THREE.Mesh(new THREE.CircleGeometry(BC.r, 96), std({ map: texCourt, roughness: .9 })); f.rotation.x = -Math.PI / 2; f.position.set(BC.x, .1, 0); f.receiveShadow = true;
+  f.userData.room = 'boom'; building.add(f); pickables.push(f); ROOM.boom.floor = f;
+  box(building, 4, .2, 6, M.conc, 42, .05, 0, false); box(building, 4, .2, 5, M.conc, 76, .05, 0, false); // links
+  // sandbag ring wall, gaps east & west
+  const N = 56; for (let i = 0; i < N; i++) { const a = (i + .5) / N * Math.PI * 2; if (Math.abs(Math.sin(a)) < .2) continue;
+    const m = box(building, 1.75, 2.2, 1.3, M.sand, BC.x + Math.cos(a) * (BC.r + .4), 1.1, Math.sin(a) * (BC.r + .4)); m.rotation.y = -a + Math.PI / 2; }
+  // 8 masts + shade-sail frustum with oculus
+  for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2 + Math.PI / 8; box(building, .4, 14, .4, M.steel, BC.x + Math.cos(a) * (BC.r + 1.6), 7, Math.sin(a) * (BC.r + 1.6)); }
+  const sail = new THREE.Mesh(new THREE.CylinderGeometry(3, BC.r + 1.6, 3, 8, 1, true), M.sail); sail.position.set(BC.x, 12.5, 0); sail.rotation.y = Math.PI / 8; sail.castShadow = true; roofs.add(sail);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(3, .15, 8, 32), M.steel); ring.rotation.x = Math.PI / 2; ring.position.set(BC.x, 14, 0); roofs.add(ring);
+  // inert device
+  box(building, 3.5, 1.1, 3.5, M.conc, BC.x, .55, 0);
+  const can = new THREE.Mesh(new THREE.CylinderGeometry(.85, .85, 2.3, 24), M.inert); can.rotation.z = Math.PI / 2; can.position.set(BC.x, 2, 0); can.castShadow = true; building.add(can);
+  const band = new THREE.Mesh(new THREE.CylinderGeometry(.88, .88, .5, 24), M.yellow); band.rotation.z = Math.PI / 2; band.position.set(BC.x, 2, 0); building.add(band);
+  const tag = textTex([['INERT', '700 64px "IBM Plex Mono", monospace', 40], ['DRILL', '500 40px "IBM Plex Mono", monospace', 100]], 256, 128, '#e0b422', '#1d1d1b');
+  [-1, 1].forEach(s => { const p = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 1), std({ map: tag })); p.position.set(BC.x, .9, s * 1.77); if (s < 0) p.rotation.y = Math.PI; building.add(p); });
+  for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2 + .2; box(building, .22, 3, .22, M.stripe, BC.x + Math.cos(a) * 5, 1.5, Math.sin(a) * 5); }
+}
+
+/* ---- command wire ---- */
+box(building, BC.x - 2 - (-5), .1, .55, M.wire, (-5 + BC.x - 2) / 2, .2, 0, false);
+
+/* ---- fit-out ---- */
+for (let r = 0; r < 5; r++) for (let c = 0; c < 8; c++) {
+  const z = -6.6 + c * 1.75 + (c > 3 ? .5 : -.5), x = 4.5 + r * 2.4;
+  box(building, 1.3, 1.5, 1.3, M.seat, x, .9, z); box(building, .3, 1.5, 1.3, M.seat, x + .7, 2.2, z);
+}
+['L1', 'L3', 'L5', 'L2', 'L4', 'L6'].forEach(id => {
+  const r = ROOM[id], cx = (r.x1 + r.x2) / 2, north = r.z1 < 0, back = north ? r.z1 + .65 : r.z2 - .65;
+  box(building, 7.5, 2.6, .2, M.board, cx, 2.6, back); box(building, 5, 2.6, 2.2, M.wood, cx, 2.35, (r.z1 + r.z2) / 2 + (north ? -.6 : .6));
+});
+for (let i = 0; i < 2; i++) box(building, 6, 6.5, 1.4, M.steel, 4, 4.3, B.z + (i ? 2.6 : -2.6)); // store racks
+box(building, 3, 2.6, 2, M.wood, 2.5, 2.3, A.z - 1.5); // OIC desk
+[[84.5, -3.4], [84.5, 3.4], [97, -3.4], [97, 3.4]].forEach(([x, z]) => box(building, 9, 3.4, .2, M.board, x, 4.2, z));
+{ // Shuhada wall (north face of honour hall) + wreath plinth
+  box(building, 12, 5.6, .2, M.plaque, 110.2, 4.6, -3.45, false);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 8; c++) box(building, 1.05, .5, .08, M.gold, 105.6 + c * 1.32, 2.6 + r * 1.05, -3.32, false);
+  const t = textTex([['SHUHADA', '800 72px "Big Shoulders Stencil Display", Impact, sans-serif', 64]], 512, 128, '#1b2a1c', '#c9a24a');
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(5, 1.25), std({ map: t, emissive: 0x2a1d04, emissiveIntensity: .5 })); p.position.set(110.2, 6.8, -3.3); building.add(p);
+  box(building, 6, .9, 1.4, M.conc, 110.2, 1.5, -2.4);
+  const w = new THREE.Mesh(new THREE.TorusGeometry(.7, .2, 10, 28), std({ color: 0x2f4a22 })); w.position.set(110.2, 2.8, -2.5); building.add(w);
+}
+
+/* ---- site: forecourt, gate, generator, practical lane ---- */
+{
+  const g = new THREE.Mesh(new THREE.PlaneGeometry(900, 600), std({ map: (() => { const t = texGround.clone(); t.needsUpdate = true; t.repeat.set(26, 18); return t; })(), roughness: 1 }));
+  g.rotation.x = -Math.PI / 2; g.position.set(90, -.02, 0); g.receiveShadow = true; scene.add(g);
+  [-5, 5].forEach(z => box(site, .9, 8.4, .9, M.stripe, -4, 4.2, z)); box(site, .9, 1, 10.8, M.stripe, -4, 8.7, 0);
+  [-1, 1].forEach(s => { const pts = []; for (let i = 0; i <= 7; i++) { const t = i / 7; pts.push(new THREE.Vector3(-33 + t * 28, 3, s * (16 - t * 11))); }
+    pts.forEach(p => box(site, .3, 3.2, .3, M.stripe, p.x, 1.6, p.z));
+    for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1]; const t = box(site, a.distanceTo(b), .28, .05, M.stripe, (a.x + b.x) / 2, 2.9, (a.z + b.z) / 2, false); t.rotation.y = -Math.atan2(b.z - a.z, b.x - a.x); } });
+  const tent = new THREE.Mesh(new THREE.ConeGeometry(6, 6.5, 4, 1, true), M.tent); tent.position.set(-24, 3.25, -17); tent.rotation.y = Math.PI / 4; tent.castShadow = true; site.add(tent);
+  box(site, .2, 13, .2, M.steel, -31, 6.5, -9); box(site, 3.2, 2, .05, M.stripe, -29.3, 11.8, -9, false);
+  box(site, 6, 4, 3, M.vehicle, 98, 2, -10); box(site, 3, 4.5, 2, M.dark, 92, 2.25, -10); // gen + UPS behind C
+  box(site, 10, .1, 6, M.conc, 123, .04, 0, false);
+  const lane = new THREE.Group(); site.add(lane);
+  const dash = (x1, z1, x2, z2) => { const L = Math.hypot(x2 - x1, z2 - z1), n = Math.floor(L / 4); for (let i = 0; i < n; i += 2) { const t = (i + .5) / n; box(lane, x2 !== x1 ? 4 : .5, .1, z2 !== z1 ? 4 : .5, M.vehicle, x1 + (x2 - x1) * t, .06, z1 + (z2 - z1) * t, false); } };
+  dash(128, -30, 210, -30); dash(128, 30, 210, 30); dash(128, -30, 128, 30); dash(210, -30, 210, 30);
+  box(lane, 76, .15, 9, M.lane, 169, .06, -21, false);
+  for (let i = 0; i < 8; i++) box(lane, .3, 1.2, .3, M.stripe, 134 + i * 10, .6, -16);
+  box(lane, 22, 1.5, 9, M.road, 142, .75, 8);
+  const pipe = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.5, 11, 24, 1, true), std({ color: 0x8d8a80, side: THREE.DoubleSide })); pipe.rotation.x = Math.PI / 2; pipe.position.set(142, .9, 8); lane.add(pipe);
+  box(lane, 1, 4, 1, M.steel, 162, 2, 2); box(lane, 13, .4, .4, M.stripe, 168.5, 3.6, 2, false);
+  box(lane, 11, 4, 6, M.vehicle, 169, 3, 10); box(lane, 6, 2.5, 5.6, M.vehicle, 167, 6.2, 10);
+  for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; box(lane, .3, 3, .3, M.stripe, 195 + Math.cos(a) * 8, 1.5, 8 + Math.sin(a) * 8); }
+  box(lane, 1.3, .8, 1, M.inert, 195, .4, 8);
+}
+
+/* ---- lighting ---- */
+const hemi = new THREE.HemisphereLight(0xf6f1e2, 0x8f8770, 1.1); scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xfff3dc, 2.6); sun.position.set(30, 120, 90); sun.target.position.set(70, 0, 0); scene.add(sun, sun.target);
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); Object.assign(sun.shadow.camera, { left: -130, right: 150, top: 90, bottom: -90, near: 10, far: 400 });
+sun.shadow.bias = -.0004; sun.shadow.normalBias = .3;
+const interior = [];
+const pl = (x, y, z, col, I, d) => { const l = new THREE.PointLight(col, I, d, 1.6); l.position.set(x, y, z); scene.add(l); interior.push([l, I]); };
+[[8, 0], [24, 0], [36, 0], [13, -12], [24, -12], [34, -12], [13, 12], [24, 12], [34, 12], [4, -12]].forEach(([x, z]) => pl(x, 8, z, 0xfff6e6, 120, 30));
+[[84, 0], [97, 0]].forEach(([x, z]) => pl(x, 7.5, z, 0xffc98f, 22, 14));
+const spot = new THREE.SpotLight(0xffe2c8, 900, 40, .5, .6, 1.6); spot.position.set(BC.x, 15, 0); spot.target.position.set(BC.x, 0, 0); scene.add(spot, spot.target); interior.push([spot, 900]);
+const hs = new THREE.SpotLight(0xffd59a, 500, 20, .7, .7, 1.6); hs.position.set(110, 9, 2); hs.target.position.set(110, 4, -3.4); scene.add(hs, hs.target); interior.push([hs, 500]);
+const red = new THREE.PointLight(0xff3020, 40, 14, 1.6); red.position.set(BC.x, 1.5, 0); scene.add(red);
+
+/* ---- labels ---- */
+function label(html, x, y, z, cls = 'lbl') { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; const o = new CSS2DObject(d); o.position.set(x, y, z); scene.add(o); return o; }
+ROOMS.forEach(r => label(`${r.name.toUpperCase()}`, (r.x1 + r.x2) / 2, r.id === 'boom' ? 4.4 : 3.4, (r.z1 + r.z2) / 2 + (r.id === 'lane' ? -10 : r.id === 'wire' ? 3 : 0), r.zone === 'right' ? 'lbl dark' : 'lbl'));
+label('CONTAINER A · 40 ft', 20, 10, -16.5, 'lbl c'); label('CONTAINER B · 40 ft', 20, 10, 16.5, 'lbl c'); label('CONTAINER C · 40 ft', 98, 10.5, 4.5, 'lbl c');
+label('CORDON GATE', -4, 12, 0); label('GEN · UPS', 95, 6, -10);
+label('LEFT OF BOOM<small>Detect · Prevent — bright, open</small>', 20, 24, -4, 'zone l');
+label('BOOM<small>The moment</small>', BC.x, 24, -4, 'zone b');
+label('RIGHT OF BOOM<small>Respond · Remember — dim, quiet</small>', 98, 22, -4, 'zone r');
+
+/* ---- info / interaction ---- */
+const $ = id => document.getElementById(id);
+function showInfo(r, hint) {
+  const z = ZONES[r.zone];
+  $('i-zone').innerHTML = `<i style="background:${z.col}"></i>${z.name}`; $('i-name').textContent = r.name; $('i-dims').textContent = r.dims; $('i-desc').textContent = r.desc;
+  $('i-hint').textContent = hint || 'Click another room, or press Follow the wire to walk the route.';
+}
+let fly = null;
+const flyTo = (p, t, d = 1300) => fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: p, t1: t, s: performance.now(), d: REDUCED ? 1 : d };
+const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+const VIEWS = {
+  ext: () => [V(-25, 48, 105), V(62, 4, 0)],
+  cut: () => [V(42, 92, 92), V(62, 0, 3)],
+  plan: () => { const vf = THREE.MathUtils.degToRad(camera.fov) / 2, span = 250, dH = (span / 2) / Math.tan(vf) / camera.aspect, dV = 70 / Math.tan(vf); return [V(88, Math.max(dH, dV), .01), V(88, 0, 0)]; },
+};
+let roofOn = false, dusk = false;
+const setRoof = on => { roofOn = on; roofs.visible = on; $('t-roof').setAttribute('aria-pressed', on); };
+function setView(v) { stopWalk(); ['ext', 'cut', 'plan'].forEach(k => $('v-' + k).setAttribute('aria-pressed', k === v)); setRoof(v === 'ext'); const [p, t] = VIEWS[v](); flyTo(p, t); }
+$('v-ext').onclick = () => setView('ext'); $('v-cut').onclick = () => setView('cut'); $('v-plan').onclick = () => setView('plan');
+$('t-roof').onclick = () => setRoof(!roofOn);
+$('t-lbl').onclick = e => { const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', on); labelsEl.classList.toggle('hide-labels', !on); };
+const skyCol = () => getComputedStyle(document.documentElement).getPropertyValue('--sky').trim() || '#e4dfcf';
+function applyLight() {
+  const sky = dusk ? new THREE.Color(0x2b2a33) : new THREE.Color(skyCol());
+  scene.background = sky; scene.fog = new THREE.Fog(sky, 260, 800);
+  sun.intensity = dusk ? .25 : 2.6; hemi.intensity = dusk ? .18 : 1.1; sun.color.set(dusk ? 0x8fa0d0 : 0xfff3dc);
+  interior.forEach(([l, I]) => l.intensity = I * (dusk ? 1.2 : .7)); renderer.toneMappingExposure = dusk ? 1.25 : 1;
+}
+$('t-dusk').onclick = e => { dusk = !dusk; e.currentTarget.setAttribute('aria-pressed', dusk); applyLight(); };
+new MutationObserver(applyLight).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyLight);
+
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2();
+let selected = null, downAt = null;
+function pick(ev) {
+  const r = renderer.domElement.getBoundingClientRect();
+  mouse.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(mouse, camera);
+  const hits = ray.intersectObjects([building, site, ...(roofOn ? [roofs] : [])], true).filter(h => h.object.visible && h.object.material !== M.glass && h.object.material !== M.clear);
+  for (const h of hits) { if (h.object.userData.room) return ROOM[h.object.userData.room]; return null; }
+  return null;
+}
+function select(r) {
+  if (selected?.floor) selected.floor.material.emissive.setHex(0); selected = r; if (!r) return;
+  if (r.floor) { r.floor.material.emissive = new THREE.Color(0x8a6f1a); r.floor.material.emissiveIntensity = .35; }
+  showInfo(r);
+  const cx = (r.x1 + r.x2) / 2, cz = (r.z1 + r.z2) / 2, s = Math.max(r.x2 - r.x1, r.z2 - r.z1);
+  if (roofOn && !r.site) setRoof(false);
+  flyTo(V(cx + s * .3, 14 + s * 1.1, cz + 14 + s * .9), V(cx, 0, cz));
+}
+renderer.domElement.addEventListener('pointerdown', e => downAt = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerup', e => { if (!downAt || walk) return; const m = Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]); downAt = null; if (m < 6) { const r = pick(e); if (r) select(r); } });
+let hv = 0; renderer.domElement.addEventListener('pointermove', e => { if (walk || e.pointerType !== 'mouse') return; const n = performance.now(); if (n - hv < 60) return; hv = n; renderer.domElement.style.cursor = pick(e) ? 'pointer' : 'grab'; });
+
+/* ---- Follow the wire ---- */
+const EYE = 5.4;
+const route = new THREE.CatmullRomCurve3([[-45, 8, 0], [-22, EYE + .5, 0], [-6, EYE, 0], [3, EYE, 0], [16, EYE, 0], [28, EYE, 0], [40, EYE, 0], [48, EYE, -2], [56, EYE + .5, -8], [64, EYE, -7], [71, EYE, -1],
+  [79, EYE + .4, 0], [91, EYE + .4, 0], [103, EYE + .4, 0], [108, EYE + .4, 1], [112, EYE + .4, 1.2], [116, EYE + .4, 0], [122, EYE, 0], [134, EYE + 2, 0], [148, 13, 14]].map(a => V(...a)), false, 'centripetal', .4);
+const routeLen = route.getLength(); let walk = null; const look = new THREE.Vector3();
+const stageAt = x => x < -6 ? 'fore' : x < 16 ? 'brief' : x < 26 ? 'L1' : x < 41 ? 'L5' : x < 76 ? 'boom' : x < 91 ? 'R12' : x < 103 ? 'R3' : x < 119 ? 'honour' : 'lane';
+const hints = { brief: 'Through the gate into the hall. The screen hangs above the door.', L1: 'Left: L1 Network, L3 Emplace · right: L2 Device, L4 Spot.', L5: 'Left: L5 Search · right: L6 Clear.', boom: 'The moment. The cordon rings around the inert device.', R12: 'Left: R1 Care · right: R2 Exploit.', R3: 'Case studies and lessons.', honour: 'Remember the fallen.', lane: 'Out through the cargo doors to drill it straight away.' };
+function startWalk() {
+  if (walk) return stopWalk(); select(null);
+  walk = { t: 0, prev: roofOn, st: '' }; setRoof(true); controls.enabled = false; fly = null; labelsEl.classList.add('walking');
+  look.copy(route.getPointAt(.03)); $('v-walk').setAttribute('aria-pressed', 'true'); $('v-walk').textContent = 'Stop walk ■';
+  ['ext', 'cut', 'plan'].forEach(k => $('v-' + k).setAttribute('aria-pressed', 'false'));
+}
+function stopWalk(done) {
+  if (!walk) return; const prev = walk.prev; walk = null; controls.enabled = true; labelsEl.classList.remove('walking');
+  $('v-walk').setAttribute('aria-pressed', 'false'); $('v-walk').textContent = 'Follow the wire ▶'; document.querySelector('#walkbar div').style.width = '0'; setRoof(prev);
+  const d = new THREE.Vector3(); camera.getWorldDirection(d); controls.target.copy(camera.position).addScaledVector(d, 25);
+  if (done) { setRoof(false); const [p, t] = VIEWS.cut(); flyTo(p, t); }
+}
+$('v-walk').onclick = startWalk; addEventListener('keydown', e => { if (e.key === 'Escape') stopWalk(); });
+
+/* ---- loop ---- */
+function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h); css.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+new ResizeObserver(resize).observe(stage); resize(); applyLight();
+const clock = new THREE.Clock();
+function loop() {
+  const dt = Math.min(clock.getDelta(), .05), now = performance.now();
+  if (walk) {
+    walk.t = Math.min(1, walk.t + dt * (REDUCED ? 25 : 8) / routeLen);
+    const p = route.getPointAt(walk.t), ahead = route.getPointAt(Math.min(1, walk.t + 9 / routeLen));
+    if (p.x > 105 && p.x < 114) ahead.set(110.2, 4.5, -3.4);
+    look.lerp(ahead, 1 - Math.pow(.02, dt)); camera.position.copy(p); camera.lookAt(look);
+    document.querySelector('#walkbar div').style.width = (walk.t * 100).toFixed(1) + '%';
+    const st = stageAt(p.x); if (st !== walk.st) { walk.st = st; showInfo(ROOM[st], hints[st] || 'Following the wire…'); }
+    if (walk.t >= 1) stopWalk(true);
+  } else {
+    if (fly) { const k = Math.min(1, (now - fly.s) / fly.d), e = ease(k); camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.t0, fly.t1, e); if (k >= 1) fly = null; }
+    controls.update();
+  }
+  red.intensity = 40 * (.75 + .25 * Math.sin(now / 600));
+  renderer.render(scene, camera); css.render(scene, camera); requestAnimationFrame(loop);
+}
+loop(); window.__ready = true;
+</script>
+</body></html>
