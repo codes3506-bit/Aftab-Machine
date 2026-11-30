@@ -7,7 +7,7 @@ clips = json.loads(subprocess.check_output(['node', '-e', "const {CLIPS}=require
 files, missing = [], 0
 for i, (name, n, reuse) in enumerate(clips):
     out = os.path.join(V, 'clip_%02d_%s.mp4' % (i, name)); files.append(out)
-    if reuse: d, f0 = os.path.normpath(os.path.join(V, 'frames', reuse['dir'])), reuse['f0']
+    if reuse: d, f0 = os.path.normpath(os.path.join(V, reuse['dir'])), reuse['f0']
     else: d, f0 = os.path.join(V, 'frames', '%02d' % i), 0
     have = sum(os.path.exists(os.path.join(d, '%05d.jpg' % f)) for f in range(f0, f0 + n))
     if have < n: print(f'{i:02d} {name}: {have}/{n}'); missing += n - have; continue
