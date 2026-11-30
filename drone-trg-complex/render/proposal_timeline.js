@@ -196,7 +196,7 @@ for (const c of CLIPS) if (towerClips[c.name]) { c.dur = TD_; c.fn = towerClips[
 // v5: interiors are reused from the v4 4K render (frames dir, first frame, frame count)
 const V4 = '../proposal4/frames/';
 const REUSE = { foyer: ['08', 0, 140], simulator: ['09', 0, 160], tower_office: ['10', 30, 150], tower_store: ['11', 30, 150],
-                tower_washrooms: ['12', 30, 150], tower_battery: ['13', 30, 150], hall_360: ['14', 0, 150] };
+                tower_washrooms: ['12', 30, 150], tower_battery: ['13', 30, 150], hall_360: ['14', 0, 146] };
 for (const c of CLIPS) if (REUSE[c.name]) { const [d, f0, n] = REUSE[c.name]; c.reuse = { dir: V4 + d, f0, n }; c.dur = n / 30; }
 // order: interiors flow foyer -> simulator -> office (NE) -> store (SE) -> washrooms (NW) -> battery (SW) -> lecture hall
 const total = CLIPS.reduce((a, c) => a + c.dur, 0) - XF * (CLIPS.length - 1);
