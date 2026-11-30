@@ -24,6 +24,6 @@ for i in range(1, len(files)):
 total = off + durs[-1]
 fc.append(f'{prev}fade=t=in:st=0:d=0.8,fade=t=out:st={total - 1.0:.3f}:d=1.0[v]')
 subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error'] + inputs + ['-filter_complex', ';'.join(fc), '-map', '[v]', '-map', f'{len(files)}:a',
-                       '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-tune', 'film', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
+                       '-c:v', 'libx264', '-preset', 'medium', '-b:v', '20M', '-maxrate', '26M', '-bufsize', '40M', '-tune', 'film', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
                        '-c:a', 'aac', '-b:a', '192k', '-shortest', OUTF])
 print(OUTF, round(total, 2), 's', os.path.getsize(OUTF) // 1024 // 1024, 'MB')
