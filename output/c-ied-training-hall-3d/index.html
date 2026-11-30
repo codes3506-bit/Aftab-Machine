@@ -1,0 +1,803 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"></head><body>
+<title>C-IED Training Hall 3D</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: full-height model viewer; drawing-sheet header, floating drafting panels over the 3D stage */
+:root{
+  --bg:#ece7d8; --panel:#f8f5ec; --ink:#23251c; --muted:#5d5f4e; --line:#cdc4aa;
+  --olive:#4b5a29; --red:#ad252a; --dim:#4a4944; --sky:#e4dfcf; --chip:#e3dcc6;
+  --display:"Big Shoulders Stencil Display","Impact","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#15160f; --panel:#1f2017; --ink:#ebe5d1; --muted:#a3a18c; --line:#3a3b2b;
+  --olive:#a3b86c; --red:#e2575c; --dim:#8e8b80; --sky:#1a1b14; --chip:#2a2b20; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#15160f; --panel:#1f2017; --ink:#ebe5d1; --muted:#a3a18c; --line:#3a3b2b;
+  --olive:#a3b86c; --red:#e2575c; --dim:#8e8b80; --sky:#1a1b14; --chip:#2a2b20; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;overflow:hidden}
+#app{height:100%;display:grid;grid-template-rows:auto 1fr}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:6px 24px;
+  padding-block:10px 8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  border-bottom:1px solid var(--line)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.4vw,40px);line-height:.95;letter-spacing:.01em;margin:0;text-wrap:balance}
+.sub{color:var(--olive);font-weight:500;margin-top:4px;font-size:13px}
+.meta{font-family:var(--mono);font-size:11px;color:var(--muted);text-align:right;line-height:1.5}
+.meta b{color:var(--ink);font-weight:500;letter-spacing:.14em}
+#stage{position:relative;min-height:0;overflow:hidden}
+#stage canvas{display:block}
+#labels{position:absolute;inset:0;pointer-events:none}
+.lbl{font-family:var(--mono);font-size:10.5px;line-height:1.25;text-align:center;color:#24261d;background:rgba(248,245,236,.88);
+  border:1px solid rgba(0,0,0,.18);padding:2px 6px;white-space:nowrap;border-radius:2px}
+.lbl.dark{background:rgba(40,39,35,.88);color:#e9e3cf;border-color:rgba(255,255,255,.15)}
+.lbl b{font-weight:500;letter-spacing:.04em}
+.zone{font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:.02em;text-align:center;line-height:1;
+  text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.zone small{display:block;font-family:var(--body);font-weight:500;font-size:11px;letter-spacing:.02em;margin-top:3px;color:#3a3b31;text-shadow:none}
+.zone.l{color:#4b5a29}.zone.b{color:#ad252a}.zone.r{color:#3e3d39}
+.hide-labels .lbl{display:none}
+.walking .lbl,.walking .zone{display:none}
+.panel{position:absolute;background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.12)}
+#dock{left:max(12px,env(safe-area-inset-left,0px));bottom:12px;padding:10px;display:flex;flex-direction:column;gap:8px;max-width:calc(100% - 24px)}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cap{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);min-width:44px}
+button{font:500 12.5px var(--body);color:var(--ink);background:var(--chip);border:1px solid var(--line);padding:6px 10px;cursor:pointer;border-radius:2px}
+button:hover{border-color:var(--olive)}
+button[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button.wire{background:var(--red);color:#fff;border-color:var(--red)}
+button.wire[aria-pressed="true"]{background:var(--ink);border-color:var(--ink)}
+#info{right:max(12px,env(safe-area-inset-right,0px));top:12px;width:300px;max-width:calc(100% - 24px);padding:14px 16px 14px}
+#info .eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+#info .eyebrow i{display:inline-block;width:8px;height:8px;margin-right:6px;vertical-align:0;font-style:normal}
+#info h2{font-family:var(--display);font-weight:800;font-size:28px;line-height:1;margin:6px 0 2px;letter-spacing:.01em}
+#info .dims{font-family:var(--mono);font-size:11.5px;color:var(--olive);font-variant-numeric:tabular-nums}
+#info p{margin:8px 0 0;line-height:1.5;color:var(--ink);font-size:13px}
+#info .hint{color:var(--muted);font-size:12px;margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+#chain{display:flex;gap:2px;margin-top:10px}
+#chain span{flex:1;height:6px;background:var(--line)}
+#chain span.on{background:var(--olive)}
+#chain span.boom{background:var(--red)}
+#chain span.r.on{background:var(--dim)}
+#walkbar{position:absolute;left:0;right:0;top:0;height:3px;background:transparent}
+#walkbar div{height:100%;width:0;background:var(--red)}
+#legend{left:max(12px,env(safe-area-inset-left,0px));top:12px;padding:8px 10px;display:flex;gap:12px;flex-wrap:wrap;font-size:11.5px;color:var(--muted)}
+#legend span{display:flex;align-items:center;gap:6px}
+#legend i{width:14px;height:10px;display:inline-block;border:1px solid rgba(0,0,0,.2)}
+#loading{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--mono);color:var(--muted);font-size:12px;letter-spacing:.1em}
+@media (max-width:720px){
+  #info{top:auto;bottom:12px;right:12px;left:12px;width:auto;padding:10px 12px}
+  #info p{display:none}
+  #info.open p{display:block}
+  #info h2{font-size:22px}
+  #dock{top:12px;bottom:auto;left:12px;right:12px}
+  #legend{display:none}
+  .meta{text-align:left}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div id="app">
+  <header>
+    <div>
+      <h1>C-IED TRAINING HALL — 44 DIV</h1>
+      <div class="sub">Bldg theme “LEFT OF BOOM” · follow the wire, break the chain, remember the fallen</div>
+    </div>
+    <div class="meta"><b>RESTD</b><br>3D model of Anx A · Line Plan<br>198 × 50 ft · bays 20 × 20 ft · approx 8,350 sft</div>
+  </header>
+  <div id="stage">
+    <div id="loading">BUILDING MODEL…</div>
+    <div id="labels"></div>
+    <div id="walkbar"><div></div></div>
+
+    <div class="panel" id="legend" aria-label="Legend">
+      <span><i style="background:#ded6c1"></i>Stone · left wing</span>
+      <span><i style="background:#3d3c38"></i>Blast-scarred render · right wing</span>
+      <span><i style="background:#ad252a"></i>Command wire</span>
+    </div>
+
+    <div class="panel" id="info" aria-live="polite">
+      <div class="eyebrow" id="i-zone"><i style="background:#4b5a29"></i>Overview</div>
+      <h2 id="i-name">The route</h2>
+      <div class="dims" id="i-dims">198 ft × 50 ft · covered approx 8,350 sft</div>
+      <p id="i-desc">The building is a timeline of one IED attack. Left of the boom is where soldiers can stop it, so that wing is bright and open. The Boom Court is the moment of the blast. Right of the boom is response and loss, dim and quiet, ending at the Honour Hall.</p>
+      <div id="chain" aria-hidden="true"></div>
+      <div class="hint" id="i-hint">Drag to orbit · scroll or pinch to zoom · click a room for its brief.</div>
+    </div>
+
+    <div class="panel" id="dock">
+      <div class="row"><span class="cap">View</span>
+        <button id="v-ext">Exterior</button>
+        <button id="v-cut" aria-pressed="true">Cutaway</button>
+        <button id="v-plan">Plan</button>
+        <button id="v-walk" class="wire">Follow the wire ▶</button>
+      </div>
+      <div class="row"><span class="cap">Show</span>
+        <button id="t-roof" aria-pressed="false">Roof</button>
+        <button id="t-lbl" aria-pressed="true">Labels</button>
+        <button id="t-dusk" aria-pressed="false">Dusk</button>
+        <button id="t-site" aria-pressed="true">Site</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+/* ---------- units: 1 unit = 1 ft. x runs along the route (W→E), z across (N = -z) ---------- */
+const H = 14;          // wall height (ft)
+const T = 0.9;         // wall thickness
+const PAR = 1.6;       // parapet above roof
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const stage = document.getElementById('stage');
+const labelsEl = document.getElementById('labels');
+
+/* ---------- renderer / scene ---------- */
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
+stage.prepend(renderer.domElement);
+
+const css = new CSS2DRenderer({ element: labelsEl });
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(42, 1, 0.5, 3000);
+camera.position.set(95, 150, 135);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(110, 0, 0);
+controls.enableDamping = true;
+controls.maxPolarAngle = Math.PI * 0.495;
+controls.minDistance = 8;
+controls.maxDistance = 700;
+
+/* ---------- procedural textures ---------- */
+function canvasTex(w, h, draw, rep = true) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const g = c.getContext('2d'); draw(g, w, h);
+  const t = new THREE.CanvasTexture(c);
+  if (rep) t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.anisotropy = renderer.capabilities.getMaxAnisotropy();
+  return t;
+}
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+function noise(g, w, h, n, a, light) {
+  for (let i = 0; i < n; i++) {
+    g.fillStyle = light ? `rgba(255,255,255,${rnd() * a})` : `rgba(0,0,0,${rnd() * a})`;
+    g.fillRect(rnd() * w, rnd() * h, 1 + rnd() * 2, 1 + rnd() * 2);
+  }
+}
+function crack(g, x, y, ang, len, width, col) {
+  g.strokeStyle = col; g.lineWidth = width; g.lineCap = 'round';
+  g.beginPath(); g.moveTo(x, y);
+  let px = x, py = y, a = ang;
+  const steps = 10 + Math.floor(rnd() * 8);
+  for (let i = 0; i < steps; i++) {
+    a += (rnd() - .5) * .7;
+    px += Math.cos(a) * len / steps; py += Math.sin(a) * len / steps;
+    g.lineTo(px, py);
+    if (rnd() < .18 && width > .8) { g.stroke(); crack(g, px, py, a + (rnd() - .5) * 1.8, len * .35, width * .6, col); g.beginPath(); g.moveTo(px, py); }
+  }
+  g.stroke();
+}
+// ashlar stone: 512px = 8 ft
+const texStone = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#d8cfb8'; g.fillRect(0, 0, w, h);
+  const ch = 128;
+  for (let r = 0; r < 4; r++) {
+    const off = r % 2 ? 128 : 0;
+    for (let c = -1; c < 3; c++) {
+      const x = c * 256 + off;
+      const v = 200 + Math.floor(rnd() * 26);
+      g.fillStyle = `rgb(${v + 14},${v + 6},${v - 18})`;
+      g.fillRect(x + 3, r * ch + 3, 250, ch - 6);
+    }
+  }
+  noise(g, w, h, 9000, .08, false); noise(g, w, h, 5000, .12, true);
+});
+// blast-scarred dark render: 512px = 10 ft
+const texScar = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#3d3c38'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 60; i++) {
+    const r = 6 + rnd() * 40, x = rnd() * w, y = rnd() * h;
+    const gr = g.createRadialGradient(x, y, 0, x, y, r);
+    gr.addColorStop(0, rnd() < .5 ? 'rgba(20,19,17,.55)' : 'rgba(110,104,92,.35)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r);
+  }
+  for (let i = 0; i < 26; i++) { // fragment pocks
+    const x = rnd() * w, y = rnd() * h, r = 2 + rnd() * 6;
+    g.fillStyle = 'rgba(140,132,118,.55)'; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+    g.fillStyle = 'rgba(15,14,12,.7)'; g.beginPath(); g.arc(x + 1, y + 1, r * .55, 0, 7); g.fill();
+  }
+  for (let i = 0; i < 6; i++) crack(g, rnd() * w, rnd() * h, rnd() * 6.28, 120 + rnd() * 160, 1.6, 'rgba(10,10,9,.8)');
+  const s = g.createLinearGradient(0, 0, 0, h); s.addColorStop(0, 'rgba(0,0,0,.35)'); s.addColorStop(.4, 'rgba(0,0,0,0)');
+  g.fillStyle = s; g.fillRect(0, 0, w, h);
+  noise(g, w, h, 14000, .18, false); noise(g, w, h, 6000, .07, true);
+});
+// board-marked concrete for the Boom Court drum: 512px = 10 ft
+const texConc = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#a9a291'; g.fillRect(0, 0, w, h);
+  for (let y = 0; y < h; y += 32) { g.fillStyle = `rgba(0,0,0,${.03 + rnd() * .05})`; g.fillRect(0, y, w, 2); }
+  noise(g, w, h, 12000, .12, false); noise(g, w, h, 6000, .1, true);
+  for (let i = 0; i < 3; i++) crack(g, rnd() * w, h, -Math.PI / 2 + (rnd() - .5), 200, 1.4, 'rgba(30,28,25,.7)');
+});
+const tile = (base, line) => canvasTex(256, 256, (g, w, h) => {
+  g.fillStyle = base; g.fillRect(0, 0, w, h);
+  noise(g, w, h, 2500, .05, false);
+  g.fillStyle = line; g.fillRect(0, 0, w, 2); g.fillRect(0, 0, 2, h); g.fillRect(0, 127, w, 2); g.fillRect(127, 0, 2, h);
+});
+const texFloorL = tile('#ece7d9', '#d3cbb6');   // 256px = 4 ft
+const texFloorR = tile('#5f5c55', '#4f4c46');
+const texFloorC = tile('#e2dccb', '#cdc5ae');
+const texStripe = canvasTex(128, 128, (g, w, h) => {
+  g.fillStyle = '#f4f1e8'; g.fillRect(0, 0, w, h); g.fillStyle = '#b3262b';
+  for (let i = -2; i < 4; i++) { g.beginPath(); g.moveTo(i * 64, 0); g.lineTo(i * 64 + 32, 0); g.lineTo(i * 64 + 32 + 128, h); g.lineTo(i * 64 + 128, h); g.fill(); }
+});
+const texGround = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#cfc5a6'; g.fillRect(0, 0, w, h);
+  noise(g, w, h, 30000, .1, false); noise(g, w, h, 15000, .1, true);
+});
+// Boom Court floor: 1024px = 40 ft disc. Crack lines radiate, dashed cordon rings.
+const texBoom = canvasTex(1024, 1024, (g, w, h) => {
+  const cx = w / 2, cy = h / 2, ft = w / 40;
+  const gr = g.createRadialGradient(cx, cy, 0, cx, cy, w / 2);
+  gr.addColorStop(0, '#9f957c'); gr.addColorStop(.18, '#c9bfa4'); gr.addColorStop(1, '#ddd4bb');
+  g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  noise(g, w, h, 40000, .08, false);
+  // scorch
+  const sc = g.createRadialGradient(cx, cy, 0, cx, cy, 5 * ft);
+  sc.addColorStop(0, 'rgba(25,22,18,.85)'); sc.addColorStop(1, 'rgba(25,22,18,0)');
+  g.fillStyle = sc; g.beginPath(); g.arc(cx, cy, 5 * ft, 0, 7); g.fill();
+  // radiating cracks
+  for (let i = 0; i < 16; i++) {
+    const a = i / 16 * Math.PI * 2 + (rnd() - .5) * .25;
+    crack(g, cx + Math.cos(a) * 2 * ft, cy + Math.sin(a) * 2 * ft, a, (14 + rnd() * 4) * ft, i % 2 ? 2.2 : 3.4, 'rgba(38,33,27,.85)');
+  }
+  // spoke joints (8, as drawn on the plan)
+  g.strokeStyle = 'rgba(90,82,66,.55)'; g.lineWidth = 3;
+  for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2 + Math.PI / 8; g.beginPath(); g.moveTo(cx + Math.cos(a) * 9 * ft, cy + Math.sin(a) * 9 * ft); g.lineTo(cx + Math.cos(a) * 20 * ft, cy + Math.sin(a) * 20 * ft); g.stroke(); }
+  // cordon rings
+  g.strokeStyle = '#b3262b'; g.lineWidth = 7; g.setLineDash([26, 18]);
+  [5, 10, 15].forEach(r => { g.beginPath(); g.arc(cx, cy, r * ft, 0, 7); g.stroke(); });
+  g.setLineDash([]);
+  g.fillStyle = 'rgba(179,38,43,.9)'; g.font = '600 26px "IBM Plex Mono", monospace'; g.textAlign = 'center';
+  [['CONFIRM', 0], ['CLEAR', 72], ['CORDON', 144], ['CHECK', 216], ['CONTROL', 288]].forEach(([t, d]) => {
+    const a = (d - 90) * Math.PI / 180; g.save(); g.translate(cx + Math.cos(a) * 17.5 * ft, cy + Math.sin(a) * 17.5 * ft); g.rotate(a + Math.PI / 2); g.fillText(t, 0, 0); g.restore();
+  });
+}, false);
+function textTex(lines, w, h, bg, fg, font) {
+  return canvasTex(w, h, (g) => {
+    g.fillStyle = bg; g.fillRect(0, 0, w, h); g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle';
+    lines.forEach(([t, size, y, f]) => { g.font = `${size}px ${f || font}`; g.fillText(t, w / 2, y); });
+  }, false);
+}
+
+/* ---------- materials ---------- */
+const M = {
+  stone: new THREE.MeshStandardMaterial({ map: texStone, roughness: .92 }),
+  scar: new THREE.MeshStandardMaterial({ map: texScar, roughness: .97 }),
+  conc: new THREE.MeshStandardMaterial({ map: texConc, roughness: .95 }),
+  plasterL: new THREE.MeshStandardMaterial({ color: 0xf3efe5, roughness: .9 }),
+  plasterR: new THREE.MeshStandardMaterial({ color: 0x7d7970, roughness: .95 }),
+  roofL: new THREE.MeshStandardMaterial({ color: 0xcbc3ad, roughness: .95 }),
+  roofR: new THREE.MeshStandardMaterial({ color: 0x47463f, roughness: .95 }),
+  glass: new THREE.MeshPhysicalMaterial({ color: 0xbfd6da, roughness: .05, metalness: 0, transparent: true, opacity: .28, side: THREE.DoubleSide, depthWrite: false }),
+  wire: new THREE.MeshStandardMaterial({ color: 0xc0262c, emissive: 0xd0141c, emissiveIntensity: 1.4, roughness: .5 }),
+  stripe: new THREE.MeshStandardMaterial({ map: texStripe, roughness: .7 }),
+  steel: new THREE.MeshStandardMaterial({ color: 0x5a5c55, roughness: .5, metalness: .6 }),
+  wood: new THREE.MeshStandardMaterial({ color: 0x8a6a45, roughness: .8 }),
+  seat: new THREE.MeshStandardMaterial({ color: 0x4b5a29, roughness: .8 }),
+  board: new THREE.MeshStandardMaterial({ color: 0x2f3324, roughness: .8 }),
+  plaque: new THREE.MeshStandardMaterial({ color: 0x1b2a1c, roughness: .4, metalness: .2 }),
+  gold: new THREE.MeshStandardMaterial({ color: 0xc9a24a, roughness: .35, metalness: .8, emissive: 0x3a2a08, emissiveIntensity: .4 }),
+  inert: new THREE.MeshStandardMaterial({ color: 0x3a4a2a, roughness: .6 }),
+  yellow: new THREE.MeshStandardMaterial({ color: 0xe0b422, roughness: .6, emissive: 0x3d2c00, emissiveIntensity: .3 }),
+  tent: new THREE.MeshStandardMaterial({ color: 0x6e7340, roughness: .95, side: THREE.DoubleSide }),
+  road: new THREE.MeshStandardMaterial({ color: 0x8f8775, roughness: 1 }),
+  lane: new THREE.MeshStandardMaterial({ color: 0xb8a985, roughness: 1 }),
+  grass: new THREE.MeshStandardMaterial({ color: 0xb9bd95, roughness: 1 }),
+  gravel: new THREE.MeshStandardMaterial({ color: 0xd9cfb2, roughness: 1 }),
+  vehicle: new THREE.MeshStandardMaterial({ color: 0x5b6440, roughness: .7 }),
+  dark: new THREE.MeshStandardMaterial({ color: 0x1d1d1b, roughness: .8 }),
+};
+
+/* ---------- geometry helpers ---------- */
+// Box with UVs scaled to world feet so textures tile at true size.
+function boxGeo(w, h, d, s) {
+  const g = new THREE.BoxGeometry(w, h, d);
+  if (!s) return g;
+  const uv = g.attributes.uv; const dims = [[d, h], [d, h], [w, d], [w, d], [w, h], [w, h]];
+  for (let f = 0; f < 6; f++) for (let i = 0; i < 4; i++) {
+    const k = f * 4 + i; uv.setXY(k, uv.getX(k) * dims[f][0] / s, uv.getY(k) * dims[f][1] / s);
+  }
+  return g;
+}
+const scaleOf = m => m.map === texStone ? 8 : m.map === texScar ? 10 : m.map === texConc ? 10 : m.map === texStripe ? 3 : 0;
+function box(parent, w, h, d, mat, x, y, z, cast = true) {
+  const m = new THREE.Mesh(boxGeo(w, h, d, scaleOf(mat)), mat);
+  m.position.set(x, y, z); m.castShadow = cast; m.receiveShadow = true; parent.add(m); return m;
+}
+/** Straight wall with openings. axis 'x': runs along x from a1→a2 at z=c; axis 'z': along z at x=c.
+ *  opens: [{c: centre, w: width, b: sill height, t: head height, glass}] */
+function wall(parent, axis, a1, a2, c, h, mat, opens = [], thick = T) {
+  const seg = (s, e, y0, y1) => {
+    const L = e - s, Hh = y1 - y0; if (L < .05 || Hh < .05) return;
+    if (axis === 'x') box(parent, L, Hh, thick, mat, (s + e) / 2, (y0 + y1) / 2, c);
+    else box(parent, thick, Hh, L, mat, c, (y0 + y1) / 2, (s + e) / 2);
+  };
+  let cur = a1;
+  [...opens].sort((p, q) => p.c - q.c).forEach(o => {
+    const s = o.c - o.w / 2, e = o.c + o.w / 2, b = o.b || 0, t = Math.min(o.t || 8, h);
+    seg(cur, s, 0, h); if (b > 0) seg(s, e, 0, b); seg(s, e, t, h); cur = e;
+    if (o.glass) {
+      const gp = new THREE.Mesh(new THREE.PlaneGeometry(o.w, t - b), M.glass);
+      gp.position.set(axis === 'x' ? o.c : c, (b + t) / 2, axis === 'x' ? c : o.c);
+      if (axis === 'z') gp.rotation.y = Math.PI / 2;
+      parent.add(gp);
+    }
+  });
+  seg(cur, a2, 0, h);
+}
+
+/* ---------- groups ---------- */
+const building = new THREE.Group(); scene.add(building);
+const roofs = new THREE.Group(); scene.add(roofs);
+const site = new THREE.Group(); scene.add(site);
+const pickables = [];
+
+/* ---------- room data (from Anx A line plan) ---------- */
+const ZONES = {
+  out: { name: 'Approach', col: '#7a6f4e' },
+  left: { name: 'Left of boom · Detect · Prevent', col: '#4b5a29' },
+  boom: { name: 'Boom · The moment', col: '#ad252a' },
+  right: { name: 'Right of boom · Respond · Remember', col: '#3e3d39' },
+  lane: { name: 'Practical lane', col: '#6f7a46' },
+};
+// chain index: position on the timeline (0..11) for the progress strip
+const ROOMS = [
+  { id: 'fore', zone: 'out', name: 'Forecourt ICP', dims: 'Open · outer cordon', x1: -46, x2: -8, z1: -28, z2: 28, chain: 0, mat: 'ground',
+    desc: 'Laid out as an Incident Control Point at the outer cordon. Cordon tape posts guide visitors to the gate.' },
+  { id: 'gate', zone: 'out', name: 'Cordon Gate', dims: 'Entry · 8 ft opening', x1: -8, x2: 0, z1: -5, z2: 5, chain: 0, mat: 'none',
+    desc: 'Striped cordon gate at the entry. The red command wire starts here and runs in the floor all the way to the device.' },
+  { id: 'brief', zone: 'left', name: 'Briefing Hall', dims: '40 seats · 30 × 20 ft', x1: 0, x2: 30, z1: -25, z2: -5, chain: 1, mat: 'L',
+    desc: 'Threat and attack chain. Every course starts here: the threat in the AOR and the six links of the attack chain that the bays walk through.' },
+  { id: 'lobby', zone: 'left', name: 'Lobby', dims: '30 × 10 ft', x1: 0, x2: 30, z1: -5, z2: 5, chain: 1, mat: 'C',
+    desc: 'Visitors pass the cordon gate and pick up the command wire. Doors to the Briefing Hall, OIC office, AV control and exhibit store.' },
+  { id: 'oic', zone: 'left', name: 'OIC', dims: '10 × 20 ft', x1: 0, x2: 10, z1: 5, z2: 25, chain: 1, mat: 'L', desc: 'Office of the officer in charge of the hall.' },
+  { id: 'av', zone: 'left', name: 'AV', dims: '8 × 20 ft', x1: 10, x2: 18, z1: 5, z2: 25, chain: 1, mat: 'L', desc: 'Audio-visual and control room for the Briefing Hall and bay displays.' },
+  { id: 'store', zone: 'left', name: 'Exhibit Store', dims: 'Secure · 12 × 20 ft', x1: 18, x2: 30, z1: 5, z2: 25, chain: 1, mat: 'L',
+    desc: 'Secure store for exhibits. EOD-certified inert items only, each marked INERT / DRILL.' },
+  { id: 'wire', zone: 'left', name: 'Command Wire Corridor', dims: '60 × 10 ft', x1: 30, x2: 90, z1: -5, z2: 5, chain: 2, mat: 'C',
+    desc: 'A red line set in the floor runs from the gate to the device. Visitors follow the wire past the six attack-chain bays.' },
+  { id: 'L1', zone: 'left', name: 'L1 · Network', dims: 'Bay · 20 × 20 ft', x1: 30, x2: 50, z1: -25, z2: -5, chain: 2, mat: 'L', desc: 'Who plans attacks in the AOR.' },
+  { id: 'L2', zone: 'left', name: 'L2 · Device', dims: 'Bay · 20 × 20 ft', x1: 30, x2: 50, z1: 5, z2: 25, chain: 3, mat: 'L', desc: 'IED types, shown inert and marked. Displays stay at recognition level; no construction detail.' },
+  { id: 'L3', zone: 'left', name: 'L3 · Emplace', dims: 'Bay · 20 × 20 ft', x1: 50, x2: 70, z1: -25, z2: -5, chain: 4, mat: 'L', desc: 'Culvert, roadside and building scenarios.' },
+  { id: 'L4', zone: 'left', name: 'L4 · Spot', dims: 'Bay · 20 × 20 ft', x1: 50, x2: 70, z1: 5, z2: 25, chain: 5, mat: 'L', desc: 'Ground sign and indicators.' },
+  { id: 'L5', zone: 'left', name: 'L5 · Search', dims: 'Bay · 20 × 20 ft', x1: 70, x2: 90, z1: -25, z2: -5, chain: 6, mat: 'L', desc: 'Detectors, ECM, robot and bomb suit.' },
+  { id: 'L6', zone: 'left', name: 'L6 · Clear', dims: 'Bay · 20 × 20 ft', x1: 70, x2: 90, z1: 5, z2: 25, chain: 7, mat: 'L', desc: 'Route and vulnerable point (VP) clearance drills.' },
+  { id: 'boom', zone: 'boom', name: 'Boom Court', dims: '40 ft dia · skylight', x1: 90, x2: 130, z1: -20, z2: 20, chain: 8, mat: 'none',
+    desc: 'The moment of the blast. Crack lines radiate in the floor and the floor rings mark the cordon around the inert device. The 5 Cs drill is taught here.' },
+  { id: 'gallery', zone: 'right', name: 'Dim Gallery', dims: '48 × 10 ft', x1: 130, x2: 178, z1: -5, z2: 5, chain: 9, mat: 'R',
+    desc: 'Low light and quiet. The gallery leads past the response bays to the Honour Hall.' },
+  { id: 'R1', zone: 'right', name: 'R1 · Care', dims: 'Bay · 20 × 20 ft', x1: 130, x2: 150, z1: -25, z2: -5, chain: 9, mat: 'R', desc: 'Blast injuries and CASEVAC.' },
+  { id: 'R2', zone: 'right', name: 'R2 · Exploit', dims: 'Bay · 20 × 20 ft', x1: 130, x2: 150, z1: 5, z2: 25, chain: 9, mat: 'R', desc: 'Post-blast actions and reporting.' },
+  { id: 'R3', zone: 'right', name: 'R3 · Learn', dims: 'Bay · 20 × 20 ft', x1: 150, x2: 170, z1: -25, z2: -5, chain: 10, mat: 'R', desc: 'Case studies and lessons.' },
+  { id: 'svcs', zone: 'right', name: 'Services', dims: '20 × 20 ft', x1: 150, x2: 170, z1: 5, z2: 25, chain: 10, mat: 'R', desc: 'WC, generator and UPS.' },
+  { id: 'honour', zone: 'right', name: 'Honour Hall', dims: '16 × 30 ft · skylight', x1: 178, x2: 194, z1: -15, z2: 15, chain: 11, mat: 'R',
+    desc: 'The route ends here. The Shuhada wall carries the names of the fallen under a single skylight. Remember the fallen.' },
+  { id: 'lane', zone: 'lane', name: 'Practical Lane', dims: 'Open · not to scale', x1: 214, x2: 312, z1: -34, z2: 34, chain: 11, mat: 'none',
+    desc: 'Route search lane 250–300 m, VP stand (culvert), VCP / vehicle and cordon & ICP stands. Trainees leave the Honour Hall and practise the drills straight away.' },
+];
+const ROOM = Object.fromEntries(ROOMS.map(r => [r.id, r]));
+
+/* ---------- floors ---------- */
+function floorTex(base, w, d) { const t = base.clone(); t.needsUpdate = true; t.repeat.set(w / 4, d / 4); return t; }
+// wing base slabs
+box(building, 90, .6, 50, new THREE.MeshStandardMaterial({ color: 0xd8d1bd }), 45, -.3, 0, false);
+box(building, 68, .6, 50, new THREE.MeshStandardMaterial({ color: 0x55534c }), 164, -.3, 0, false);
+const darkFill = new THREE.Mesh(new THREE.PlaneGeometry(28, 50), new THREE.MeshStandardMaterial({ map: floorTex(texFloorR, 28, 50), roughness: .9 }));
+darkFill.rotation.x = -Math.PI / 2; darkFill.position.set(184, .01, 0); darkFill.receiveShadow = true; building.add(darkFill);
+
+ROOMS.forEach(r => {
+  if (r.mat === 'none') return;
+  const w = r.x2 - r.x1, d = r.z2 - r.z1;
+  let mat;
+  if (r.mat === 'L') mat = new THREE.MeshStandardMaterial({ map: floorTex(texFloorL, w, d), roughness: .85 });
+  else if (r.mat === 'R') mat = new THREE.MeshStandardMaterial({ map: floorTex(texFloorR, w, d), roughness: .9 });
+  else if (r.mat === 'C') mat = new THREE.MeshStandardMaterial({ map: floorTex(texFloorC, w, d), roughness: .85 });
+  else mat = new THREE.MeshStandardMaterial({ map: (() => { const t = texGround.clone(); t.needsUpdate = true; t.repeat.set(w / 20, d / 20); return t; })(), roughness: 1 });
+  const f = new THREE.Mesh(new THREE.PlaneGeometry(w, d), mat);
+  f.rotation.x = -Math.PI / 2; f.position.set((r.x1 + r.x2) / 2, r.mat === 'ground' ? .03 : .02 + (r.id === 'honour' ? .01 : 0), (r.z1 + r.z2) / 2);
+  f.receiveShadow = true; f.userData.room = r.id; (r.zone === 'out' || r.zone === 'lane' ? site : building).add(f); pickables.push(f); r.floor = f;
+});
+
+/* ---------- left wing (x 0–90): clean stone, bright and open ---------- */
+const win = (c) => ({ c, w: 11, b: 3, t: 11, glass: true });
+// exterior
+wall(building, 'x', 0, 90, -25, H + PAR, M.stone, [win(15), win(40), win(60), win(80)]);
+wall(building, 'x', 0, 90, 25, H + PAR, M.stone, [{ c: 5, w: 4, b: 4, t: 10, glass: true }, { c: 14, w: 4, b: 4, t: 10, glass: true }, win(40), win(60), win(80)]);
+wall(building, 'z', -25, 25, 0, H + PAR, M.stone, [{ c: 0, w: 8, t: 9 }, { c: -15, w: 10, b: 3, t: 11, glass: true }]);
+wall(building, 'z', -25, 25, 90, H + PAR, M.stone, [{ c: 0, w: 10, t: 11 }]);
+// corridor walls with doors
+wall(building, 'x', 0, 90, -5, H, M.plasterL, [{ c: 15, w: 6, t: 8 }, { c: 40, w: 5, t: 8 }, { c: 60, w: 5, t: 8 }, { c: 80, w: 5, t: 8 }], .5);
+wall(building, 'x', 0, 90, 5, H, M.plasterL, [{ c: 5, w: 3, t: 7.5 }, { c: 14, w: 3, t: 7.5 }, { c: 24, w: 4, t: 7.5 }, { c: 40, w: 5, t: 8 }, { c: 60, w: 5, t: 8 }, { c: 80, w: 5, t: 8 }], .5);
+[30, 50, 70].forEach(x => wall(building, 'z', -25, -5, x, H, M.plasterL, [], .5));
+[10, 18, 30, 50, 70].forEach(x => wall(building, 'z', 5, 25, x, H, M.plasterL, [], .5));
+// facade sign above the cordon gate
+{
+  const t = textTex([['C-IED TRAINING HALL', 92, 70, '800 92px "Big Shoulders Stencil Display", Impact, sans-serif'], ['44 DIV · LEFT OF BOOM', 40, 150, '500 40px "IBM Plex Mono", monospace']], 1024, 200, '#2c3120', '#efe9d6');
+  const s = new THREE.Mesh(new THREE.PlaneGeometry(26, 5.1), new THREE.MeshStandardMaterial({ map: t, roughness: .8 }));
+  s.rotation.y = -Math.PI / 2; s.position.set(-.55, 12.2, 0); building.add(s);
+}
+// clerestory skylight strip over the wire corridor (bright wing)
+box(roofs, 90, 1, 50, M.roofL, 45, H + .5, 0).visible = true;
+{
+  const sk = new THREE.Mesh(new THREE.PlaneGeometry(56, 6), M.glass); sk.rotation.x = -Math.PI / 2; sk.position.set(60, H + 1.05, 0); roofs.add(sk);
+  box(roofs, 58, .4, .4, M.steel, 60, H + 1.2, -3); box(roofs, 58, .4, .4, M.steel, 60, H + 1.2, 3);
+}
+
+/* ---------- Boom Court (x 90–130): 40 ft drum, skylight oculus ---------- */
+const BC = new THREE.Vector3(110, 0, 0), BR = 20, BH = 22;
+{
+  const N = 64, segL = 2 * Math.PI * BR / N * 1.04;
+  for (let i = 0; i < N; i++) {
+    const a = (i + .5) / N * Math.PI * 2;
+    const ax = Math.cos(a), az = Math.sin(a);
+    if (Math.abs(az) < .26) continue; // openings east & west (10 ft)
+    const m = box(building, segL, BH, 1.1, M.conc, BC.x + ax * BR, BH / 2, az * BR);
+    m.rotation.y = -a + Math.PI / 2;
+  }
+  // lintels over the two openings
+  [0, Math.PI].forEach(a => { const m = box(building, 1.1, BH - 11, 10.6, M.conc, BC.x + Math.cos(a) * BR, 11 + (BH - 11) / 2, 0); });
+  // floor
+  const f = new THREE.Mesh(new THREE.CircleGeometry(BR, 96), new THREE.MeshStandardMaterial({ map: texBoom, roughness: .9 }));
+  f.rotation.x = -Math.PI / 2; f.position.set(BC.x, .025, 0); f.receiveShadow = true; f.userData.room = 'boom'; building.add(f); pickables.push(f); ROOM.boom.floor = f;
+  // roof ring + oculus skylight
+  const ring = new THREE.Mesh(new THREE.RingGeometry(5, BR + .8, 96), new THREE.MeshStandardMaterial({ color: 0x8f8879, roughness: .95, side: THREE.DoubleSide }));
+  ring.rotation.x = -Math.PI / 2; ring.position.set(BC.x, BH, 0); ring.castShadow = true; roofs.add(ring);
+  const curb = new THREE.Mesh(new THREE.CylinderGeometry(5.2, 5.2, 1.4, 48, 1, true), M.conc); curb.position.set(BC.x, BH + .7, 0); roofs.add(curb);
+  const ocu = new THREE.Mesh(new THREE.CircleGeometry(5.1, 48), M.glass); ocu.rotation.x = -Math.PI / 2; ocu.position.set(BC.x, BH + 1.3, 0); roofs.add(ocu);
+  // inert device on its plinth, inside the cordon rings
+  box(building, 4, 1.2, 4, M.conc, BC.x, .6, 0);
+  const can = new THREE.Mesh(new THREE.CylinderGeometry(.9, .9, 2.4, 24), M.inert); can.rotation.z = Math.PI / 2; can.position.set(BC.x, 2.1, 0); can.castShadow = true; building.add(can);
+  const band = new THREE.Mesh(new THREE.CylinderGeometry(.93, .93, .5, 24), M.yellow); band.rotation.z = Math.PI / 2; band.position.set(BC.x, 2.1, 0); building.add(band);
+  const tag = textTex([['INERT', 64, 40, '700 64px "IBM Plex Mono", monospace'], ['DRILL', 40, 100, '500 40px "IBM Plex Mono", monospace']], 256, 128, '#e0b422', '#1d1d1b');
+  [-1, 1].forEach(s => { const p = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 1.2), new THREE.MeshStandardMaterial({ map: tag })); p.position.set(BC.x, 1.0, s * 2.02); if (s < 0) p.rotation.y = Math.PI; building.add(p); });
+  // stanchions on the inner cordon ring
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2 + .13; box(building, .25, 3, .25, M.stripe, BC.x + Math.cos(a) * 5, 1.5, Math.sin(a) * 5); }
+}
+
+/* ---------- right wing (x 130–198): blast-scarred dark render, dim and quiet ---------- */
+const slit = (c) => ({ c, w: 1.4, b: 4, t: 11.5, glass: true });
+wall(building, 'x', 130, 198, -25, H + PAR, M.scar, [slit(136), slit(144), slit(156), slit(164), slit(186)]);
+wall(building, 'x', 130, 198, 25, H + PAR, M.scar, [slit(136), slit(144), slit(186)]);
+wall(building, 'z', -25, 25, 130, H + PAR, M.scar, [{ c: 0, w: 10, t: 11 }]);
+wall(building, 'z', -25, 25, 198, H + PAR, M.scar, [{ c: 0, w: 6, t: 8.5 }]);
+wall(building, 'x', 130, 170, -5, H, M.plasterR, [{ c: 140, w: 5, t: 8 }, { c: 160, w: 5, t: 8 }], .5);
+wall(building, 'x', 130, 170, 5, H, M.plasterR, [{ c: 140, w: 5, t: 8 }, { c: 160, w: 5, t: 8 }], .5);
+wall(building, 'z', -25, -5, 150, H, M.plasterR, [], .5);
+wall(building, 'z', 5, 25, 150, H, M.plasterR, [], .5);
+wall(building, 'z', -25, -5, 170, H, M.plasterR, [], .5);
+wall(building, 'z', 5, 25, 170, H, M.plasterR, [], .5);
+// Honour Hall: 16 × 30 ft, taller volume, skylight
+const HH = 20;
+wall(building, 'z', -15, 15, 178, HH, M.scar, [{ c: 0, w: 8, t: 9 }]);
+wall(building, 'z', -15, 15, 194, HH, M.scar, [{ c: 0, w: 6, t: 8.5 }]);
+wall(building, 'x', 178, 194, -15, HH, M.scar);
+wall(building, 'x', 178, 194, 15, HH, M.scar);
+box(roofs, 68, 1, 50, M.roofR, 164, H + .5, 0);
+box(roofs, 17, .8, 31, M.roofR, 186, HH + .4, 0);
+{ const sk = new THREE.Mesh(new THREE.PlaneGeometry(6, 14), M.glass); sk.rotation.x = -Math.PI / 2; sk.position.set(186, HH + .85, 0); roofs.add(sk); }
+// Shuhada wall: rows of plaques on the north face of the Honour Hall
+{
+  box(building, 14.6, 10, .3, M.plaque, 186, 7, -14.4, false);
+  for (let r = 0; r < 6; r++) for (let c = 0; c < 9; c++) box(building, 1.2, .55, .08, M.gold, 180.4 + c * 1.4, 3.4 + r * 1.35, -14.2, false);
+  const st = textTex([['SHUHADA', 72, 64, '800 72px "Big Shoulders Stencil Display", Impact, sans-serif']], 512, 128, '#1b2a1c', '#c9a24a');
+  const sp = new THREE.Mesh(new THREE.PlaneGeometry(8, 2), new THREE.MeshStandardMaterial({ map: st, emissive: 0x2a1d04, emissiveIntensity: .5 }));
+  sp.position.set(186, 12.2, -14.2); building.add(sp);
+  box(building, 10, 1.2, 2, M.conc, 186, .6, -12.5); // wreath plinth
+  const wreath = new THREE.Mesh(new THREE.TorusGeometry(1, .28, 10, 28), new THREE.MeshStandardMaterial({ color: 0x2f4a22, roughness: .9 }));
+  wreath.position.set(186, 2.3, -12.6); building.add(wreath);
+}
+
+/* ---------- command wire: gate → device ---------- */
+{
+  const w = box(building, BC.x - 3 - (-8), .1, .6, M.wire, (-8 + BC.x - 3) / 2, .07, 0, false);
+  w.receiveShadow = false;
+  const arrow = textTex([['FOLLOW THE WIRE →', 52, 64, '600 52px "IBM Plex Mono", monospace']], 1024, 128, '#e2dccb', '#b3262b');
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(22, 2.75), new THREE.MeshStandardMaterial({ map: arrow, roughness: .9 }));
+  p.rotation.x = -Math.PI / 2; p.position.set(60, .04, -2.6); building.add(p);
+}
+
+/* ---------- furniture & exhibits (recognition level only) ---------- */
+// Briefing hall: 40 seats (5 rows × 8), screen on the west wall
+for (let r = 0; r < 5; r++) for (let c = 0; c < 8; c++) {
+  const x = 9 + r * 3.6, z = -21.5 + c * 2.2;
+  box(building, 1.5, 1.6, 1.5, M.seat, x, .8, z); box(building, .35, 1.6, 1.5, M.seat, x + .8, 2.1, z);
+}
+box(building, .3, 6, 12, M.dark, .7, 6, -15);
+// generic bay fit-out: display table, two wall boards
+['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'R1', 'R2', 'R3'].forEach(id => {
+  const r = ROOM[id], cx = (r.x1 + r.x2) / 2, cz = (r.z1 + r.z2) / 2, north = r.z2 <= -5;
+  const outer = north ? r.z1 + .7 : r.z2 - .7;
+  box(building, 7, 3, 4, id[0] === 'L' ? M.wood : M.conc, cx, 1.5, cz + (north ? -1 : 1));
+  box(building, 7, 4.5, .3, M.board, cx - 4.5, 6, outer); box(building, 7, 4.5, .3, M.board, cx + 4.5, 6, outer);
+});
+// exhibit store shelving
+for (let i = 0; i < 3; i++) box(building, 1.5, 7, 8, M.steel, 20 + i * 3.6, 3.5, 17);
+// services: generator / UPS
+box(building, 6, 4, 3, M.vehicle, 164, 2, 21); box(building, 3, 5, 2, M.dark, 156, 2.5, 22);
+// R1 stretcher
+box(building, 6.5, .3, 2.2, M.tent, 140, 2.6, -11); [-2.8, 2.8].forEach(dx => box(building, .2, 2.5, 2, M.steel, 140 + dx, 1.25, -11));
+
+/* ---------- site: forecourt ICP, cordon, path, practical lane ---------- */
+{
+  const g = new THREE.Mesh(new THREE.PlaneGeometry(1400, 800), new THREE.MeshStandardMaterial({ map: (() => { const t = texGround.clone(); t.needsUpdate = true; t.repeat.set(40, 24); return t; })(), roughness: 1 }));
+  g.rotation.x = -Math.PI / 2; g.position.set(130, -.02, 0); g.receiveShadow = true; scene.add(g);
+  // cordon gate frame
+  [-5, 5].forEach(z => box(site, 1, 10, 1, M.stripe, -4, 5, z));
+  box(site, 1, 1.2, 11, M.stripe, -4, 10.6, 0);
+  // cordon posts with tape funnelling to the gate
+  const postAt = (x, z) => box(site, .35, 3.4, .35, M.stripe, x, 1.7, z);
+  [-1, 1].forEach(s => {
+    const pts = []; for (let i = 0; i <= 8; i++) { const t = i / 8; pts.push(new THREE.Vector3(-44 + t * 38, 3, s * (18 - t * 13))); }
+    pts.forEach(p => postAt(p.x, p.z));
+    for (let i = 0; i < pts.length - 1; i++) {
+      const a = pts[i], b = pts[i + 1], L = a.distanceTo(b);
+      const t = box(site, L, .3, .05, M.stripe, (a.x + b.x) / 2, 3, (a.z + b.z) / 2, false);
+      t.rotation.y = -Math.atan2(b.z - a.z, b.x - a.x);
+    }
+  });
+  // ICP tent, table, flag
+  const tent = new THREE.Mesh(new THREE.ConeGeometry(7, 7, 4, 1, true), M.tent); tent.position.set(-30, 3.5, -22); tent.rotation.y = Math.PI / 4; tent.castShadow = true; site.add(tent);
+  box(site, 5, .3, 2.5, M.wood, -22, 2.6, -16); box(site, .2, 14, .2, M.steel, -38, 7, -14);
+  box(site, 3.5, 2.2, .05, M.stripe, -36.2, 12.6, -14, false);
+  // gravel path to the practical lane
+  box(site, 16, .1, 8, M.gravel, 206, .03, 0, false);
+  // practical lane: dashed boundary + stands
+  const lane = new THREE.Group(); site.add(lane);
+  const dash = (x1, z1, x2, z2) => { const L = Math.hypot(x2 - x1, z2 - z1), n = Math.floor(L / 4); for (let i = 0; i < n; i += 2) { const t = (i + .5) / n; box(lane, 4 * (x2 - x1 ? 1 : 0) + (x2 - x1 ? 0 : .5), .1, 4 * (z2 - z1 ? 1 : 0) + (z2 - z1 ? 0 : .5), M.vehicle, x1 + (x2 - x1) * t, .06, z1 + (z2 - z1) * t, false); } };
+  dash(214, -34, 312, -34); dash(214, 34, 312, 34); dash(214, -34, 214, 34); dash(312, -34, 312, 34);
+  box(lane, 92, .15, 10, M.lane, 263, .06, -24, false); // route search lane
+  const lt = textTex([['ROUTE SEARCH LANE · 250–300 m  (not to scale)', 44, 64, '500 44px "IBM Plex Mono", monospace']], 1024, 128, '#b8a985', '#3b3524');
+  const lp = new THREE.Mesh(new THREE.PlaneGeometry(40, 5), new THREE.MeshStandardMaterial({ map: lt })); lp.rotation.x = -Math.PI / 2; lp.position.set(263, .16, -24); lane.add(lp);
+  for (let i = 0; i < 9; i++) box(lane, .3, 1.2, .3, M.stripe, 220 + i * 10, .6, -18.5);
+  // VP stand (culvert): road over a culvert pipe
+  box(lane, 24, 1.5, 10, M.road, 230, .75, 6);
+  const pipe = new THREE.Mesh(new THREE.CylinderGeometry(1.6, 1.6, 12, 24, 1, true), new THREE.MeshStandardMaterial({ color: 0x8d8a80, side: THREE.DoubleSide })); pipe.rotation.x = Math.PI / 2; pipe.position.set(230, 1, 6); lane.add(pipe);
+  // VCP / vehicle: barrier and vehicle
+  box(lane, 1, 4, 1, M.steel, 254, 2, 0); const bar = box(lane, 14, .4, .4, M.stripe, 261, 3.6, 0, false);
+  box(lane, 12, 4, 6, M.vehicle, 262, 3, 8); box(lane, 6, 2.5, 5.6, M.vehicle, 260, 6.2, 8);
+  [[257, 5], [267, 5], [257, 11], [267, 11]].forEach(([x, z]) => { const w = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.2, .8, 16), M.dark); w.rotation.x = Math.PI / 2; w.position.set(x, 1.2, z); lane.add(w); });
+  // Cordon & ICP stand
+  for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; box(lane, .3, 3, .3, M.stripe, 292 + Math.cos(a) * 9, 1.5, 8 + Math.sin(a) * 9); }
+  box(lane, 1.4, .8, 1, M.inert, 292, .4, 8);
+  const t2 = new THREE.Mesh(new THREE.ConeGeometry(4.5, 5, 4, 1, true), M.tent); t2.position.set(300, 2.5, 26); t2.rotation.y = Math.PI / 4; lane.add(t2);
+}
+
+/* ---------- lighting ---------- */
+const hemi = new THREE.HemisphereLight(0xf6f1e2, 0x8f8770, 1.1); scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xfff3dc, 2.6);
+sun.position.set(60, 160, 110); sun.target.position.set(130, 0, 0); scene.add(sun, sun.target);
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
+Object.assign(sun.shadow.camera, { left: -200, right: 200, top: 120, bottom: -120, near: 10, far: 500 });
+sun.shadow.bias = -.0004; sun.shadow.normalBias = .4;
+const interior = [];
+const pl = (x, y, z, col, I, dist) => { const l = new THREE.PointLight(col, I, dist, 1.6); l.position.set(x, y, z); scene.add(l); interior.push([l, I]); return l; };
+// bright wing
+[[15, -15], [15, 15], [40, -15], [60, -15], [80, -15], [40, 15], [60, 15], [80, 15], [15, 0], [60, 0]].forEach(([x, z]) => pl(x, 12, z, 0xfff6e6, 260, 60));
+// dim wing
+[[140, -15], [160, -15], [140, 15], [160, 15], [150, 0], [172, 0]].forEach(([x, z]) => pl(x, 10, z, 0xffc98f, 55, 26));
+// boom spot from the oculus
+const boomSpot = new THREE.SpotLight(0xffe2c8, 2600, 60, .42, .6, 1.6); boomSpot.position.set(BC.x, BH + 1, 0); boomSpot.target.position.set(BC.x, 0, 0);
+boomSpot.castShadow = true; scene.add(boomSpot, boomSpot.target); interior.push([boomSpot, 2600]);
+const redGlow = pl(BC.x, 1.5, 0, 0xff3020, 90, 22);
+// honour hall: warm wash on the Shuhada wall
+const hs = new THREE.SpotLight(0xffd59a, 1400, 40, .55, .7, 1.6); hs.position.set(186, HH - .5, 2); hs.target.position.set(186, 6, -14.4); scene.add(hs, hs.target); interior.push([hs, 1400]);
+
+/* ---------- labels ---------- */
+const labelObjs = [];
+function label(html, x, y, z, cls = 'lbl') {
+  const d = document.createElement('div'); d.className = cls; d.innerHTML = html;
+  const o = new CSS2DObject(d); o.position.set(x, y, z); scene.add(o); labelObjs.push(o); return o;
+}
+ROOMS.forEach(r => {
+  if (r.id === 'gate') return;
+  const dark = r.zone === 'right';
+  const [n, ...rest] = r.name.split(' · ');
+  label(`<b>${r.name.toUpperCase()}</b>`, (r.x1 + r.x2) / 2, r.id === 'boom' ? 4.5 : 3, (r.z1 + r.z2) / 2 + (r.id === 'lane' ? -12 : 0), dark ? 'lbl dark' : 'lbl');
+});
+label('<b>CORDON GATE</b>', -4, 13, 0);
+label('<b>VP STAND</b><br>culvert', 230, 6, 6); label('<b>VCP</b><br>vehicle', 262, 10, 8); label('<b>CORDON &amp; ICP</b>', 292, 6, 8);
+const zoneL = label('LEFT OF BOOM<small>Detect · Prevent — bright, open</small>', 45, 34, -6, 'zone l');
+const zoneB = label('BOOM<small>The moment</small>', 110, 38, -6, 'zone b');
+const zoneR = label('RIGHT OF BOOM<small>Respond · Remember — dim, quiet</small>', 164, 34, -6, 'zone r');
+
+/* ---------- info panel ---------- */
+const chainEl = document.getElementById('chain');
+for (let i = 0; i < 12; i++) { const s = document.createElement('span'); if (i === 8) s.className = 'boom'; if (i > 8) s.classList.add('r'); chainEl.appendChild(s); }
+const $ = id => document.getElementById(id);
+function showInfo(r, hint) {
+  const z = ZONES[r.zone];
+  $('i-zone').innerHTML = `<i style="background:${z.col}"></i>${z.name}`;
+  $('i-name').textContent = r.name; $('i-dims').textContent = r.dims; $('i-desc').textContent = r.desc;
+  $('i-hint').textContent = hint || 'Click another room, or press Follow the wire to walk the route.';
+  [...chainEl.children].forEach((s, i) => s.classList.toggle('on', i <= r.chain && i !== 8));
+  $('info').classList.add('open');
+}
+
+/* ---------- camera moves ---------- */
+let fly = null;
+function flyTo(pos, tgt, dur = 1300) {
+  fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos.clone(), t1: tgt.clone(), s: performance.now(), d: REDUCED ? 1 : dur };
+}
+const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const VIEWS = {
+  ext: () => [new THREE.Vector3(-10, 78, 205), new THREE.Vector3(118, 4, 0)],
+  cut: () => [new THREE.Vector3(96, 148, 128), new THREE.Vector3(118, 0, 4)],
+  plan: () => {
+    const span = siteOn ? 370 : 230, cx = siteOn ? 132 : 100;
+    const vf = THREE.MathUtils.degToRad(camera.fov) / 2;
+    const dH = (span / 2) / Math.tan(vf) / camera.aspect, dV = (90 / 2) / Math.tan(vf);
+    return [new THREE.Vector3(cx, Math.max(dH, dV) * 1.04, .01), new THREE.Vector3(cx, 0, 0)];
+  },
+};
+let roofOn = false, siteOn = true, dusk = false;
+function setRoof(on) { roofOn = on; roofs.visible = on; $('t-roof').setAttribute('aria-pressed', on); }
+function setView(v) {
+  stopWalk();
+  ['ext', 'cut', 'plan'].forEach(k => $('v-' + k).setAttribute('aria-pressed', k === v));
+  setRoof(v === 'ext');
+  const [p, t] = VIEWS[v](); flyTo(p, t);
+}
+$('v-ext').onclick = () => setView('ext');
+$('v-cut').onclick = () => setView('cut');
+$('v-plan').onclick = () => setView('plan');
+$('t-roof').onclick = () => setRoof(!roofOn);
+$('t-lbl').onclick = e => { const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', on); labelsEl.classList.toggle('hide-labels', !on); };
+$('t-site').onclick = e => { siteOn = !siteOn; e.currentTarget.setAttribute('aria-pressed', siteOn); site.visible = siteOn; };
+const skyCol = () => getComputedStyle(document.documentElement).getPropertyValue('--sky').trim() || '#e4dfcf';
+function applyLight() {
+  const base = new THREE.Color(skyCol());
+  const sky = dusk ? new THREE.Color(0x2b2a33) : base;
+  scene.background = sky; scene.fog = new THREE.Fog(sky, 380, 1100);
+  sun.intensity = dusk ? .25 : 2.6; hemi.intensity = dusk ? .18 : 1.1;
+  sun.color.set(dusk ? 0x8fa0d0 : 0xfff3dc);
+  interior.forEach(([l, I]) => l.intensity = I * (dusk ? 1.15 : .7));
+  renderer.toneMappingExposure = dusk ? 1.25 : 1.0;
+}
+$('t-dusk').onclick = e => { dusk = !dusk; e.currentTarget.setAttribute('aria-pressed', dusk); applyLight(); };
+new MutationObserver(applyLight).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyLight);
+
+/* ---------- picking ---------- */
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2();
+let selected = null, downAt = null;
+function pick(ev) {
+  const r = renderer.domElement.getBoundingClientRect();
+  mouse.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(mouse, camera);
+  const hits = ray.intersectObjects([building, site], true).filter(h => h.object.visible && h.object.material !== M.glass);
+  for (const h of hits) { if (h.object.userData.room) return ROOM[h.object.userData.room]; if (h.object.material.map !== texGround) return null; }
+  return null;
+}
+function select(r, fly_ = true) {
+  if (selected && selected.floor) selected.floor.material.emissive?.setHex(0x000000);
+  selected = r; if (!r) return;
+  if (r.floor) { r.floor.material.emissive = new THREE.Color(r.zone === 'right' ? 0x6a5a2a : 0x8a6f1a); r.floor.material.emissiveIntensity = .35; }
+  showInfo(r);
+  if (fly_) {
+    const cx = (r.x1 + r.x2) / 2, cz = (r.z1 + r.z2) / 2, s = Math.max(r.x2 - r.x1, r.z2 - r.z1);
+    if (roofOn && r.zone !== 'out' && r.zone !== 'lane') setRoof(false);
+    flyTo(new THREE.Vector3(cx + s * .35, 22 + s * 1.15, cz + 18 + s * .9), new THREE.Vector3(cx, 0, cz));
+  }
+}
+renderer.domElement.addEventListener('pointerdown', e => downAt = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerup', e => {
+  if (!downAt || walk) return; const moved = Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]); downAt = null;
+  if (moved < 6) { const r = pick(e); if (r) select(r); }
+});
+let hoverT = 0;
+renderer.domElement.addEventListener('pointermove', e => {
+  if (walk || e.pointerType !== 'mouse') return; const now = performance.now(); if (now - hoverT < 60) return; hoverT = now;
+  renderer.domElement.style.cursor = pick(e) ? 'pointer' : 'grab';
+});
+
+/* ---------- "Follow the wire" walkthrough ---------- */
+const EYE = 5.4;
+const route = new THREE.CatmullRomCurve3([
+  [-60, 9, 0], [-30, EYE + 1, 0], [-10, EYE, 0], [2, EYE, 0], [15, EYE, 0], [32, EYE, 0], [50, EYE, 0], [70, EYE, 0], [88, EYE, 0],
+  [99, EYE, -2], [108, EYE + .5, -9], [119, EYE, -6], [127, EYE, 0], [145, EYE, 0], [165, EYE, 0], [176, EYE, 0],
+  [183, EYE, 2], [188, EYE, 4], [191, EYE, 0], [197, EYE, 0], [206, EYE, 0], [222, EYE + 2, 0], [238, 14, 14],
+].map(a => new THREE.Vector3(...a)), false, 'centripetal', .4);
+const routeLen = route.getLength();
+let walk = null;
+const lookSm = new THREE.Vector3();
+function stageAt(x) {
+  if (x < -8) return 'fore'; if (x < 1) return 'gate'; if (x < 30) return 'lobby';
+  if (x < 50) return 'L1'; if (x < 70) return 'L3'; if (x < 92) return 'L5'; if (x < 130) return 'boom';
+  if (x < 150) return 'R1'; if (x < 176) return 'R3'; if (x < 197) return 'honour'; return 'lane';
+}
+const stageHint = {
+  lobby: 'Pick up the red wire in the floor.', L1: 'Left: L1 Network · right: L2 Device.', L3: 'Left: L3 Emplace · right: L4 Spot.',
+  L5: 'Left: L5 Search · right: L6 Clear.', boom: 'The moment. Cordon rings around the inert device.', R1: 'Left: R1 Care · right: R2 Exploit.',
+  R3: 'Left: R3 Learn · right: services.', honour: 'Remember the fallen.', lane: 'Out to the practical lane to drill it straight away.',
+};
+function startWalk() {
+  if (walk) { stopWalk(); return; }
+  select(null, false);
+  walk = { t: 0, prevRoof: roofOn, stage: '' };
+  setRoof(true); controls.enabled = false; fly = null; labelsEl.classList.add('walking');
+  lookSm.copy(route.getPointAt(.02));
+  $('v-walk').setAttribute('aria-pressed', 'true'); $('v-walk').textContent = 'Stop walk ■';
+  ['ext', 'cut', 'plan'].forEach(k => $('v-' + k).setAttribute('aria-pressed', 'false'));
+}
+function stopWalk(done) {
+  if (!walk) return;
+  const prev = walk.prevRoof; walk = null; controls.enabled = true; labelsEl.classList.remove('walking');
+  $('v-walk').setAttribute('aria-pressed', 'false'); $('v-walk').textContent = 'Follow the wire ▶';
+  document.querySelector('#walkbar div').style.width = '0';
+  setRoof(prev);
+  const dir = new THREE.Vector3(); camera.getWorldDirection(dir); controls.target.copy(camera.position).addScaledVector(dir, 30);
+  if (done) { setRoof(false); flyTo(new THREE.Vector3(150, 140, 150), new THREE.Vector3(150, 0, 0)); }
+}
+$('v-walk').onclick = startWalk;
+addEventListener('keydown', e => { if (e.key === 'Escape') stopWalk(); });
+
+/* ---------- loop ---------- */
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  renderer.setSize(w, h); css.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+applyLight();
+const clock = new THREE.Clock();
+function loop() {
+  const dt = Math.min(clock.getDelta(), .05), now = performance.now();
+  if (walk) {
+    const speed = REDUCED ? 30 : 11; // ft/s
+    walk.t = Math.min(1, walk.t + dt * speed / routeLen);
+    const p = route.getPointAt(walk.t);
+    const ahead = route.getPointAt(Math.min(1, walk.t + 12 / routeLen));
+    if (p.x > 180 && p.x < 191) ahead.set(186, 7, -14); // pause the gaze on the Shuhada wall
+    lookSm.lerp(ahead, 1 - Math.pow(.02, dt));
+    camera.position.copy(p); camera.lookAt(lookSm);
+    document.querySelector('#walkbar div').style.width = (walk.t * 100).toFixed(1) + '%';
+    const st = stageAt(p.x);
+    if (st !== walk.stage) { walk.stage = st; showInfo(ROOM[st], stageHint[st] || 'Following the wire…'); }
+    if (walk.t >= 1) stopWalk(true);
+  } else {
+    if (fly) {
+      const k = Math.min(1, (now - fly.s) / fly.d), e = ease(k);
+      camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.t0, fly.t1, e);
+      if (k >= 1) fly = null;
+    }
+    controls.update();
+  }
+  redGlow.intensity = (dusk ? 1.15 : .7) * 90 * (.75 + .25 * Math.sin(now / 600));
+  renderer.render(scene, camera); css.render(scene, camera);
+  requestAnimationFrame(loop);
+}
+$('loading').remove();
+loop();
+window.__ready = true;
+</script>
+</body></html>
