@@ -1,0 +1,70 @@
+{
+ "exist_km": 2.2879008682923776,
+ "new_km": 2.3796544172393665,
+ "hp_km": 0.6692110601435551,
+ "new_cut": 2465.725807127189,
+ "new_fill": 3407.8511147206214,
+ "hp_cut": 3676.052198083612,
+ "hp_fill": 6743.983587802608,
+ "rock_hp": 904.9835952180356,
+ "rock": 1130.9835952180356,
+ "cut": 7484.278164367408,
+ "fill": 11218.979053183975,
+ "hp_max": 7.98,
+ "rl_div": 17.9869327545166,
+ "rl_toff": 49.856280340854234,
+ "doz": 331,
+ "exc": 200,
+ "jh": 113,
+ "pol": 15366.5,
+ "days": 50,
+ "rows": [
+  [
+   "Maint existing tr 2.29 km",
+   53,
+   11,
+   "1,651",
+   7
+  ],
+  [
+   "New tr 2.38 km (foothill)",
+   187,
+   80,
+   "6,649",
+   24
+  ],
+  [
+   "New tr 0.67 km hairpins 1:8",
+   84,
+   90,
+   "5,852",
+   12
+  ],
+  [
+   "Post pad 40'\u00d740'",
+   7,
+   19,
+   "1,214",
+   7
+  ],
+  [
+   "TOTAL",
+   331,
+   200,
+   "15,366",
+   50
+  ]
+ ],
+ "xing_ex_txt": "N xings: 1x maj (Shadi K bed ~269 m) \u00b7 2x med \u00b7 4x min",
+ "xing_new_txt": "N xings: 3x med \u00b7 6x min (Irish/shingle)",
+ "xing_short": "1x maj \u00b7 5x med \u00b7 10x min",
+ "basis": "POL = hrs \u00d7 lph (Dozer 27 \u00b7 Excav 20 \u00b7 J/H compressor 21.5) \u00b7 saved standards, +10 % \u00b7 8 hr day \u00b7 1 team per eqpt",
+ "bullets": [
+  "CHW Ch 0\u20130.54 \u2013 no work \u00b7 turn-off onto GPS aln",
+  "Existing tr 2.29 km (Ch 0.54\u20132.84) \u00b7 maint (dozer blade), widen to 14 ft",
+  "Shadi K bed maj xing ~269 m \u00b7 5x med, 10x min N xings",
+  "New tr 2.38 km along foothill (Ch 2.84\u20135.21) \u00b7 \u2264 1:8",
+  "New tr 0.67 km, 7 hairpins @ 1:8 (Ch 5.21\u20135.90) \u00b7 rock ~905 m\u00b3",
+  "Post pad 40'\u00d740' at RL 131.2 m (as survey)"
+ ]
+}
