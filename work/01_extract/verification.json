@@ -1,0 +1,172 @@
+{
+ "F29": {
+  "verified": "Y",
+  "verifying_source_url": "https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_balochistan_province.pdf",
+  "note": "PBS Census 2023: 305,160"
+ },
+ "F32": {
+  "verified": "Y",
+  "verifying_source_url": "https://en.wikipedia.org/wiki/Gwadar_District",
+  "note": "147,673 (PBS-derived)"
+ },
+ "F34": {
+  "verified": "Y",
+  "verifying_source_url": "https://en.wikipedia.org/wiki/Gwadar_District",
+  "note": "35,004"
+ },
+ "F43": {
+  "verified": "Y",
+  "verifying_source_url": "https://en.wikipedia.org/wiki/Mirani_Dam",
+  "note": "Gross 302,000 AF; live storage ~152,000 AF (WAPDA via Dawn)"
+ },
+ "F44": {
+  "verified": "partial",
+  "verifying_source_url": "https://en.wikipedia.org/wiki/Mirani_Dam",
+  "note": "Deck 150,000 AF available \u2248 live storage figure (~152,000). Present level not independently verified"
+ },
+ "F45": {
+  "verified": "partial",
+  "verifying_source_url": "https://wapda.gov.pk/category/projects/page/3/",
+  "note": "Wikipedia: completed Jul 2006; WAPDA listing says Jul 2007"
+ },
+ "F49": {
+  "verified": "partial",
+  "verifying_source_url": "https://pakera.pk/ecnec-11-projects-approved-10-october-2026/",
+  "note": "ECNEC 10 Oct 26 reported by Pakera only; CDWP referral widely reported (Aug 2026)"
+ },
+ "F50": {
+  "verified": "partial",
+  "verifying_source_url": "https://balochistandispatch.com/news/356/cdwp-mirani-dam-gwadar-water-supply-project ; https://nukta.com/cdwp-approves-pkr-11-7bn-projects-refers-pkr-48-5bn-schemes-to-ecnec",
+  "note": "Press itself split: Rs 23.82 bn (Balochistan Dispatch) vs Rs 29 bn (others). Deck uses both \u2013 choose one"
+ },
+ "F51": {
+  "verified": "Y",
+  "verifying_source_url": "https://balochistandispatch.com/news/356/cdwp-mirani-dam-gwadar-water-supply-project",
+  "note": "125 km reported"
+ },
+ "F54": {
+  "verified": "partial",
+  "verifying_source_url": "https://en.wikipedia.org/wiki/Shadi_Kaur_Dam ; https://tribune.com.pk/story/2406514/entertainment",
+  "note": "37,000 AF (Wikipedia, NA briefing) vs 35,000 AF (ET 17 Mar 23, CE Irr). Deck slide note says 37,000 re-confirmed"
+ },
+ "F59": {
+  "verified": "Y",
+  "verifying_source_url": "https://www.brecorder.com/news/4336836",
+  "note": "Business Recorder: Rs 2.637 bn \u2192 Rs 7.930 bn, thrice-revised PC-I"
+ },
+ "F61": {
+  "verified": "partial",
+  "verifying_source_url": "https://tribune.com.pk/story/2406514/entertainment",
+  "note": "ET 17 Mar 23 gives 46,000 AF ('Sod Dam'); deck 45,000 (slides 45/78: 47,000)"
+ },
+ "F64": {
+  "verified": "partial",
+  "verifying_source_url": "https://www.dailyindependent.com.pk/2026/10/02/authorities-step-up-preparations-as-sawad-dam-water-reserves-decline/",
+  "note": "Press (Oct\u2013Nov 26) confirms Sawad nearing depletion; no volume or date given"
+ },
+ "F8": {
+  "verified": "partial",
+  "verifying_source_url": "https://www.dailyindependent.com.pk/2026/11/26/gda-directs-acceleration-of-desalination-project-to-address-gwadars-water-needs/",
+  "note": "Daily Independent 26 Nov 26: ~3.7 MGD from Shadi Kaur + Sawad to Gwadar \u2013 close to deck 3.52"
+ },
+ "F6": {
+  "verified": "N",
+  "verifying_source_url": "",
+  "note": "No independent source for 4.61 MGD"
+ },
+ "F5": {
+  "verified": "partial",
+  "verifying_source_url": "https://www.pakistantoday.com.pk/2025/09/22/shadi-kaur-dam-supply-adds-2-mgd-to-gwadars-water-network",
+  "note": "Shadi Kaur supply restored Sep 2025 (2 MGD) per Pakistan Today; deck dates full restoration Feb 2026"
+ },
+ "F17": {
+  "verified": "partial",
+  "verifying_source_url": "https://thediplomat.com/2025/07/what-is-behind-gwadars-continued-water-woes/",
+  "note": "Diplomat 2025: Gwadar daily requirement 3.5 MGD"
+ },
+ "F15": {
+  "verified": "N",
+  "verifying_source_url": "https://www.who.int/publications/i/item/9789240015241",
+  "note": "WHO has no 13-gal standard. WHO cites ~20 L/p/d basic access, 50\u2013100 L intermediate/optimal. 13 imp gal = 59 L. Attribution 'as per WHO' unsupported \u2013 rephrase"
+ },
+ "F16": {
+  "verified": "N",
+  "verifying_source_url": "https://www.who.int/publications/i/item/9789240015241",
+  "note": "40 gal (182 L imp) is not a WHO figure. Rephrase as 'planning standard used in the brief'"
+ },
+ "F89": {
+  "verified": "Y",
+  "verifying_source_url": "https://en.wikipedia.org/wiki/Gwadar_Seawater_Desalination_Plant",
+  "note": "1.2 MGD China-funded RO plant, inaugurated Dec 2023. Wikipedia 5,000 t/day \u2248 1.1 imperial MGD \u2013 supports imperial gallons"
+ },
+ "F91": {
+  "verified": "Y",
+  "verifying_source_url": "https://www.gwadarpro.pk/1983822086556889089/gpa-desalination-plant-produces-over-1-million-gallons-of-clean-water-in-24-hours-easing-citys-water-shortage",
+  "note": "1,006,400 gal in 24 h; ~84%"
+ },
+ "F94": {
+  "verified": "Y",
+  "verifying_source_url": "https://en.wikipedia.org/wiki/Gwadar_Seawater_Desalination_Plant",
+  "note": "Inaugurated 4 Dec 2023"
+ },
+ "F93": {
+  "verified": "N",
+  "verifying_source_url": "",
+  "note": "Dec 2026 output 0.40 MGD not found in press"
+ },
+ "F116": {
+  "verified": "Y",
+  "verifying_source_url": "https://dailytimes.com.pk/1585442/drought-alert-issued-for-sindh-balochistan-south-punjab/",
+  "note": "PMD alert: Sep \u221268, Oct \u221280, Nov 1\u201320 \u221279 \u2192 mean \u221275.7%"
+ },
+ "F119": {
+  "verified": "Y",
+  "verifying_source_url": "https://minutemirror.com.pk/drought-risk-rises-across-sindh-balochistan-and-south-punjab-663780/",
+  "note": "Jul \u221241, Aug \u221212, Sep \u221268, Oct \u221280, Nov(1\u201320) \u221279"
+ },
+ "F117": {
+  "verified": "Y",
+  "verifying_source_url": "https://dailytimes.com.pk/1585442/drought-alert-issued-for-sindh-balochistan-south-punjab/",
+  "note": "PMD DJF outlook normal-to-below-normal rain in Balochistan"
+ },
+ "F73": {
+  "verified": "partial",
+  "verifying_source_url": "https://mowr.gov.pk/SiteImage/Downloads/PSDP-PROJECTS%20-23-24.pdf",
+  "note": "PSDP list: original 2,630.293 Rs mn (CDWP 27 May 2021). Revised 7.29 bn not found"
+ },
+ "F110": {
+  "verified": "partial",
+  "verifying_source_url": "https://www.inp.net.pk/news-detail/pak-china/gwadars-water-supply-transferred-to-gda",
+  "note": "Press reports transfer around Aug\u2013Sep 2025"
+ },
+ "F109": {
+  "verified": "Y",
+  "verifying_source_url": "https://inp.net.pk/news-detail/pak-china/gwadars-water-system-gets-major-reset-as-gda-introduces-zonal-framework",
+  "note": "15,000+ connections shifted (Feb 2026)"
+ },
+ "F113": {
+  "verified": "partial",
+  "verifying_source_url": "https://inp.net.pk/news-detail/pak-china/gwadars-water-system-gets-major-reset-as-gda-introduces-zonal-framework",
+  "note": "Feb 2026: billing being prepared; Rs 300 fixed domestic fee proposed. No confirmation bills issued"
+ },
+ "F67": {
+  "verified": "partial",
+  "verifying_source_url": "https://www.dawn.com/news/1356787",
+  "note": "Dawn: Akra (Ankara Kaur) originally 17,000 AF, now ~6,000 AF from lack of maintenance. Deck values vary 6,000\u201310,000"
+ },
+ "F65": {
+  "verified": "partial",
+  "verifying_source_url": "https://thediplomat.com/2025/07/what-is-behind-gwadars-continued-water-woes/",
+  "note": "Diplomat says Sawad & Shadi Kaur completed 2016; deck says Sawad 2017"
+ },
+ "F122": {
+  "verified": "Y",
+  "verifying_source_url": "https://en.wikipedia.org/wiki/Gwadar_Port",
+  "note": "Widely documented; external context"
+ },
+ "F123": {
+  "verified": "Y",
+  "verifying_source_url": "https://www.thefridaytimes.com/11-Oct-2025/severe-water-crisis-grips-gwadar-residents-take-streets",
+  "note": "External context, attributed"
+ }
+}

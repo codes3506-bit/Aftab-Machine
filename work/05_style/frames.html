@@ -1,0 +1,133 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="tokens.css"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--ocean);color:var(--text);font-family:var(--sans)}
+.f{position:absolute;inset:0;display:none;overflow:hidden}
+.safe{position:absolute;left:var(--safe-x);right:var(--safe-x);top:var(--safe-y);bottom:var(--safe-y)}
+.src{position:absolute;left:var(--safe-x);bottom:var(--safe-y);font:400 42px/1.2 var(--sans);color:var(--source)}
+.kicker{font:600 42px/1 var(--sans);letter-spacing:.14em;color:var(--sand);text-transform:uppercase}
+/* 1 title */
+#title{background:radial-gradient(ellipse at 50% 45%,#0F3A57 0%,var(--ocean) 45%,var(--ocean-deep) 100%)}
+#title svg{position:absolute;inset:0;opacity:.35}
+#title .t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#title h1{font:700 168px/1 var(--serif);letter-spacing:.04em}
+#title .rule{width:160px;height:3px;background:var(--sand);margin:44px 0 40px}
+#title p{font:400 52px/1.2 var(--serif);color:var(--text-2)}
+/* 2 map */
+#map img{position:absolute;filter:saturate(.35) brightness(.62) contrast(1.05)}
+#map .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,28,43,.75),rgba(7,28,43,0) 45%),linear-gradient(0deg,rgba(7,28,43,.7),rgba(7,28,43,0) 30%)}
+#map svg{position:absolute;inset:0}
+.lbl{position:absolute;font:600 42px/1.15 var(--sans);text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.lbl small{display:block;font:400 42px/1.15 var(--sans);color:var(--text-2)}
+#map .head{position:absolute;left:var(--safe-x);top:var(--safe-y)}
+#map .head h2{font:700 72px/1.1 var(--serif);margin-top:16px}
+/* 3 chart */
+#chart .head{position:absolute;left:var(--safe-x);top:var(--safe-y);right:var(--safe-x)}
+#chart h2{font:700 60px/1.1 var(--serif);margin-top:14px}
+#chart .legend{position:absolute;right:var(--safe-x);top:calc(var(--safe-y) + 4px);font:400 42px/1.3 var(--sans);color:var(--text-2);text-align:right}
+.sw{display:inline-block;width:40px;height:26px;border-radius:4px;vertical-align:-2px;margin-right:12px}
+/* 4 photo */
+#photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);filter:brightness(.92)}
+#photo .vig{position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,28,43,.65),rgba(7,28,43,0) 40%)}
+.l3{position:absolute;left:var(--safe-x);bottom:calc(var(--safe-y) + 60px);background:rgba(14,53,80,.78);border-left:6px solid var(--sand);padding:26px 40px 28px 34px;backdrop-filter:blur(6px)}
+.l3 .n{font:600 56px/1.1 var(--serif)}
+.l3 .d{font:400 42px/1.2 var(--sans);color:var(--text-2);margin-top:10px}
+#photo .credit{position:absolute;right:var(--safe-x);top:var(--safe-y);font:400 42px/1 var(--sans);color:var(--text);opacity:.85;text-shadow:0 2px 8px #000}
+#photo .gauge{position:absolute;right:var(--safe-x);bottom:calc(var(--safe-y) + 60px);width:330px;text-align:center}
+/* 5 sources */
+#sources .safe h2{font:700 64px/1 var(--serif);margin:14px 0 40px}
+#sources .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 80px;font:400 42px/1.42 var(--sans)}
+#sources .cols b{font-weight:600;color:var(--sand)}
+#sources .note{margin-top:34px;font:400 42px/1.35 var(--sans);color:var(--text-2);border-top:2px solid var(--grid);padding-top:26px}
+</style></head><body>
+
+<section class="f" id="title">
+ <svg viewBox="0 0 1920 1080" fill="none" stroke="#A9BBCB" stroke-width="1.5" id="contours"></svg>
+ <div class="t"><h1>RUNNING DRY</h1><div class="rule"></div><p>Gwadar's water crisis, 2025–2026</p></div>
+</section>
+
+<section class="f" id="map">
+ <img id="mapimg" src="gwadar_region_wide_z10.jpg">
+ <div class="shade"></div>
+ <svg id="mapsvg" viewBox="0 0 1920 1080"></svg>
+ <div class="head"><div class="kicker">Gwadar district · Balochistan</div><h2>Where the water comes from</h2></div>
+ <div id="maplbls"></div>
+ <div class="src">Imagery: Esri World Imagery · Locations: Mapbox</div>
+</section>
+
+<section class="f" id="chart">
+ <div class="head"><div class="kicker">Dam storage · 10 Dec 2026</div><h2>What the dams hold</h2></div>
+ <div class="legend"><span class="sw" style="border:3px solid var(--text-2)"></span>Capacity<br><span class="sw" style="background:var(--c-dams)"></span>Water held</div>
+ <svg id="csvg" viewBox="0 0 1920 1080" style="position:absolute;inset:0"></svg>
+ <div class="src">Source: Irrigation Dept, Govt of Balochistan, as given in the brief · acre-feet</div>
+</section>
+
+<section class="f" id="photo">
+ <img src="s10_1.jpg">
+ <div class="vig"></div>
+ <div class="credit">Photo: from the brief</div>
+ <div class="l3"><div class="n">Sawad Dam</div><div class="d">10 December 2026 · intake tower</div></div>
+ <div class="gauge"><svg viewBox="0 0 330 330" width="330" height="330">
+  <circle cx="165" cy="165" r="140" stroke="rgba(242,237,228,.25)" stroke-width="14" fill="rgba(7,28,43,.55)"/>
+  <circle cx="165" cy="165" r="140" stroke="var(--alarm)" stroke-width="14" fill="none" stroke-linecap="round"
+   stroke-dasharray="8 900" transform="rotate(-90 165 165)"/>
+  <text x="165" y="168" text-anchor="middle" font-family="Noto Serif" font-weight="700" font-size="80" fill="#F2EDE4">0.4%</text>
+  <text x="165" y="222" text-anchor="middle" font-family="Inter" font-size="42" fill="#F0643F">full</text>
+ </svg></div>
+</section>
+
+<section class="f" id="sources"><div class="safe">
+ <div class="kicker">Sources</div><h2>Where these figures come from</h2>
+ <div class="cols">
+  <div><b>Official data</b><br>Irrigation Dept, Govt of Balochistan<br>Gwadar Development Authority<br>PCRWR<br>Pakistan Meteorological Dept<br>Pakistan Bureau of Statistics, Census 2023<br>Planning Commission (CDWP, ECNEC)</div>
+  <div><b>Press</b><br>APP · Business Recorder<br>The Express Tribune · Dawn<br>The Friday Times · Gwadar Pro<br>Daily Independent</div>
+ </div>
+ <div class="note">Figures as reported in a December 2026 situation brief. Gallons are imperial. Estimates are labelled as such.</div>
+</div></section>
+
+<script>
+const F=new URLSearchParams(location.search).get('f')||'title';
+document.getElementById(F).style.display='block';
+const NS='http://www.w3.org/2000/svg';
+function el(p,t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p.appendChild(e);return e}
+// title contours (decorative sine "coastline" lines)
+{const s=document.getElementById('contours');for(let i=0;i<9;i++){let d='';for(let x=0;x<=1920;x+=20){const y=640+i*48+Math.sin(x/210+i*.7)*36+Math.sin(x/90+i)*10;d+=(x?'L':'M')+x+' '+y.toFixed(1)}el(s,'path',{d,opacity:(1-i/10).toFixed(2)})}}
+// map
+if(F==='map'){
+ const B={lon0:60.6,lat0:24.6,lon1:64.4,lat1:26.6,W:2767,H:1615};
+ const my=l=>Math.log(Math.tan(Math.PI/4+l*Math.PI/360));
+ const px=(lon,lat)=>[(lon-B.lon0)/(B.lon1-B.lon0)*B.W,(my(B.lat1)-my(lat))/(my(B.lat1)-my(B.lat0))*B.H];
+ const P={gwadar:[62.327057,25.145058],mirani:[62.69305556,25.94111111]}; // Mapbox geocoder
+ const s=0.75, g=px(...P.gwadar), m=px(...P.mirani); let c=[(g[0]+m[0])/2+140,(g[1]+m[1])/2+40/0.75];
+ c[0]=Math.min(Math.max(c[0],960/s),B.W-960/s); c[1]=Math.min(Math.max(c[1],540/s),B.H-540/s);
+ const img=document.getElementById('mapimg');img.style.width=B.W*s+'px';img.style.left=(960-c[0]*s)+'px';img.style.top=(540-c[1]*s)+'px';
+ const scr=p=>{const q=px(...p);return[960+(q[0]-c[0])*s,540+(q[1]-c[1])*s]};
+ const sv=document.getElementById('mapsvg'),L=document.getElementById('maplbls');
+ const G=scr(P.gwadar),M=scr(P.mirani);
+ el(sv,'circle',{cx:G[0],cy:G[1],r:16,fill:'#D9C29A',stroke:'#071C2B','stroke-width':4});
+ el(sv,'circle',{cx:G[0],cy:G[1],r:34,fill:'none',stroke:'#D9C29A','stroke-width':2,opacity:.6});
+ el(sv,'rect',{x:M[0]-13,y:M[1]-13,width:26,height:26,fill:'#338ced',stroke:'#071C2B','stroke-width':4});
+ L.innerHTML=`<div class="lbl" style="left:${G[0]+50}px;top:${G[1]-30}px">GWADAR<small>port city · 305,160 people (district)</small></div>
+ <div class="lbl" style="left:${M[0]+40}px;top:${M[1]-30}px">MIRANI DAM<small style="color:#F0643F">✕ not connected to Gwadar</small></div>`;
+ // scale bar 50 km
+ const kmpx=(1/(111.32*Math.cos(25.5*Math.PI/180)))/(B.lon1-B.lon0)*B.W*s; const w=50*kmpx;
+ const sx=1920-96-w, sy=1080-54-30;
+ el(sv,'rect',{x:sx,y:sy,width:w,height:8,fill:'#F2EDE4'});
+ el(sv,'text',{x:sx+w/2,y:sy-16,'text-anchor':'middle','font-family':'Inter','font-size':42,fill:'#F2EDE4'},'50 km');
+ el(sv,'text',{x:1920-96,y:54+44,'text-anchor':'end','font-family':'Inter','font-weight':600,'font-size':42,fill:'#F2EDE4'},'N ↑');
+ el(sv,'text',{x:330,y:1080-54-110,'font-family':'Inter','font-size':42,fill:'#A9BBCB','font-style':'italic'},'Arabian Sea');
+}
+// chart C
+if(F==='chart'){
+ const D=[['Basol',47000,31500],['Sawad',45000,200],['Shadi Kaur',37000,12500],['Shinzani',17800,1000],['Dosi',16000,5990],['Belar',10588,1100],['Rumro',6585,25],['Akra',6000,500],['Kanero',930,100],['Makola',396,150]];
+ const sv=document.getElementById('csvg');const x0=420,x1=1920-96-40,y0=250,rowH=60,max=50000,X=v=>x0+v/max*(x1-x0);
+ for(let t=0;t<=50000;t+=10000){el(sv,'line',{x1:X(t),x2:X(t),y1:y0-10,y2:y0+rowH*D.length,stroke:'rgba(169,187,203,.18)','stroke-width':2})}
+ D.forEach(([n,cap,av],i)=>{const y=y0+i*rowH,hi=n==='Shadi Kaur',dim=!hi;
+  el(sv,'text',{x:x0-24,y:y+rowH/2+15,'text-anchor':'end','font-family':'Inter','font-weight':hi?600:400,'font-size':42,fill:hi?'#F2EDE4':'#A9BBCB'},n);
+  el(sv,'rect',{x:x0,y:y+12,width:Math.max(X(cap)-x0,4),height:rowH-24,rx:4,fill:'none',stroke:hi?'#D9C29A':'rgba(169,187,203,.55)','stroke-width':3});
+  el(sv,'rect',{x:x0,y:y+12,width:Math.max(X(av)-x0,4),height:rowH-24,rx:4,fill:'#338ced',opacity:dim?.45:1});
+  if(hi){const fx=X(av),cy=y+rowH/2,tx=1000,ty=y0+4.6*rowH;el(sv,'path',{d:`M${fx+8} ${cy} L${tx-24} ${ty-34}`,stroke:'#D9C29A','stroke-width':2,fill:'none'});el(sv,'text',{x:tx,y:ty,'font-family':'Inter','font-weight':600,'font-size':42,fill:'#D9C29A'},'Shadi Kaur: 12,500 acre-ft');el(sv,'text',{x:tx,y:ty+54,'font-family':'Inter','font-size':42,fill:'#D9C29A'},'34% of its 37,000 capacity')}
+ });
+ const ya=y0+rowH*D.length+52;
+ [0,25000,50000].forEach(t=>el(sv,'text',{x:X(t),y:ya,'text-anchor':t===50000?'end':t?'middle':'start','font-family':'Inter','font-size':42,fill:'#A9BBCB'},t.toLocaleString('en')));
+}
+</script></body></html>

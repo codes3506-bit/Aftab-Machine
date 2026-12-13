@@ -1,0 +1,5702 @@
+[
+ {
+  "slide": 1,
+  "hidden": false,
+  "title": null,
+  "texts": [],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s1_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 2,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "WATER CRISIS MGMT - GWD",
+   "5 Mins"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s2_1.png",
+   "s2_2.png",
+   "s2_3.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 3,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "AIM"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s2_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 4,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "SEQ",
+   "DAMS STORAGE UPDATE",
+   "WATER CRISIS SEP 25 - DEC 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": "Add nmbrs in the beginning"
+ },
+ {
+  "slide": 5,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "DAMS STORAGE UPDATE"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": "Add nmbrs in the beginning"
+ },
+ {
+  "slide": 6,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "UPDATED DAMS STORAGE - 10 DEC 26",
+   "MIRANI DAM\nCap 302,000 AF\n150,000 AF aval (50%)",
+   "SHEHZANIK DAM ►\nCap 66,000 AF (new PC-1)\n40% const – under const",
+   "KANERO DAM\nCap 930 AF\n100 AF aval (11%)",
+   "BELAR DAM\nCap 10,588 AF\n1,100 AF aval (10%)",
+   "SHADI KAUR DAM ►\nCap 37,000 AF\n12,500 AF aval (41%)",
+   "AKRA DAM\nCap 6,000 AF\n500 AF aval (11%)",
+   "SAWAD DAM ►\nCap 45,000 AF\n200 AF aval (1.5%)",
+   "DOSI DAM\nCap 16,000 AF\n5,990 AF aval (37%)",
+   "MAKOLA DAM\nCap 396 AF\n150 AF aval (38%)",
+   "BASOL DAM\nCap 47,000 AF\n31,500 AF aval (67%)",
+   "RUMRO DAM\nCap 6,585 AF\n25 AF aval – req maj upgrd",
+   "SURKAUR DAM\nCap 850 AF\n40% const – under const",
+   "SHINZANI DAM\nCap 17,800 AF\n1,000 AF aval (6%)",
+   "Updated 10 Dec 26",
+   "NOTE: Total Storage capacity of Shadi kaur Dam and Sawad Dam have been re cfm to be 37,000 AF and 45,000 AF respectively",
+   "SOURCE: Irrigation Dept GoB & Pak Council for Research in Water Reosurces (PCRWR)"
+  ],
+  "tables": [
+   [
+    [
+     "Dam (sup to Gwd)",
+     "Aval / Cap (AF)",
+     "Sup to",
+     "Draw",
+     "Est endurance",
+     "Lasts till"
+    ],
+    [
+     "Sawad",
+     "200 / 45,000",
+     "Gwd City (via Chawad Dagar)",
+     "0.9 MGD",
+     "~5-8 days",
+     "20 Dec 26"
+    ],
+    [
+     "Shadi Kaur",
+     "12,500 / 37,000",
+     "Gwd City & Pasni (incl agri)",
+     "2.2 MGD",
+     "~2.5–3 months",
+     "~Feb–Mar 27"
+    ],
+    [
+     "Akra",
+     "500 / 6,000",
+     "Jiwani & surroundings",
+     "0.8 MGD",
+     "~3 months",
+     "~Feb–Mar 27"
+    ],
+    [
+     "Mirani",
+     "150,000 / 302,000",
+     "Not connected (tankers only)",
+     "–",
+     "–",
+     "Pipeline approved"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s6_1.png"
+  ],
+  "notes": "DRAFT LINE FOR COMD:\nSir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,000), as stated by CE Irr Dept GoB (Express Tribune, 17 Mar 23). Water aval and endurance remain unchanged: Sawad 700 AF, lasting till ~20 Dec 26; Shadi Kaur 14,500 AF, lasting ~2.5–3 months."
+ },
+ {
+  "slide": 7,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "DAMS – WATER AVAL (Dec 26)",
+   "Dams in AOR\n12 (9 large, 3 small)",
+   "Existing storage cap\n187,299 AF",
+   "Water aval\n62,765 AF (34%)",
+   "Under const storage\n66,850 AF",
+   "Mirani (not connected)\n150,000 / 302,000 AF",
+   "Basol",
+   "31,500 / 47,000 AF  (67%)",
+   "Ormara",
+   "Shadi Kaur",
+   "12,500 / 37,000 AF  (50%)",
+   "Dosi",
+   "5,990 / 16,000 AF  (37%)",
+   "Pasni – pipeline not laid",
+   "Akra",
+   "500 / 6,000 AF  (20%)",
+   "GWD (Jiwani) ~2-3 months",
+   "Sawad",
+   "200 / 45,000 AF  (3%)",
+   "GWD ~ 5-8 Days",
+   "Belar",
+   "1,100 / 10,588 AF  (10%)",
+   "Kulanch",
+   "Shinzani",
+   "1,000 / 17,800 AF  (6%)",
+   "Pasni – pipeline not laid",
+   "Makola",
+   "150 / 396 AF  (38%)",
+   "Makola vills",
+   "Kanero",
+   "100 / 930 AF  (11%)",
+   "Kulanch",
+   "Rumro",
+   "25 / 6,585 AF  (0%)",
+   "Req maj upgrd",
+   "Shahzenik",
+   "66,000 AF – under const",
+   "40% const (new PC-1)",
+   "Surkaur",
+   "850 AF – under const",
+   "40% const",
+   "Connected",
+   "Not connected",
+   "Under const",
+   "GWD ~ 2.5–3 months"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 8,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "GWD – SUP SYS & STORAGE",
+   "Demand (Dec 26)\n4 MGD",
+   "Sup to city ( Oct - Dec 26)\n3.52 – 4.61 MGD (Avg)",
+   "Shortfall\n~0.5 MGD",
+   "Storage cap (brief / reported)\n3.1 / 10–12 MG",
+   "Distr network / conn\n300 km / 16,000",
+   "Akra Dam",
+   "Sawad Dam",
+   "Chawad Dagar Station",
+   "Airport Sta",
+   "4 x pumping motors of 90 HP\n1.5 Mn Gallon Capacity\n2 x 500 KVA",
+   "61 Kms",
+   "6 Kms",
+   "KEY\nResp of GDA\nResp of PHED",
+   "Nalient Station",
+   "Water sup ceased on 19 Jun 25",
+   "AIRPORT STA\n8 x pumping motors\n1x 530 KVA gen\n7.5 Mn Gallon Capacity",
+   "GDA WATER WORKS\n4 x pumping motors of 100 HP\n1 Mn Gallon Capacity\n1x 500 KVA gen\nFunc",
+   "MODEL SCHOOL\n1 x pumping motors of 30 HP\n50,000 Gln Capacity\n1 x 60 KVA gen",
+   "KOHBUN \n2 x pumping motors of 30 HP\n1 x 100 KVA gen\n0.2 Mn Gallon Capacity",
+   "1 x pumping motors of 30 HP\n50,000 Gallon Capacity",
+   "1 x pumping motors of 30 HP\n50,000 Gallon Capacity\n1 x 60 KVA gen",
+   "Akra Dam",
+   "3 x pumping motors of 30 HP\n1x 60 KVA Gen\n0.3 & 0.5 Mn Gln tk\n0.2 Mn Gln tk (damaged due to rain & is not being used)\nTotal Capacity 0.8 / 1 Mn Gln",
+   "6 x pumping motors of 100 HP\n2 Mn Gln Capacity\n250 & 500 KVA gen \nfunc (under test trials )",
+   "Sup network"
+  ],
+  "tables": [
+   [
+    [
+     "Item",
+     "Oct 25",
+     "Latest (Dec 26)"
+    ],
+    [
+     "Sup to city",
+     "Crisis – tankers",
+     "3.52 – 4.61 MGD"
+    ],
+    [
+     "Demand",
+     "3.51 MGD",
+     "4.0 MGD"
+    ],
+    [
+     "Storage cap",
+     "3.1 MG",
+     "10–12 MG"
+    ],
+    [
+     "Storage cover",
+     "19 hrs",
+     "2–3 days"
+    ],
+    [
+     "New storage tks",
+     "0.9 MG req",
+     "U/G tks under const"
+    ],
+    [
+     "Distr network",
+     "–",
+     "300 km op"
+    ],
+    [
+     "House conn",
+     "–",
+     "15,000 (Feb) → 16,000"
+    ],
+    [
+     "Pumping stns",
+     "Chawad Dagar, Airport, GDA WWs",
+     "SKD power feeder directed"
+    ],
+    [
+     "New 2 MG stn",
+     "Test trials",
+     "No published update"
+    ],
+    [
+     "Billing",
+     "No records",
+     "Being introduced"
+    ],
+    [
+     "Akra to city",
+     "Ceased 19 Jun 25",
+     "0.69 MGD to Gwd"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s8_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 9,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SHADI KAUR DAM",
+   "MAIN DAM SOURCE FOR GWD",
+   "14,500 / 37,000 AF  (41% full)",
+   "Draw 2.2 MGD (Gwd City & Pasni incl agri)  →  Est endurance ~2.5–3 months",
+   "TOTAL CAP\n37,000 AF",
+   "WATER AVAL\n14,500 AF\n41% full",
+   "ENDURANCE\n~2.5–3 mths\ntill ~Feb–Mar 27",
+   "RESP OFFICE\nIrr Dept",
+   "i",
+   "BACKGR\nInaugurated 2016;  near Pasni, Dist Gwd\nCost Rs 7.93 Bn (thrice-revised PC-1; orignal Rs 2.637 Bn)\nBeneficiaries: Pasni & Gwd",
+   "!",
+   "IMPEDIMENTS\nDepends on Sawad Dam's pumping network – cannot op independently\nDraw shared between Gwd City, Pasni and agri",
+   "►",
+   "PRESENT SIT\nTotal draw 2.2 MGD; storage expected to last till ~Feb–Mar 27",
+   "ASSESSMENT\nOnly dam with more than two months' water for Gwd\nAfter Sawad dries (~20 Dec), all dam water for Gwd City will come from SKD – prioritizing Gwd over agri draw would stretch endurance"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s9_1.jpg"
+  ],
+  "notes": "Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC (Business Recorder). Aval/draw/endurance from DAMS STORAGE UPDATE (5 Dec 26). Note: earlier DAMS – WATER AVAL slide shows 50% full; correct figure is 14,500/35,000 = 41%."
+ },
+ {
+  "slide": 10,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SAWAD DAM",
+   "CRITICAL – DRY BY ~20 DEC 26",
+   "700 / 45,000 AF  (1.5% full)",
+   "Draw 0.9 MGD to Gwd City  →  lasts ~12–14 days (till 20 Dec 26)",
+   "TOTAL CAP\n45,000 AF",
+   "WATER AVAL\n700 AF\n1.5% full",
+   "ENDURANCE\n~12–14 days\ntill 20 Dec 26",
+   "RESP OFFICE\nIrr Dept",
+   "i",
+   "BACKGR\nConst 2017;  proj cost Rs 2 Bn\nBeneficiaries: Gwd Tehsil – sup Gwd City via Chawad Dagar Sta\nPumping network also carries Shadi Kaur water to Gwd",
+   "!",
+   "IMPEDIMENTS\nNone reported by Irr Dept – shortfall is due to no rain for two seasons\nMaint works recently completed",
+   "►",
+   "PRESENT SIT\nNear dead level – 700 AF left; drawing 0.9 MGD\nExpected to stop sup to Gwd City by ~20 Dec 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s10_1.jpg"
+  ],
+  "notes": "Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov 26 per WATER SUP – MONTHLY AVG slide. Resp office for Sawad not in Irr Dept list – confirm division."
+ },
+ {
+  "slide": 11,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SHEHZANIK DAM STATUS - 10 DEC 26",
+   "UNDER CONST – 40% (NEW PC-1)",
+   "PROJ TIMELINE",
+   "2022\nConst started (Rs 2.63 Bn)",
+   "2022\nBln floods – spillway redesign",
+   "New PC-1  (approved with a higher dam and more storage)\nCost Rs 7.29 Bn",
+   "Dec 26\n40% (new PC-1)",
+   "TOTAL CAP\n66,320 AF\n≈1.9× Shadi Kaur",
+   "PROJ COST\nRs 7.29 Bn\nup from Rs 2.63 Bn",
+   "FUNDS REL\nRs 2.28 Bn\n31.5% of new cost",
+   "RESP OFFICE\nIrr Dept GoB",
+   "PROGRESS",
+   "Physical – original scope   const completed to date",
+   "40%",
+   "Funds released   Rs 2,280 Mn of Rs 7,295.31 Mn",
+   "31.5%",
+   "!",
+   "IMPEDIMENTS\nNo geotech investigations before const → design changes\n2022 Bln floods req spillway redesign – no update aval",
+   "i",
+   "BENEFICIARIES\nGabd, Jiwani & Gwd – western Gwd Dist",
+   "Jul 26\n)"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s11_1.jpg"
+  ],
+  "notes": "All figures from Shehzanik Dam slide (Oct 26 update). Map callout on DAMS STORAGE slide shows 40% const per new PC-1 – reconcile with 35% here. Funds released 1,750 / 7,500 = 23%."
+ },
+ {
+  "slide": 12,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER SUP – MONTHLY AVG (OCT 25 – DEC 26)",
+   "Sup rose from 2.63 MGD (Oct 25) to a peak of 4.50 MGD (Oct 26) but fell to 2.95 MGD in Dec 26 (Sawad under maint, SKD only)",
+   "◄ Back"
+  ],
+  "tables": [
+   [
+    [
+     "Month",
+     "Avg Sup 2025 (MGD)",
+     "Avg Sup 2026 (MGD)"
+    ],
+    [
+     "Jan",
+     "–",
+     "3.00"
+    ],
+    [
+     "Feb",
+     "–",
+     "2.91"
+    ],
+    [
+     "Mar",
+     "–",
+     "3.39"
+    ],
+    [
+     "Apr",
+     "–",
+     "3.88"
+    ],
+    [
+     "May",
+     "–",
+     "4.07"
+    ],
+    [
+     "Jun",
+     "–",
+     "4.08"
+    ],
+    [
+     "Jul",
+     "–",
+     "3.81"
+    ],
+    [
+     "Aug",
+     "–",
+     "3.93"
+    ],
+    [
+     "Sep",
+     "–",
+     "3.99"
+    ],
+    [
+     "Oct",
+     "2.63",
+     "4.50"
+    ],
+    [
+     "Nov",
+     "3.29",
+     "3.24"
+    ],
+    [
+     "Dec",
+     "3.12",
+     "2.95"
+    ],
+    [
+     "Avg (Oct 25 – Dec 26)",
+     "",
+     "3.52"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 13,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "DAMS STORAGE UPDATE",
+   "HINGOL NATIONAL PARK",
+   "Jiwani",
+   "Gwadar",
+   "Pasni",
+   "Pishukan",
+   "82km",
+   "42km",
+   "45km",
+   "Ormara",
+   "84km",
+   "67km",
+   "AKRA DAM \n(10000 AF)\n6,500 AF",
+   "SHADI KAUR DAM (37000 AF)\n37,000 AF",
+   "DOSI DAM\n(16000 AF)\n8,850 AF",
+   "BASOL DAM (37000 AF)\n32,000 AF",
+   "SHINZANI DAM (17800 AF)\n2600 AF",
+   "SURKAUR DAM (850 AF)\n632 AF\nUnder Const  65.5%",
+   "MAKOLA DAM\n(396 AF)\n396 AF",
+   "RUMRO DAM\n(6585 AF)\nReq Maj Upgrd",
+   "BELAR DAM\n(10,588 AF)\n9,500 AF",
+   "SAWAD DAM\u000b(45000 AF)\n17,150 AF",
+   "CHW",
+   "Gabd",
+   "Kanero Dam \n(930 Acre Feet)\n930 AF",
+   "MIRANI DAM\n(302000 Acre Feet)\n302,000 AF"
+  ],
+  "tables": [
+   [
+    [
+     "Dam/ Reservoirs",
+     "Cap",
+     "Old\u000bstorage",
+     "Current\u000bstorage",
+     "Flood Inc",
+     "Remarks"
+    ],
+    [
+     "Akra Dam \n(Ankara \nDam)",
+     "10,000",
+     "-",
+     "6,500",
+     "-",
+     "Cap reduced to 6500 AF due to silting and has reached max lvl\nDaily avg water sup of 0.69 MGD via pipeline to Jiwani &surroundings (Nigore, Ganz,Pishukan, Palleri, Bandri, Paanwan & Daso)\nWill Suffice Water Sup req of Jiwani and surroundings for 1 yr 4 months"
+    ],
+    [
+     "Mirani Dam",
+     "302,000",
+     "280,139",
+     "302,000",
+     "21,861",
+     "At Max Lvl\nPipeline to Gwd in progress"
+    ],
+    [
+     "Shadi Kaur Dam",
+     "37,000",
+     "-",
+     "28,100",
+     "-",
+     "At max Lvl\nDaily Water sup of 1.5 MGD to pasni & surroundings\nWill Suffice Water Sup req of pasni till Gwd for more than 2 yrs incl agri utilization"
+    ],
+    [
+     "Sawad Dam",
+     "45,000",
+     "-",
+     "12,150",
+     "-",
+     "Will suffice for 1.5 yr, initial 1 yr without pumping\nDaily Water sup of 3  MGD"
+    ],
+    [
+     "Basol Dam",
+     "37,000",
+     "24,000",
+     "32,000",
+     "8,000",
+     "Water sup of 0.5 MGD to Ormara  & 7 surrounding vills"
+    ]
+   ],
+   [
+    [
+     "Dam/ Reservoirs",
+     "Cap",
+     "Old\u000bstorage",
+     "Current\u000bstorage",
+     "Flood Inc",
+     "Remarks"
+    ],
+    [
+     "Dosi Dam",
+     "16,000",
+     "-",
+     "8,850",
+     "-",
+     "Benefits surrounding areas of pasni\nPipeline not laid"
+    ],
+    [
+     "Shenzani \nDam",
+     "17,800",
+     "-",
+     "2,600",
+     "-",
+     "Benefits churr town and gurrani\nPipeline not laid"
+    ],
+    [
+     "Makola Dam",
+     "396",
+     "-",
+     "396",
+     "-",
+     "At Max lvl\nBenefits makola and 3 surrounding vills\nPipeline not laid"
+    ],
+    [
+     "Belar Dam",
+     "10,588",
+     "-",
+     "9,500",
+     "-",
+     "Will sup in Surrounding vills incl ghur belar, ambi, raikani etc in Kulanch area for 7/8 months"
+    ],
+    [
+     "Kanero Dam",
+     "930",
+     "-",
+     "930",
+     "-",
+     "At Max lvl\nBenfits kulanch and surrounding vills\nPipeline not laid"
+    ],
+    [
+     "Rumro Dam",
+     "6,585",
+     "-",
+     "100",
+     "-",
+     "Req maj upgrade for Dam crack"
+    ],
+    [
+     "SurKaur Dam",
+     "850",
+     "-",
+     "632",
+     "-",
+     "Const in progress, 65.5% completed"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s13_1.png",
+   "s13_1.png",
+   "s13_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 14,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "DAMS STORAGE - UPDATE"
+  ],
+  "tables": [
+   [
+    [
+     "Dam/ Reservoirs",
+     "Remarks"
+    ],
+    [
+     "Akra Dam \n(Ankara \nDam)",
+     "Cap reduced to 7000 AF due to silting and has reached max lvl\nDaily avg water sup of 0.69 MGD via pipeline to Jiwani &surroundings (Nigore, Ganz,Pishukan, Palleri, Bandri, Paanwan & Daso)\nWill Suffice Water Sup req of Jiwani and surroundings for 7-9 months"
+    ],
+    [
+     "Mirani Dam",
+     "At Max Lvl\nPipeline to Gwd in progress"
+    ],
+    [
+     "Shadi Kaur Dam",
+     "At max Lvl\nDaily Water sup of 1.5 MGD to pasni & surroundings\nWill Suffice Water Sup req of pasni till Gwd for more than 1.3 yrs incl agri utilization"
+    ],
+    [
+     "Sawad Dam",
+     "Will suffice for 3-6 months\nDaily Water sup of 3  MGD"
+    ],
+    [
+     "Basol Dam",
+     "Water sup of 0.5 MGD to Ormara  & 7 surrounding vills"
+    ]
+   ],
+   [
+    [
+     "Dam/ Reservoirs",
+     "Remarks"
+    ],
+    [
+     "Dosi Dam",
+     "Benefits surrounding areas of pasni\nPipeline not laid"
+    ],
+    [
+     "Shenzani \nDam",
+     "Benefits churr town and gurrani\nPipeline not laid"
+    ],
+    [
+     "Makola Dam",
+     "At Max lvl\nBenefits makola and 3 surrounding vills\nPipeline not laid"
+    ],
+    [
+     "Belar Dam",
+     "Sup 0.1 MGD water for drinking and domestic use to  Kulanch and also sup water for irr purposes"
+    ],
+    [
+     "Kanero Dam",
+     "Sup 0.06 MGD water for drinking and domestic use to  Kulanch areas of the Pasni by PHE dept"
+    ],
+    [
+     "Rumro Dam",
+     "Req maj upgrade for Dam crack"
+    ],
+    [
+     "SurKaur Dam",
+     "Const in progress, 65.5% completed"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 15,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "BKGR - WATER CRISIS (SEP 25 - NOV 26)"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": "Add nmbrs in the beginning"
+ },
+ {
+  "slide": 16,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "WATER SUP TO GWD DIST – THEN & NOW",
+   "SEP 25 – CRISIS",
+   "Total Sup – 1.87 MGD",
+   "Shortfall (Ideal) – 7.33 MGD",
+   "Demand-Sup Gap – 79.6 %",
+   "Sup vs Demand (MGD)",
+   "1.00",
+   "0.60",
+   "Shortfall 7.33 MGD",
+   "1.87 MGD",
+   "Conservative demand 3.51",
+   "Ideal demand 9.2",
+   "Bar = water delivered to Gwd City, Jiwani & surroundings (MGD); demand = 2025 baseline",
+   "Sources",
+   "SKD / Sawad Pipeline\n1.00 MGD",
+   "Akra Dam (Jiwani)\nDried up",
+   "GPA Desalination\n0.60 MGD",
+   "Sunstar Wells\n0.27 MGD",
+   "Tankers / Bowsers\nNil",
+   "Timeline",
+   "Sep 25\nCrisis brief: 1.87 MGD; Akra, Sawad & Belar dry",
+   "Oct 25\nEmergency: Mirani tankers + bowsers ~1.4 MGD",
+   "Feb 26\nSKD–Gwd line restored; tanker reliance ended",
+   "Oct 26\n4.61 MGD piped/plant; Mirani pipeline approved"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 17,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "WATER SUP TO GWD DIST – THEN & NOW",
+   "OCT 25 – EMERGENCY",
+   "Total Sup – 3.77 MGD",
+   "Shortfall (Ideal) – 5.43 MGD",
+   "Demand-Sup Gap – 59.0 %",
+   "Sup vs Demand (MGD)",
+   "1.05",
+   "1.05",
+   "1.42",
+   "Shortfall 5.43 MGD",
+   "3.77 MGD",
+   "Conservative demand 3.51",
+   "Ideal demand 9.2",
+   "Bar = water delivered to Gwd City, Jiwani & surroundings (MGD); demand = 2025 baseline",
+   "Sources",
+   "SKD / Sawad Pipeline\n1.05 MGD",
+   "Akra Dam (Jiwani)\nNil",
+   "GPA Desalination\n1.05 MGD",
+   "Sunstar Wells\n0.25 MGD",
+   "Tankers / Bowsers\n1.42 MGD",
+   "Timeline",
+   "Sep 25\nCrisis brief: 1.87 MGD; Akra, Sawad & Belar dry",
+   "Oct 25\nEmergency: Mirani tankers + bowsers ~1.4 MGD",
+   "Feb 26\nSKD–Gwd line restored; tanker reliance ended",
+   "Oct 26\n4.61 MGD piped/plant; Mirani pipeline approved"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 18,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "WATER SUP TO GWD DIST – THEN & NOW",
+   "NOV 26 – PRESENT",
+   "Total Sup – 4.61 MGD",
+   "Shortfall (Ideal) – 4.59 MGD",
+   "Demand-Sup Gap – 49.9 %",
+   "Sup vs Demand (MGD)",
+   "3.52",
+   "0.69",
+   "Shortfall 4.59 MGD",
+   "4.61 MGD",
+   "Conservative demand 3.51",
+   "Ideal demand 9.2",
+   "Bar = water delivered to Gwd City, Jiwani & surroundings (MGD); demand = 2025 baseline",
+   "Sources",
+   "SKD / Sawad Pipeline\n3.52 MGD",
+   "Akra Dam (Jiwani)\n0.69 MGD",
+   "GPA Desalination\n0.40 MGD",
+   "Sunstar Wells\nNot reported",
+   "Tankers / Bowsers\nNil",
+   "Timeline",
+   "Sep 25\nCrisis brief: 1.87 MGD; Akra, Sawad & Belar dry",
+   "Oct 25\nEmergency: Mirani tankers + bowsers ~1.4 MGD",
+   "Feb 26\nSKD–Gwd line restored; tanker reliance ended",
+   "Nov 26\n4.61 MGD piped/plant; Mirani pipeline approved"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 19,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "TOTAL WATER SUP – DEC 2026",
+   "Sup up from 1.87 to 3.41 MGD (+1.54 MGD) – all from piped & plant sources, no tankers"
+  ],
+  "tables": [
+   [
+    [
+     "Ser",
+     "Source",
+     "Sep 25 (MGD)",
+     "Dec 26 (MGD)",
+     "Distr"
+    ],
+    [
+     "1.",
+     "Sawad Dam + SKD (via Chawad Dagar Sta)",
+     "1.0 (SKD)",
+     "2.2",
+     "Gwd City & surroundings"
+    ],
+    [
+     "2.",
+     "Akra Dam",
+     "Dried up",
+     "0.8",
+     "Jiwani & 7 surrounding vills"
+    ],
+    [
+     "3.",
+     "GPA Desalination Plt",
+     "0.6",
+     "0.40",
+     "Gwd (Old Town)"
+    ],
+    [
+     "4.",
+     "Sunstar Wells",
+     "0.27",
+     "0.3",
+     "Locally & Jiwani"
+    ],
+    [
+     "5.",
+     "Mirani Dam (tankers)",
+     "–",
+     "Nil",
+     "Tankers stopped (Feb 26)"
+    ],
+    [
+     "Total",
+     "",
+     "1.87",
+     "3.41",
+     "Excl Sunster Wells"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 20,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "WATER DEMAND/ SUP & SHORT FALL – DEC 26",
+   "Conservative demand now met; ideal-demand gap down from 79.6% to 64% – Mirani pipeline is the key to closing it",
+   "Water Aloc Framework ►",
+   "Population Growth Matrix ►"
+  ],
+  "tables": [
+   [
+    [
+     "Parameter (MGD)",
+     "Sep 2025",
+     "Dec 2026",
+     "Remarks"
+    ],
+    [
+     "Total Sup",
+     "1.87",
+     "3.52 (avg)",
+     "+1.65 MGD"
+    ],
+    [
+     "Conservative demand – 13 g/p/d",
+     "3.51",
+     "4.0 (approx)",
+     "-"
+    ],
+    [
+     "Conservative shortfall",
+     "1.64",
+     "0.48",
+     "Conservative demand met"
+    ],
+    [
+     "Ideal demand – 40 g/p/d (WHO)",
+     "9.2",
+     "9.8",
+     "2025 baseline"
+    ],
+    [
+     "Ideal shortfall",
+     "7.33 (79.6%)",
+     "6.28 (64%)",
+     "Gap reduced by 37%"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 21,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WAY FWD 2025 – PROGRESS",
+   "Source",
+   "Water Tx",
+   "Mgmt",
+   "Imed revitalization of 3/7 non func desal plts – 0.6 MGD (6–8 months)  ►  No published revival; GPA plt itself down to 0.40 MGD",
+   "Not achieved",
+   "Instl of 7.0 MGD Mirani tx pipeline (1.5 yrs)  ►  PDWP Jul → CDWP Aug → ECNEC 10 Oct 26 (Rs 23.82 Bn)",
+   "Approved",
+   "SKD tx to be inc to max 2.5 MGD (1 month)  ►  Sawad + SKD now 3.52 MGD at Chawad Dagar",
+   "Achieved",
+   "Sunstar tx to be inc to max 0.6 MGD (3 months)  ►  Santsar–Pileri line op ~0.28 MGD (Oct 25)",
+   "Partly",
+   "Str & cap enhancement of GDA Water Wing  ►  GDA lead agency; zonal framework; 15,000+ connections",
+   "Achieved",
+   "Awareness campaign & conservation drive  ►  No published campaign – recommend launch",
+   "No update"
+  ],
+  "tables": [
+   [
+    [
+     "Total Demand – 9.2 MGD",
+     "Sup (Nov 26) – 4.61 MGD",
+     "Shortfall – 4.59 MGD"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 22,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "STORAGE CAP vs DEMAND – TEHSIL WISE",
+   "Total demand\n8.4 MGD",
+   "Current sup\n6.21 MGD",
+   "Total storage\n6.83 MG",
+   "Addl storage req\n1.84 MG (Gwd + Pasni)",
+   "Gwadar",
+   "Demand 4.0 MGD",
+   "Sup 3.52 MGD",
+   "Storage 3.10 MG",
+   "48-72  hrs cover",
+   "0.9 MG req",
+   "Details ►",
+   "Pasni",
+   "Demand 2.0 MGD",
+   "Sup 1.50 MGD",
+   "Storage 1.06 MG",
+   "13 hrs cover",
+   "0.94 MG req",
+   "Details ►",
+   "Ormara",
+   "Demand 0.8 MGD",
+   "Sup 0.50 MGD",
+   "Storage 1.60 MG",
+   "48 hrs cover",
+   "Sufficient",
+   "Details ►",
+   "Jiwani",
+   "Demand 1.6 MGD",
+   "Sup 0.69 MGD",
+   "Storage 1.07 MG",
+   "16 hrs cover",
+   "0.5 MG const",
+   "Details ►",
+   "Storage buffer < 2-3 days in Gwd, Pasni & Jiwani – 1.84 MG addl storage req (Gwd 0.9 MG, Pasni 0.94 MG); Ormara sufficient",
+   "Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pasni 1.5 & Ormara 0.5 MGD (dams storage update – confirm current). Click a tehsil for details."
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": "Cfm for this slide otherwise hide it as well"
+ },
+ {
+  "slide": 23,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "WEATHER OUTLOOK – GWD (DEC 26 – FEB 27)",
+   "Normal rain – Gwd (Dec – Feb)\n70 mm = 78% of yr",
+   "PMD rain outlook\nSlightly below normal",
+   "PMD temp outlook (Dec)\n> 1 °C above normal",
+   "Bln rain Sep – Nov 26\n– 75.6 % vs normal",
+   "Comparison",
+   "Last winter BLN got only 74% of normal rain; this winter starts drier & hotter and forecast below normal again",
+   "Sources  ►"
+  ],
+  "tables": [
+   [
+    [
+     "",
+     "Pre-winter rain (Sep – Nov)",
+     "Winter rain",
+     "Winter temp"
+    ],
+    [
+     "Dec 25 – Feb 26\n(actual)",
+     "– 41.9 %",
+     "36.6 mm  (– 26 %)",
+     "+1.5 / –0.3 / +3.2 °C"
+    ],
+    [
+     "Dec 26 – Feb 27\n(expected)",
+     "– 75.6 %  (drier start)",
+     "Slightly below normal (Forecast)",
+     "> +1 °C (Forecast)"
+    ]
+   ],
+   [
+    [
+     "Month",
+     "Normal rain / rainy days",
+     "Normal daily chance of rain",
+     "PMD outlook",
+     "Expected rainy days (est)",
+     "Temp (normal max / min)",
+     "Heaviest 24-h rain on record"
+    ],
+    [
+     "DEC 26",
+     "21.6 mm / 2.4 days",
+     "~ 8 %",
+     "Near-normal likeliest",
+     "1 – 2",
+     "25.0 / 15.1 °C → warmer",
+     "71.2 mm (6 Dec 1997)"
+    ],
+    [
+     "JAN 27",
+     "25.9 mm / 3.6 days",
+     "~ 12 %",
+     "Slightly below normal",
+     "2 – 3",
+     "24.1 / 13.8 °C → warmer",
+     "99 mm (13 Jan 1970)"
+    ],
+    [
+     "FEB 27",
+     "22.7 mm / 2.7 days",
+     "~ 10 %",
+     "Slightly below normal",
+     "1 – 2",
+     "25.0 / 15.1 °C → warmer",
+     "145.8 mm (21 Feb 1987)"
+    ]
+   ]
+  ],
+  "charts": [
+   {
+    "type": "COLUMN_CLUSTERED (51)",
+    "title": null,
+    "categories": [
+     "Dec",
+     "Jan",
+     "Feb"
+    ],
+    "series": [
+     {
+      "name": "Normal",
+      "values": [
+       2.4,
+       3.6,
+       2.7
+      ]
+     },
+     {
+      "name": "Expected (staff est, mid)",
+      "values": [
+       1.5,
+       2.5,
+       1.5
+      ]
+     }
+    ]
+   }
+  ],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 24,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SOURCES",
+   "AGENCY",
+   "DOCU / DATE",
+   "PMD\nPakistan Meteorological Department",
+   "Seasonal Outlook (Dec 2026 – Feb 2027) & Monthly Outlook (Dec 2026)\nIssued 1–2 Dec 2026  •  Normals = 1991–2020 avg",
+   "PMD – NDMC\nNational Drought Monitoring Centre",
+   "Drought Alert – Sindh, Balochistan & South Punjab\nIssued 21 Nov 2026  •  Nov figures = 1–20 Nov only (*)",
+   "NOAA – CPC\nNational Oceanic & Atmospheric Administration – Climate Prediction Center (USA)",
+   "El Niño–Southern Oscillation (ENSO) Diagnostic Discussion\nIssued 10 Dec 2026",
+   "WMO\nWorld Meteorological Organization (UN)",
+   "El Niño–Southern Oscillation (ENSO) Update\nIssued Nov 2026",
+   "GWD NORMALS\nGwadar long-term climate averages",
+   "PMD station data (via Wikipedia)\nLong-term monthly avg",
+   "◄ Back"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 25,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WEATHER OUTLOOK – GWD (DEC 26 – FEB 27)",
+   "DJF normal rain – Gwd\n70 mm = 78% of yr",
+   "PMD rain outlook (DJF)\nSl below normal",
+   "PMD temp outlook (Dec)\n> 1 °C above normal",
+   "Balochistan rain Sep – Nov 26\n– 75.6 % vs normal",
+   "El Niño – NOAA\nVery strong: 77 %",
+   "BLN RAIN DEFICIT 2026 (% vs NORMAL)",
+   "Sources"
+  ],
+  "tables": [
+   [
+    [
+     "Month",
+     "Normal rain (mm)",
+     "Normal max / min (°C)",
+     "PMD outlook",
+     "Likely Weather – Gwd"
+    ],
+    [
+     "DEC 26",
+     "21.6",
+     "25.0 / 15.1",
+     "Rain: near to sl below normal; W Bal near to sl above",
+     "Mainly dry & mild; isolated WD spell possible"
+    ],
+    [
+     "JAN 27",
+     "25.9",
+     "24.1 / 13.8",
+     "Rain: sl below normal; warmer than usual",
+     "Wettest month normally; 1–2 light spells at best"
+    ],
+    [
+     "FEB 27",
+     "22.7",
+     "25.0 / 15.1",
+     "Rain: sl below normal; warmer than usual",
+     "Dry, warming; El Niño weakening"
+    ],
+    [
+     "TOTAL",
+     "70.2",
+     "24.7 / 14.7 (avg)",
+     "Season below normal; drought risk persists",
+     "Expect < 70 mm; no reliable dam inflow"
+    ]
+   ]
+  ],
+  "charts": [
+   {
+    "type": "COLUMN_CLUSTERED (51)",
+    "title": null,
+    "categories": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov*"
+    ],
+    "series": [
+     {
+      "name": "Departure %",
+      "values": [
+       -41.0,
+       -12.0,
+       -68.0,
+       -80.0,
+       -79.0
+      ]
+     }
+    ]
+   }
+  ],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 26,
+  "hidden": false,
+  "title": null,
+  "texts": [
+   "CHALLENGES – STATUS DEC 26",
+   "Source",
+   "Water Tx",
+   "Mgmt",
+   "Drying up of dams (Akra & Sawad)  ►  Akra: 0.69 MGD to Jiwani; Sawad nearing depletion (Oct 26)",
+   "Partly",
+   "GPA Desal Plt at 60% cap  ►  Peaked 84% (Oct 25); now 0.40 MGD = 33%",
+   "Persists",
+   "Delayed Shaznik Dam  ►  40% of Const progress as per New PC-1 & Financial Progress – 30% spent; Rs 220",
+   "Ongoing",
+   "Sunstar & SKD pipelines below max cap  ►  SKD line restored – 3.52 MGD at Chawad Dagar; Santsar–Pileri op",
+   "Resolved",
+   "Tx lines for Mirani not instl  ►  ECNEC approved 10 Oct 26 – Rs 29 Bn, 125 km",
+   "Approved",
+   "Water Mgmt Body – cap issues  ►  GDA took over WS (Aug 25); zonal framework; task force",
+   "Resolved",
+   "No metering, tiered pricing, low recovery  ►  Billing started (fixed domestic / usage commercial)",
+   "Partly",
+   "Lack of awareness (wastage)  ►  No published campaign",
+   "No update"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 27,
+  "hidden": false,
+  "title": "THANK YOU",
+  "texts": [
+   "THANK YOU",
+   "THANK YOU"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s27_1.png",
+   "s27_2.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 28,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "MIRANI DAM – BKGR AND PRESENT SIT",
+   "Bkgr: completed 2006 under WAPDA; cap ~302,000 AF; Kech Valley (Tbt) comd area 33,200 acres\nAval: 150,000 AF (50 %) – not connected to Gwd\nTankers: ~1.1 MGD (Oct 25); stopped Feb 26 once SKD line was restored\nPipeline: ECNEC has approved the proj, PC-I awaited (Rs. 29 Bn) for 125 km pipeline\nPresent sit: exec / award awaited",
+   "Note: approved scope is 125 km vs 201 km in Sep 25 PC-I; Tankers cost ~Rs 5 / gal (2026)",
+   "◄ Back"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s28_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 29,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Gwd Teh\nPasni Teh\nJiwani Teh\nOrmara Teh\nSunstar Sub Teh",
+   "POPULATION CALC",
+   "Population calc by exponential growth formula as per \n𝑃(𝒕)=𝑷o .𝒆^𝒌t\nPo \t-\tPopulation of 2023 census\ne\t-\tEulers Number (2.71828)\nk\t-\tGrowth Rate\nt\t-\tNumber of year",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Gwd Dist",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Population Growth %",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Baseline Growth 1.86%",
+     "305,160",
+     "316,726",
+     "381,471",
+     "504,232"
+    ],
+    [
+     "High Growth 3.7%",
+     "305,160",
+     "328,598",
+     "475,723",
+     "828,681"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s29_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 30,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "POPULATION CALC",
+   "Population calc using exponential growth method",
+   "2026",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Gwd Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Population Growth %",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Baseline Growth 1.86%",
+     "147,673",
+     "153.270",
+     "184.602",
+     "244.008"
+    ],
+    [
+     "High Growth 3.7%",
+     "147,673",
+     "159.015",
+     "230.212",
+     "401.015"
+    ]
+   ],
+   [
+    [
+     "Pasni Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Population Growth %",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Baseline Growth 1.86%",
+     "74,128",
+     "76,937",
+     "92,665",
+     "122,486"
+    ],
+    [
+     "High Growth 3.7%",
+     "74,128",
+     "79,822",
+     "115,560",
+     "201,299"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s30_1.png",
+   "s30_2.png",
+   "s29_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 31,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "POPULATION CALC",
+   "Population calc using exponential growth method",
+   "2026",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Jiwani Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Population Growth %",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Baseline Growth 1.86%",
+     "35,004",
+     "36,331",
+     "43,757",
+     "57,839"
+    ],
+    [
+     "High Growth 3.7%",
+     "35,004",
+     "37,693",
+     "54,569",
+     "95,056"
+    ]
+   ],
+   [
+    [
+     "Ormara Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Population Growth %",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Baseline Growth 1.86%",
+     "27,832",
+     "28,887",
+     "34,792",
+     "45,988"
+    ],
+    [
+     "High Growth 3.7%",
+     "27,832",
+     "29,970",
+     "43,388",
+     "75,580"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s31_1.png",
+   "s31_2.png",
+   "s29_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 32,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "POPULATION CALC",
+   "Population calc using exponential growth method",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Sunstar Sub Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Population Growth %",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Baseline Growth 1.86%",
+     "20,523",
+     "21301",
+     "25655",
+     "33911"
+    ],
+    [
+     "High Growth 3.7%",
+     "20,523",
+     "22099",
+     "31994",
+     "55732"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s32_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 33,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER ALOC FRAMEWORK",
+   "Aloc of freshwater percentages\nDomestic Sec (50%)\t-\t1st Pri\nIndustrial (20%)\t-\t2nd Pri \nCommercial (15%)\t-\tLeast Pri\nEnvmt (5%)\t\t-\tLeast Pri\nLosses (10%)\t\t-",
+   "Sec aloc % is based on World Bank & UN guidelines for developing arid coastal cities"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s33_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 34,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER DEMAND - IDEAL",
+   "Sub Div",
+   "Demand  calc with 40 GPCD for domestic sec (Considered Ideal, depending on climate and plumbing efficiency)",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Total Water Demand",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "12.2",
+     "14.2",
+     "15.3",
+     "20.2"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "4.9",
+     "5.7",
+     "6.1",
+     "8.1"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "3.7",
+     "4.2",
+     "4.6",
+     "6.1"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "1.2",
+     "1.4",
+     "1.5",
+     "2.0"
+    ],
+    [
+     "Losses (10%)",
+     "2.4",
+     "2.8",
+     "3.1",
+     "4.0"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "24.4",
+     "28.3",
+     "30.5",
+     "40.3"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s34_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 35,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER DEMAND CALCULATION (SUB DIV) - IDEAL",
+   "Cont….",
+   "Demand  cal  with 40 GPCD for domestic sec (Considered Ideal, depending on climate and plumbing efficiency)",
+   "2026",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Gwd Sub Div",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "5.9",
+     "6.9",
+     "7.4",
+     "9.8"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "2.4",
+     "2.7",
+     "3.0",
+     "3.9"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "1.8",
+     "2.1",
+     "2.2",
+     "2.9"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.6",
+     "0.7",
+     "0.7",
+     "1.0"
+    ],
+    [
+     "Losses (10%)",
+     "1.2",
+     "1.4",
+     "1.5",
+     "2.0"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "11.8",
+     "13.7",
+     "14.8",
+     "19.5"
+    ]
+   ],
+   [
+    [
+     "Pasni Sub Div",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "3.0",
+     "3.4",
+     "3.7",
+     "4.9"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "1.2",
+     "1.4",
+     "1.5",
+     "2.0"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.9",
+     "1.0",
+     "1.1",
+     "1.5"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.3",
+     "0.3",
+     "0.4",
+     "0.5"
+    ],
+    [
+     "Losses (10%)",
+     "0.6",
+     "0.7",
+     "0.7",
+     "1.0"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "5.9",
+     "6.9",
+     "7.4",
+     "9.8"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s35_1.png",
+   "s35_1.png",
+   "s35_3.png",
+   "s29_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 36,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER DEMAND CALCULATION (SUB DIV) - IDEAL",
+   "Cont….",
+   "Demand  cal  with 40 GPCD for domestic sec (Considered Ideal, depending on climate and plumbing efficiency)",
+   "2026",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Jiwani Sub Div",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "1.4",
+     "1.6",
+     "1.8",
+     "2.3"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "0.6",
+     "0.6",
+     "0.7",
+     "0.9"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.4",
+     "0.5",
+     "0.5",
+     "0.7"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.1",
+     "0.2",
+     "0.2",
+     "0.2"
+    ],
+    [
+     "Losses (10%)",
+     "0.3",
+     "0.3",
+     "0.4",
+     "0.5"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "2.8",
+     "3.2",
+     "3.5",
+     "4.6"
+    ]
+   ],
+   [
+    [
+     "Ormara Sub Div",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "1.1",
+     "1.3",
+     "1.4",
+     "1.8"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "0.4",
+     "0.5",
+     "0.6",
+     "0.7"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.3",
+     "0.4",
+     "0.4",
+     "0.6"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.1",
+     "0.1",
+     "0.1",
+     "0.2"
+    ],
+    [
+     "Losses (10%)",
+     "0.2",
+     "0.3",
+     "0.3",
+     "0.4"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "2.2",
+     "2.6",
+     "2.8",
+     "3.7"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s35_1.png",
+   "s35_1.png",
+   "s36_3.png",
+   "s36_4.png",
+   "s29_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 37,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER DEMAND CALCULATION (SUB DIV) - IDEAL",
+   "Demand  cal  with 40 GPCD for domestic sec (Considered Ideal, depending on climate and plumbing efficiency)",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Sunstar",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "0.8",
+     "1.0",
+     "1.0",
+     "1.4"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "0.3",
+     "0.4",
+     "0.4",
+     "0.5"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.2",
+     "0.3",
+     "0.3",
+     "0.4"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.1",
+     "0.1",
+     "0.1",
+     "0.1"
+    ],
+    [
+     "Losses (10%)",
+     "0.2",
+     "0.2",
+     "0.2",
+     "0.3"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "1.6",
+     "1.9",
+     "2.1",
+     "2.7"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s35_1.png",
+   "s37_2.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 38,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Demand  calc with 13 GPCD for domestic sec (As per WHO guidelines, min for basic needs)",
+   "Gwd Teh\nPasni Teh\nJiwani Teh\nOrmara Teh\nSunstar Sub Teh",
+   "WATER DEMAND CALC  GWD DIST – CONSERVATIVE",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Total Water Demand (MGD)",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Domestic (50%)",
+     "4.0",
+     "4.1",
+     "5.0",
+     "6.6"
+    ],
+    [
+     "Industrial (20%)",
+     "1.6",
+     "1.6",
+     "2.0",
+     "2.6"
+    ],
+    [
+     "Commercial (15%)",
+     "1.2",
+     "1.2",
+     "1.5",
+     "2.0"
+    ],
+    [
+     "Envmt (5%)",
+     "0.4",
+     "0.4",
+     "0.5",
+     "0.7"
+    ],
+    [
+     "Losses (10%)",
+     "0.8",
+     "0.8",
+     "1.0",
+     "1.3"
+    ],
+    [
+     "Total Water Demand",
+     "7.9",
+     "8.2",
+     "9.9",
+     "13.1"
+    ]
+   ],
+   [
+    [
+     "",
+     "Domestic",
+     "",
+     "Envmt",
+     "",
+     "Losses"
+    ],
+    [
+     "",
+     "Industrial",
+     "",
+     "Commercial",
+     "",
+     "Total Water Demand"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s38_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 39,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER DEMAND CALC –CONSERVATIVE",
+   "Demand  calc  with 13 GPCD for domestic sec (As per WHO guidelines min for basic needs)",
+   "2026",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Gwd Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "1.9",
+     "2.0",
+     "2.4",
+     "3.2"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "0.8",
+     "0.8",
+     "1.0",
+     "1.3"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.6",
+     "0.6",
+     "0.7",
+     "1.0"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.2",
+     "0.2",
+     "0.2",
+     "0.3"
+    ],
+    [
+     "Losses (10%)",
+     "0.4",
+     "0.4",
+     "0.5",
+     "0.6"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "3.8",
+     "4.0",
+     "4.8",
+     "6.3"
+    ]
+   ],
+   [
+    [
+     "Pasni Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "1.0",
+     "1.00",
+     "1.2",
+     "1.6"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "0.4",
+     "0.40",
+     "0.5",
+     "0.6"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.3",
+     "0.30",
+     "0.4",
+     "0.5"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.1",
+     "0.10",
+     "0.1",
+     "0.2"
+    ],
+    [
+     "Losses (10%)",
+     "0.2",
+     "0.20",
+     "0.2",
+     "0.3"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "1.9",
+     "2.00",
+     "2.4",
+     "3.2"
+    ]
+   ],
+   [
+    [
+     "",
+     "Domestic",
+     "",
+     "Envmt",
+     "",
+     "Losses"
+    ],
+    [
+     "",
+     "Industrial",
+     "",
+     "Commercial",
+     "",
+     "Total Water Demand"
+    ]
+   ],
+   [
+    [
+     "",
+     "Domestic",
+     "",
+     "Envmt",
+     "",
+     "Losses"
+    ],
+    [
+     "",
+     "Industrial",
+     "",
+     "Commercial",
+     "",
+     "Total Water Demand"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s35_1.png",
+   "s35_1.png",
+   "s35_3.png",
+   "s39_4.png",
+   "s39_5.png",
+   "s39_6.png",
+   "s39_7.png",
+   "s29_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 40,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Demand  calc  with 13 GPCD for domestic sec (As per WHO guidelines min for basic needs)",
+   "WATER DEMAND CALC – CONSERVATIVE",
+   "2026",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Jiwani Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "0.5",
+     "0.5",
+     "0.6",
+     "0.8"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "0.2",
+     "0.2",
+     "0.2",
+     "0.3"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.1",
+     "0.1",
+     "0.2",
+     "0.2"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.0",
+     "0.0",
+     "0.1",
+     "0.1"
+    ],
+    [
+     "Losses (10%)",
+     "0.1",
+     "0.1",
+     "0.1",
+     "0.2"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "0.9",
+     "0.94",
+     "1.14",
+     "1.5"
+    ]
+   ],
+   [
+    [
+     "Ormara Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "0.36",
+     "0.38",
+     "0.45",
+     "0.60"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "0.14",
+     "0.15",
+     "0.18",
+     "0.24"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.11",
+     "0.11",
+     "0.14",
+     "0.18"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.04",
+     "0.04",
+     "0.05",
+     "0.06"
+    ],
+    [
+     "Losses (10%)",
+     "0.07",
+     "0.08",
+     "0.09",
+     "0.12"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "0.7",
+     "0.8",
+     "0.9",
+     "1.2"
+    ]
+   ],
+   [
+    [
+     "",
+     "Domestic",
+     "",
+     "Envmt",
+     "",
+     "Losses"
+    ],
+    [
+     "",
+     "Industrial",
+     "",
+     "Commercial",
+     "",
+     "Total Water Demand"
+    ]
+   ],
+   [
+    [
+     "",
+     "Domestic",
+     "",
+     "Envmt",
+     "",
+     "Losses"
+    ],
+    [
+     "",
+     "Industrial",
+     "",
+     "Commercial",
+     "",
+     "Total Water Demand"
+    ]
+   ]
+  ],
+  "charts": [
+   {
+    "type": "COLUMN_CLUSTERED (51)",
+    "title": null,
+    "categories": [
+     "2023",
+     "2025",
+     "2035",
+     "2050"
+    ],
+    "series": [
+     {
+      "name": "Water Demand Domestic (50%) 40g/c/d",
+      "values": [
+       0.361816,
+       0.419861,
+       0.452296,
+       0.597844
+      ]
+     },
+     {
+      "name": "Water Demand Industrial (20%)",
+      "values": [
+       0.1447264,
+       0.1679444,
+       0.1809184,
+       0.23913760000000003
+      ]
+     },
+     {
+      "name": "Water Demand Comercial (15%)",
+      "values": [
+       0.10854480000000001,
+       0.1259583,
+       0.1356888,
+       0.17935320000000002
+      ]
+     },
+     {
+      "name": "Water Demand Envmt (5%)",
+      "values": [
+       0.0361816,
+       0.0419861,
+       0.0452296,
+       0.05978440000000001
+      ]
+     },
+     {
+      "name": "Losses (10%)",
+      "values": [
+       0.0723632,
+       0.0839722,
+       0.0904592,
+       0.11956880000000002
+      ]
+     },
+     {
+      "name": "Total Water Demand (MGD)",
+      "values": [
+       0.723632,
+       0.8397219999999999,
+       0.904592,
+       1.195688
+      ]
+     }
+    ]
+   }
+  ],
+  "images": [
+   "s35_1.png",
+   "s35_1.png",
+   "s36_3.png",
+   "s36_4.png",
+   "s40_5.png",
+   "s40_6.png",
+   "s40_7.png",
+   "s29_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 41,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Demand  calc  with 13 GPCD for domestic sec (As per WHO guidelines min for basic needs)",
+   "WATER DEMAND CALC – CONSERVATIVE",
+   "2026"
+  ],
+  "tables": [
+   [
+    [
+     "Sunstar Sub Teh",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Year",
+     "2023",
+     "2026",
+     "2035",
+     "2050"
+    ],
+    [
+     "Water Demand Domestic (50%)",
+     "0.27",
+     "0.28",
+     "0.33",
+     "0.44"
+    ],
+    [
+     "Water Demand Industrial (20%)",
+     "0.11",
+     "0.11",
+     "0.13",
+     "0.18"
+    ],
+    [
+     "Water Demand Comercial (15%)",
+     "0.08",
+     "0.08",
+     "0.10",
+     "0.13"
+    ],
+    [
+     "Water Demand Envmt (5%)",
+     "0.03",
+     "0.03",
+     "0.03",
+     "0.04"
+    ],
+    [
+     "Losses (10%)",
+     "0.05",
+     "0.06",
+     "0.07",
+     "0.09"
+    ],
+    [
+     "Total Water Demand (MGD)",
+     "0.53",
+     "0.55",
+     "0.67",
+     "0.88"
+    ]
+   ],
+   [
+    [
+     "",
+     "Domestic",
+     "",
+     "Envmt",
+     "",
+     "Losses"
+    ],
+    [
+     "",
+     "Industrial",
+     "",
+     "Commercial",
+     "",
+     "Total Water Demand"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s41_1.png",
+   "s29_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 42,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "PASNI TEH – STORAGE CAP",
+   "CHW",
+   "SKD",
+   "Main Pipeline (18”)",
+   "CHW",
+   "Banni Pump",
+   "Well",
+   "Dosi Dam",
+   "Demand\n2.0 MGD",
+   "Current sup (SKD (18\" main)\n1.50 MGD",
+   "Storage cap\n1.06 MG",
+   "Storage cover\n13 hrs of demand",
+   "Addl storage\n0.94 MG req",
+   "SKD 12,500 AF aval feeds Pasni via 18\" main pipeline\nDosi Dam 5,990 AF aval – conveyance pipeline not laid\nNew storage tks req at outlying vills"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s42_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 43,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "ORMARA TEH – STORAGE CAP",
+   "Basol Dam",
+   "Basol River",
+   "Main Pipeline (24”)",
+   "CHW",
+   "Func as the Dam has been plugged",
+   "Well",
+   "Demand\n0.8 MGD",
+   "Current sup (Basol (24\" main))\n0.50 MGD",
+   "Storage cap\n1.60 MG",
+   "Storage cover\n48 hrs of demand",
+   "Addl storage\nSufficient",
+   "Basol Dam func as dam has been plugged – 31,500 AF aval\n1 x 0.5 MG tk const in Ormara city\n1 x 0.5 MG tk planned at New Masjid near ZP"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s43_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 44,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "JIWANI TEH – STORAGE CAP",
+   "Ganz",
+   "Jiwani",
+   "Panwan",
+   "Pishukan",
+   "Gwd",
+   "Akra Dam",
+   "Sunstar",
+   "Nigore",
+   "0.1",
+   "0.1",
+   "Mazani Sta",
+   "Airport Sta",
+   "Makeshift arng by connecting old pipeline from Airport sta with Mazani Sta",
+   "Paleri",
+   "8.5km",
+   "42km",
+   "0.5",
+   "17km",
+   "30km",
+   "Pishal",
+   "Garuk",
+   "22km",
+   "40km",
+   "70 Branches",
+   "0.1",
+   "30 Branches",
+   "20 Branches",
+   "0.02",
+   "0.15",
+   "34 Branches",
+   "0.1",
+   "76 Branches",
+   "40 Branches",
+   "0.5",
+   "Demand\n1.6 MGD",
+   "Current sup (Akra Dam)\n0.69 MGD",
+   "Storage cap\n1.07 MG",
+   "Storage cover\n16 hrs of demand",
+   "Addl storage\n0.5 MG const",
+   "Addl 0.5 MG storage const at Pishukan\nAkra 0.69 MGD (~6–7 months at 3,000 AF) + Sunstar wells via Paleri\nMakeshift link: old pipeline Airport Sta → Mazani Sta"
+  ],
+  "tables": [
+   [
+    [
+     "Legend",
+     ""
+    ],
+    [
+     "Existing Sup Line",
+     ""
+    ],
+    [
+     "Existing Storage Tks",
+     ""
+    ],
+    [
+     "New Pipeline",
+     ""
+    ],
+    [
+     "New Storage Tks",
+     ""
+    ],
+    [
+     "Under Const Pipe",
+     ""
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s44_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 45,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SHEHZANIK DAM UPDATE",
+   "Jiwani",
+   "Gwadar",
+   "Pasni",
+   "Pishukan",
+   "43km",
+   "42km",
+   "31 km",
+   "61km",
+   "SHEHZANIK DAM\n(67000 Acre Feet)\nUnder Const",
+   "AKRA DAM \n8000 AF",
+   "SHADI KAUR DAM\u000b37000 AF",
+   "SAWAD DAM \n47000 AF",
+   "Bkgr\nShehzanik Dam (57,000 AF for Gabd-Gwd) conceived & feasibility done in 2019\nVital to ctr Gwd & Jiwani’s water shortage by ensuring irr, recharge, and drinking sup amid drying reservoirs\nConst started in 2022 with completion tgt Jun 2025\nImpediments\nAbsence of geotech investigations in 2019 feasibility led to unexpected site conditions & design changes post mob of proj\n2022 Bln floods nec redesign & upgrade of spillway for future resilience\nPrevailing regional security sit disrupted work pace & caused delays\nFunds aloc issues\nPresent Sit\nNew PC 1 Approved\nRevised design inc dam ht & storage cap from 57,000 AF to 67,000 AF\nProj cost inc from Rs. 2,630 Mn to Rs. 7,296 Mn\nRs 2,040 Mn rel till date\n40% Const Progress and 30% Fin progress",
+   "CHW",
+   "43km",
+   "38km",
+   "Gabd"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s13_1.png",
+   "s13_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 46,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "AKRA DAM – UPDATE",
+   "Sep 25 Sit\nDried up\nCap reduced by silting (8,000 AF per Sep 25 brief)\nPresent Sit (Oct 26)\nAval 650  AF of 6,000 AF cap (Dec 26)\n0.69 MGD via pipeline to Jiwani & surroundings (Nigore, Ganz, Pishukan, Palleri, Bandri, Paanwan & Daso)\nWill suffice for ~2.5 – 3  months (Feb 27)\nConcern\nSiltation – desilting / cap restoration req\nJiwani’s Saiji Dam also reported clogged with sediment (Jan 26)"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s46_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 47,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SAWAD DAM",
+   "Benficiaries. Gwd Teh\nBkgr\nConst in 2017\nStorage cap 45,000 AF\nProj Cost – 2 Bn\nImpediments\nLow rainfall – reservoir nearly depleted\nPresent Sit (Oct 26)\n800 AF aval (3%) – connected\nSawad + SKD: 3.52 MGD reaching Chawad Dagar Sta\nNearing depletion – will suffice ~12 – 14 Day (20 Dec 26)"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s10_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 48,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SHADI KAUR – SAWAD TX SYS",
+   "Sep 25 Sit\n1 MGD tx to Gwd from SKD\nSKD dependent on Sawad pumping network; Sawad dry\nAction Taken\n~150 km SKD–Gwd line rehabilitated (idle 3+ yrs); flow raised Present Sit (27 Oct 26)\n3.52 MGD reaching Chawad Dagar Sta from Sawad Dam & SKD\nConcern\nSawad only 800 AF aval – ~12-14 Days; SKD 14,500 AF – ~2.5 – 3Months (Feb 27)"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s9_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 49,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "MIRANI DAM – TX PIPELINE",
+   "Sep 25 Sit\nWater drawn via tankers to Gwd; PC-I Rs 26.69 Bn (201 km)\nAction Taken\nOct 25: Ph-1 tankers ~1.1 MGD/day; Ph-2 pipeline feasibility started\nFeb 26: tanker reliance ended (SKD line restored)\n3 Jul 26: PDWP approved\nAug 26: CDWP cleared Rs 29 Bn, 125 km \nPresent Sit\n10 Oct 26: ECNEC approved – exec / award awaited\nNote\nApproved scope 125 km vs 201 km in Sep 25 PC-I – confirm coverage of Jiwani / Pishukan reservoirs"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s28_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 50,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SHADI KAUR DAM",
+   "Benficiaries. Pasni & Gwd\nBkgr\nStorage cap of 37,000 AF\nConst in 2016\nCost 7.93 Bn\nImpediments\nDependence on Sawad Dam’s pumping network\nHigh fuel cost of pumping – dedicated power feeder directed (3 Oct 26)\nPresent Sit (Oct 26)\n14,500 AF aval (20%) – connected\n~150 km SKD–Gwd line restored (Feb 26)\nWith Sawad: 3.52 MGD reaching Chawad Dagar Sta\nWill suffice ~2.5-3 months"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s9_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 51,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GPA DESALINATION PLT – UPDATE",
+   "Output down 60% from Oct 25 peak – O&M / chemicals / power review req",
+   "7 non-func plts (Karwat, FWO, Sanghar, GIEDA, BDA Pasni & Jiwani): no published revival progress"
+  ],
+  "tables": [
+   [
+    [
+     "Date",
+     "Output (Cap 1.2 MGD)"
+    ],
+    [
+     "Sep 25",
+     "0.6 MGD – Func (motor faults)"
+    ],
+    [
+     "30 Oct 25",
+     "1.006 MGD (84%)"
+    ],
+    [
+     "5 Nov 25",
+     "Halted – technical malfunction"
+    ],
+    [
+     "Jan 26",
+     "Chemicals tender; plt part of daily network"
+    ],
+    [
+     "Dec 26",
+     "0.40 MGD (33%)"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s51_1.jpg",
+   "s51_2.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 52,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "MIRANI DAM",
+   "Benficiaries. Tbt (Kech Valley comd area 33,200 acres); Gwd (planned pipeline)\nBkgr\nCompleted in 2006 under WAPDA\nCap ≈ 302,000 AF\nProj Cost 6.2 Bn\nImpediments\nLink conveyance pipeline to Gwd not yet built\nPresent Sit (Oct 26)\n150,000 AF aval (50%) – not connected\nTanker sup to Gwd stopped (Feb 26)\nGwd pipeline: PDWP Jul → CDWP Aug (Rs 23.82 Bn, 125 km) → ECNEC 10 Oct 26\nExec / award awaited",
+   "Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)",
+   "Updated Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s28_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 53,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Benficiaries. Gabd, Jiwani & Gwd\nBkgr\nCap 66,000 AF (as per new PC-1)\nConst started in 2022\nImpediments\nAbsence of geotech investigations – design changes\n2022 Bln floods nec redesign of spillway\nPresent Sit (Oct 26)\n40% const as per new PC-1 (58% per old PC-1)\nPSDP: total cost Rs 2.23 Bn; Rs 1.75 Bn spent till Jun 25\nRs 220 Mn allocated in PSDP 2025-26",
+   "SHEHZANIK DAM",
+   "Source: Irr Dept storage map, 25 Oct 26;  APP, 16 Apr 26 (PSDP)",
+   "Updated Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s11_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 54,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Benficiaries. Shuberkani vill\nBkgr\nConst started in 2021 as part of “100 Dams proj”\nCost 198 Mn approved cost\nStorage cap 850 AF\nImpediments\nLocal population stopped const due to speculation of water diversion (addsd by DC Gwd)\nPresent Sit (Oct 26)\n40% const (25 Oct 26 map)\nSep 25: phy 38%, fin 34.7%",
+   "SURKAUR DAM",
+   "Source: Irr Dept storage map, 25 Oct 26",
+   "Updated Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s54_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 55,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "BELAR DAM",
+   "Benficiaries. Kulanch Valley vill and adjacent settlements (Gabd, Gatti, agri lands)\nBkgr\nConst in 2003 by the Irrigation Department, GoB\nStorage Cap 10,588 acre-feet\nImpediments\nLow rainfall\nPresent Sit (Oct 26)\n1,100 AF aval (10%) – connected (Sep 25: dry)\nSup 0.1 MGD for drinking & domestic use to Kulanch + irr",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update",
+   "Updated Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s55_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 56,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "KANERO DAM",
+   "Benficiaries. Kulanch Valley\nBkgr\nConst in 1985\nStorage cap: 930 AF\nImpediments\nAbsence of a conveyance pipeline restricts utilization of stored water\nPresent Sit (Oct 26)\n100 AF aval (11%) – not connected\nSup 0.06 MGD for drinking & domestic use to Kulanch by PHE dept",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update",
+   "Updated Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s56_1.png",
+   "s56_2.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 57,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Benficiaries. Churr Town, Gurrani & surrounding areas of Pasni\nBkgr\nConst in Oct 2020\nCap 17,800 AF (25 Oct 26 map)\nCost – 500 Mn\nImpediments\nDam remains unutilized due to non-provn of tx conveyance pipelines\nPresent Sit (Oct 26)\n1,000 AF aval (6%)\nNot connected – pipeline not laid",
+   "SHINZANI DAM",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update",
+   "Updated Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s56_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 58,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "DOSI DAM",
+   "Benficiaries. Surrounding areas of Pasni\nBkgr\nStorage cap 16,000 AF\nImpediments\nConveyance pipeline not laid\nUpgrade / fast-tracking reported (Jan 26)\nPresent Sit (Oct 26)\n5,990 AF aval (37%)\nNot connected – water cannot reach Pasni",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26",
+   "Updated Oct 26",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update;  Express Tribune, 18 Jan 26",
+   "Added Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s58_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 59,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "BASOL DAM",
+   "Benficiaries. Ormara & 7 surrounding vills\nBkgr\nStorage cap 47,000 AF (25 Oct 26 map)\n24” main pipeline to Ormara\nImpediments\nDam had to be plugged to remain func\nPresent Sit (Oct 26)\n31,500 AF aval (67%) – connected\nSup 0.5 MGD to Ormara & 7 vills\nOrmara storage 1.6 MG vs demand 0.8 MGD – sufficient",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26",
+   "Updated Oct 26",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update;  Ormara storage brief",
+   "Added Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s59_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 60,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "MAKOLA DAM",
+   "Benficiaries. Makola & 3 surrounding vills\nBkgr\nSmall dam – storage cap 396 AF\nImpediments\nConveyance pipeline not laid\nPresent Sit (Oct 26)\n150 AF aval (38%)\nNot connected",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26",
+   "Updated Oct 26",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update",
+   "Added Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s60_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 61,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "RUMRO DAM",
+   "Benficiaries. Surrounding vills (Pasni area)\nBkgr\nStorage cap 6,585 AF\nImpediments\nDam crack – req maj upgrade\nPresent Sit (Oct 26)\n25 AF aval (0.4%) – effectively empty\nNot connected",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26",
+   "Updated Oct 26",
+   "Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update",
+   "Added Oct 26"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s61_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 62,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GPA DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2023"
+    ],
+    [
+     "Op duration",
+     "Since Dec 23"
+    ],
+    [
+     "Cap",
+     "1.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Func – 0.40 MGD (33%)"
+    ],
+    [
+     "loc",
+     "On shore"
+    ],
+    [
+     "Reason for non-func",
+     "Output down from 1.006 MGD (Oct 25)"
+    ],
+    [
+     "Revival cost",
+     "O&M review req"
+    ],
+    [
+     "Owner",
+     "GPA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s51_1.jpg",
+   "s62_2.jpg",
+   "s51_2.jpg",
+   "s62_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 63,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GPA RESIDENTIAL AREA PLT",
+   "Status Oct 26: no revival / change reported in Irr Dept updates or published news",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2002"
+    ],
+    [
+     "Op duration",
+     "18 yrs"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (no change, Oct 26)"
+    ],
+    [
+     "loc",
+     "1 km from Shore line"
+    ],
+    [
+     "Reason for non-func",
+     "Life completed"
+    ],
+    [
+     "Revival cost",
+     "-"
+    ],
+    [
+     "Owner",
+     "GPA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s63_1.jpg",
+   "s63_2.jpg",
+   "s63_3.jpg",
+   "s63_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 64,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "KARWAT DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Status Oct 26: no revival / change reported in Irr Dept updates or published news",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2004"
+    ],
+    [
+     "Op duration",
+     "1 Month"
+    ],
+    [
+     "Cap",
+     "2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (no change, Oct 26)"
+    ],
+    [
+     "loc",
+     "On shore"
+    ],
+    [
+     "Reason for non-func",
+     "Improper svy , silting & NAB investigation"
+    ],
+    [
+     "Revival cost",
+     "Rs 1.5 Bn-2.5 Bn"
+    ],
+    [
+     "Owner",
+     "BDA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s64_1.jpg",
+   "s64_2.jpg",
+   "s64_3.jpg",
+   "s64_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 65,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "DESALINATION PLT FWO",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Status Oct 26: no revival / change reported in Irr Dept updates or published news",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2018"
+    ],
+    [
+     "Op duration",
+     "3 Yrs"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (no change, Oct 26)"
+    ],
+    [
+     "loc",
+     "Now FWO Camp"
+    ],
+    [
+     "Reason for non-func",
+     "Non Payment of Bills and Land Rent"
+    ],
+    [
+     "Revival cost",
+     "Rs. 100 Mn – 200 Mn"
+    ],
+    [
+     "Owner",
+     "FWO"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s65_1.jpg",
+   "s65_2.jpg",
+   "s65_3.jpg",
+   "s65_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 66,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GOLDEN PALM SOCIETY DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Status Oct 26: no revival / change reported in Irr Dept updates or published news",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2007"
+    ],
+    [
+     "Op duration",
+     "18 yrs"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Func (no change, Oct 26)"
+    ],
+    [
+     "loc",
+     "1.5 Km for shore line"
+    ],
+    [
+     "Reason for non-func",
+     "N/A"
+    ],
+    [
+     "Revival cost",
+     "N/A"
+    ],
+    [
+     "Owner",
+     "PC (Golden Palms Society)"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s66_1.jpg",
+   "s66_2.jpg",
+   "s66_3.jpg",
+   "s66_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 67,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SANGHAR DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Status Oct 26: no revival / change reported in Irr Dept updates or published news",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2004"
+    ],
+    [
+     "Op duration",
+     "1 month"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (no change, Oct 26)"
+    ],
+    [
+     "loc",
+     "Near shore line"
+    ],
+    [
+     "Reason for non-func",
+     "Redundancy of Sanghar housing Scheme"
+    ],
+    [
+     "Revival cost",
+     "Rs. 25 Mn-30 Mn"
+    ],
+    [
+     "Owner",
+     "Sanghar housing society"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s67_1.jpg",
+   "s67_2.jpg",
+   "s67_3.jpg",
+   "s67_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 68,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GIEDA DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Status Oct 26: no revival / change reported in Irr Dept updates or published news",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "(Proj Not Materialized)"
+    ],
+    [
+     "Op duration",
+     "-"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (no change, Oct 26)"
+    ],
+    [
+     "loc",
+     "Karwat"
+    ],
+    [
+     "Reason for non-func",
+     "N/A"
+    ],
+    [
+     "Op cost",
+     "Rs. 150-300 Mn"
+    ],
+    [
+     "Owner",
+     "GIEDA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s68_1.jpg",
+   "s68_2.jpg",
+   "s68_3.jpg",
+   "s68_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 69,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "PASNI DESALINATION PLT - BDA",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Status Oct 26: no revival / change reported in Irr Dept updates or published news",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "Planned 2017"
+    ],
+    [
+     "Op duration",
+     "Not Operationalized"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (no change, Oct 26)"
+    ],
+    [
+     "loc",
+     "Pasni"
+    ],
+    [
+     "Reason for non-func",
+     "NAB Investigation"
+    ],
+    [
+     "Op cost",
+     "Rs. 150-300 Mn"
+    ],
+    [
+     "Owner",
+     "BDA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s69_1.jpg",
+   "s69_2.jpg",
+   "s69_3.jpg",
+   "s69_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 70,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "JIWANI DESALINATION PLT - BDA",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Status Oct 26: no revival / change reported in Irr Dept updates or published news",
+   "Updated Oct 26"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "Planned 2017"
+    ],
+    [
+     "Op duration",
+     "Not Operationalized"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (no change, Oct 26)"
+    ],
+    [
+     "loc",
+     "Qta"
+    ],
+    [
+     "Reason for non-func",
+     "NAB Investigation"
+    ],
+    [
+     "Op cost",
+     "Rs. 150-300 Mn"
+    ],
+    [
+     "Owner",
+     "BDA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s68_1.jpg",
+   "s68_2.jpg",
+   "s68_3.jpg",
+   "s68_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 71,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER MGMT BODY GDA – UPDATE",
+   "Mgmt",
+   "Action Taken\nGDA took back WS responsibility from PHED (Aug 25)\nRs 11 Bn WS project: ~150 km tx + ~150 km distr lines, 4 tanks (10 M gln)\n15,000+ house connections shifted to new sys\nBilling introduced: fixed rate (domestic), usage-based (commercial); city split in North & South zones\nTanker ops run transparently (Rs 70 crore); Mirani tanker reliance ended\n1 Oct 26: Makran Commissioner directed joint task force (PHED, Distr/Tehsil admin, GDA) for Pasni tx\n5 Oct 26: GoB review of GDA – water distr improvements, resources prioritized\nPending\nWater metering & tiered tariff – not yet reported\nAwareness / conservation campaign – no published update"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 72,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SOURCES",
+   "1. Irr Dept msg 'Provn of Water to Gwd', 27 Oct 26 (unpublished)\n2. Dams Storage Update (slides 1-2)\n3. Gwd Water Mgmt brief, Sep 25 (baseline)\n4. APP, 31 Oct 25 – Gwadar water supply efforts intensified\n5. APP, 5 Nov 25 – Water supply continues from various sources\n6. APP, 13 Oct 25 – Santsar–Pileri pipeline delivers results\n7. Daily Independent, 13 Feb 26 – GDA media briefing on water sup\n8. Daily Independent, 16 Feb 26 – GDA brings water crisis under control\n9. Daily Independent, 1 Oct 26 – Gwadar reviews water supply\n10. Daily Independent, 2 Oct 26 – Sawad Dam reserves decline",
+   "11. Daily Independent, 4 Jan 26 – GPA desalination plant operations\n12. Gwadar Pro, 30 Oct 25 – GPA plant produces 1 M gallons/day\n13. Balochistan P&D, Jul 26 – PDWP endorses Mirani scheme\n14. Minute Mirror, 31 Aug 26 – CDWP clears Mirani scheme (Rs 23.82 Bn)\n15. Pakera, 10 Oct 26 – ECNEC approves Gwadar water from Mirani\n16. Balochistan Pulse, 8 Oct 25 – Mirani two-phase plan\n17. Express Tribune, 18 Jan 26 – Running out of water\n18. APP, 16 Apr 26 – Rs 5.36 Bn spent on Gwadar PSDP projects\n19. Dawn, 5 Oct 26 – Govt to fast-track Gwadar projects"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 73,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Current Sup – 1.87 MGD & Conservative Shortfall  – 1.64 MGD Ideal Shortfall 7.33 MGD",
+   "Conservative demand –  3.51 MGD & Ideal demand – 9.2 MGD",
+   "Conservative demand –  4.22 MGD & Ideal demand – 11.07 MGD",
+   "Conservative demand –  5.59 MGD & Ideal demand – 14.64 MGD",
+   "Demand 2025",
+   "Demand 2030",
+   "Demand 2035",
+   "Sup & Current Shortfall",
+   "GWD WATER MGMT - OVERVIEW",
+   "Gwd Master Plan - 2030 proposed ph expansion of WS sources (Ident desalination as the primary source, supplemented by dams), Proposed infras not materialized effectively - due to institutional bottlenecks",
+   "Prevailing water crisis mgmt and future demand/ Sup needs to be ascertained to carry out holistic review of water sup issues - Sources, Tx & Mgmt",
+   "Presently, demand - sup gap of  79.6 % exist – exacerbated by drying up of dams & lack of rainfall",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 74,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER DEMAND/ SUP & SHORT FALL",
+   "Conservative Scale – 13 g/p/d & Ideal Scale 40 g/p/d as per WHO guidelines",
+   "2025",
+   "2030",
+   "2035",
+   "Overview",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Demand 2025 (MGD)",
+     "",
+     "Demand 2030 (MGD)",
+     "",
+     "Demand 2030 (MGD)",
+     "",
+     "Current Sup",
+     "Current Shortfall\n(MGD)\u000bConservative",
+     "Current Shortfall\n(MGD) \u000bIdeal"
+    ],
+    [
+     "Conservative\n13 G/P/D",
+     "Ideal\n40 G/P/D",
+     "Conservative13 G/P/D",
+     "Ideal\n40 G/P/D",
+     "Conservative\n13 G/P/D",
+     "Ideal\n40 G/P/D",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.51",
+     "9.2",
+     "4.22",
+     "11.07",
+     "5.59",
+     "14.64",
+     "1.87",
+     "1.64",
+     "7.33\n(79.6%)"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 75,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER DEMAND, SUP & SHORT FALL (CONSERVATIVE)",
+   "Total Water Demand is calc for population based on growth baseline growth 1.86%",
+   "*Water Demand for Agven & Henging factory is 52,860 gln/ day (Approx)"
+  ],
+  "tables": [
+   [
+    [
+     "Total Water Demand (MGD)",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Year",
+     "2025",
+     "2030",
+     "2035",
+     "Current Sup",
+     "Current Shortfall"
+    ],
+    [
+     "Gwd",
+     "Domestic (50%)",
+     "1.99",
+     "2.40",
+     "3.17",
+     "1.6",
+     "0.89"
+    ],
+    [
+     "",
+     "Industrial",
+     "0.30",
+     "0.36",
+     "0.48",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Commercial (15%)",
+     "0.20",
+     "0.24",
+     "0.32",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Total Water Demand",
+     "2.49",
+     "3.00",
+     "3.97",
+     "",
+     ""
+    ],
+    [
+     "Jiwani",
+     "Domestic (50%)",
+     "0.47",
+     "0.57",
+     "0.75",
+     "-",
+     "0.64"
+    ],
+    [
+     "",
+     "Industrial",
+     "0.10",
+     "0.12",
+     "0.16",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Commercial (15%)",
+     "0.07",
+     "0.08",
+     "0.11",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Total Water Demand",
+     "0.64",
+     "0.77",
+     "1.02",
+     "",
+     ""
+    ],
+    [
+     "Sunstar",
+     "Domestic (50%)",
+     "0.28",
+     "0.33",
+     "0.44",
+     "0.27",
+     "0.11"
+    ],
+    [
+     "",
+     "Industrial",
+     "0.06",
+     "0.07",
+     "0.10",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Commercial (15%)",
+     "0.04",
+     "0.05",
+     "0.06",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Total Water Demand",
+     "0.38",
+     "0.45",
+     "0.60",
+     "",
+     ""
+    ],
+    [
+     "G Total",
+     "",
+     "3.51",
+     "4.22",
+     "5.59",
+     "1.87",
+     "1.64"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 76,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER DEMAND, SUP & SHORT FALL (IDEAL)",
+   "Total Water Demand is calc for population based on growth baseline growth 1.86%",
+   "*Water Demand for Agven & Henging factory is 52,860 gln/ day (Approx)"
+  ],
+  "tables": [
+   [
+    [
+     "",
+     "Total Water Demand (MGD)",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Year",
+     "2025",
+     "2030",
+     "2035",
+     "Current Sup",
+     "Current Shortfall"
+    ],
+    [
+     "Gwd",
+     "Domestic (50%)",
+     "6.12",
+     "7.38",
+     "9.75",
+     "1.6",
+     "5.02"
+    ],
+    [
+     "",
+     "Industrial",
+     "0.30",
+     "0.36",
+     "0.48",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Commercial",
+     "0.20",
+     "0.24",
+     "0.32",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Total Water Demand",
+     "6.62",
+     "7.98",
+     "10.55",
+     "",
+     ""
+    ],
+    [
+     "Jiwani",
+     "Domestic (50%)",
+     "1.45",
+     "1.75",
+     "2.31",
+     "-",
+     "1.61"
+    ],
+    [
+     "",
+     "Industrial",
+     "0.10",
+     "0.12",
+     "0.16",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Commercial (15%)",
+     "0.07",
+     "0.08",
+     "0.11",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Total Water Demand",
+     "1.61",
+     "1.95",
+     "2.57",
+     "",
+     ""
+    ],
+    [
+     "Sunstar",
+     "Domestic (50%)",
+     "0.86",
+     "1.02",
+     "1.35",
+     "0.27",
+     "0.69"
+    ],
+    [
+     "",
+     "Industrial",
+     "0.06",
+     "0.07",
+     "0.10",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Commercial (15%)",
+     "0.04",
+     "0.05",
+     "0.06",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Total Water Demand",
+     "0.96",
+     "1.14",
+     "1.51",
+     "",
+     ""
+    ],
+    [
+     "G Total",
+     "",
+     "9.20",
+     "11.07",
+     "14.64",
+     "1.87",
+     "7.33"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 77,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "TOTAL WATER SUP – PRESENT SIT",
+   "Current sup is 1.87 MGD with Akra Sawad & Belar Dried Up",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Ser",
+     "Source",
+     "Sup (MGD)",
+     "Distr"
+    ],
+    [
+     "1.",
+     "Akra Dam",
+     "-",
+     "-"
+    ],
+    [
+     "2.",
+     "SKD",
+     "1.0",
+     "1.0 MGD Gwd"
+    ],
+    [
+     "3.",
+     "Sawad Dam",
+     "-",
+     "-"
+    ],
+    [
+     "4.",
+     "Belar Dam",
+     "-",
+     "-"
+    ],
+    [
+     "5.",
+     "Sunstar Wells",
+     "0.27",
+     "0.27 MGD locally & Jiwani"
+    ],
+    [
+     "6.",
+     "Desalination Plt",
+     "0.6",
+     "0.6 MGD Gwd"
+    ],
+    [
+     "Total",
+     "",
+     "1.87",
+     ""
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 78,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SOURCE – DAMS & SUB SFC AQUIFERS",
+   "SHAZNIK DAM\n57000 AF",
+   "UNDER CONST",
+   "MIRANI DAM\n302,000 AF",
+   "150,000 AF",
+   "AKRA DAM\n8000 AF",
+   "DRIED UP",
+   "BELAR DAM\n10,588 AF",
+   "DRIED UP",
+   "SAWAR DAM\n47,000 AF",
+   "DRIED UP",
+   "SHADI KAUR DAM\n37,000 AF",
+   "18,000 AF",
+   "SUR KAUR DAM\n730 AF",
+   "UNDER CONST 38%",
+   "Total 9 x Dams which can influence WS in Gwd  (7 Large & 2 small dams) – incl Mirani",
+   "Kanero Dam\n930 AF",
+   "DRIED UP",
+   "SUNSTAR WELLS\n0.6 MGD",
+   "Sunstar Sub Surface Aquifer has the potential of 0.6 MGD",
+   "DRIED UP",
+   "SHENZANI DAM\n17,800 AF",
+   "11”",
+   "11”",
+   "11”",
+   "38 Km",
+   "42 Km",
+   "61 Km",
+   "32 Km",
+   "42 Km",
+   "18”",
+   "19.5”",
+   "28”",
+   "9”",
+   "9”",
+   "82 Km",
+   "67 Km",
+   "84 Km",
+   "42 Km",
+   "STATUS OF CONNECTIVITY/ TX FROM SOURCES",
+   "275 Kms pipeline is already laid, 42 km is under const and PC-I fwd for 173 km pipeline",
+   "Pipeline for Mirani req for Interbasin connectivity",
+   "CHAWAD DAGAR",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Legend",
+     ""
+    ],
+    [
+     "Under Const",
+     ""
+    ],
+    [
+     "Completed",
+     ""
+    ],
+    [
+     "Not Connected",
+     ""
+    ],
+    [
+     "Pipeline – Existing",
+     ""
+    ],
+    [
+     "Pipeline – Under Const",
+     ""
+    ],
+    [
+     "Pipeline – PC I Fwd",
+     ""
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s78_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 79,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SOURCE – DESALINATION PLTS",
+   "JIWANI PLT",
+   "0.2 MGD",
+   "FWO PLT",
+   "0.2 MGD",
+   "SANGHAR PLT",
+   "0.2 MGD",
+   "GPA RES PLT",
+   "0.2 MGD",
+   "KARWAT PLT",
+   "2 MGD",
+   "GIEDA PLT",
+   "0.2 MGD",
+   "PASNI  PLT",
+   "0.2 MGD",
+   "GOLDEN PALM \nSOCIETY PLT",
+   "0.2 MGD",
+   "GPA PLT",
+   "0.6/1.2 MGD",
+   "JIWANI PLT",
+   "0.5 MGD",
+   "BANDARI PLT",
+   "0.5 MGD",
+   "PANWAN PLT",
+   "0.5 MGD",
+   "GANZ PLT",
+   "0.5 MGD",
+   "NEW TOWN PLT",
+   "0.5 MGD",
+   "PISHUKAN PLT",
+   "0.5 MGD",
+   "S CANTT PLT",
+   "0.75 MGD",
+   "KAPPAR PLT",
+   "0.5 MGD",
+   "CHURR PLT",
+   "0.5 MGD",
+   "KALMAT PLT",
+   "0.5 MGD",
+   "SURBANDER PLT",
+   "0.5 MGD",
+   "9 x existing Desalination Plts in Gwd Dist - 2 x func (0.8 MGD), 3 x non func (0.6 MGD)  & 4 x Abandoned (2.6 MGD)",
+   "11 x New Desalination Plts (Cap 5.75 MGD) are planned in future",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Legend",
+     ""
+    ],
+    [
+     "Func",
+     ""
+    ],
+    [
+     "Non Func",
+     ""
+    ],
+    [
+     "Abandoned",
+     ""
+    ],
+    [
+     "Planned",
+     ""
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s78_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 80,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GPA RESIDENTIAL AREA PLT"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2002"
+    ],
+    [
+     "Op duration",
+     "18 yrs"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func"
+    ],
+    [
+     "loc",
+     "1 km from Shore line"
+    ],
+    [
+     "Reason for non-func",
+     "Life completed"
+    ],
+    [
+     "Revival cost",
+     "-"
+    ],
+    [
+     "Owner",
+     "GPA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s63_1.jpg",
+   "s63_2.jpg",
+   "s63_3.jpg",
+   "s63_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 81,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "KARWAT DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2004"
+    ],
+    [
+     "Op duration",
+     "1 Month"
+    ],
+    [
+     "Cap",
+     "2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func"
+    ],
+    [
+     "loc",
+     "On shore"
+    ],
+    [
+     "Reason for non-func",
+     "Improper svy , silting & NAB investigation"
+    ],
+    [
+     "Revival cost",
+     "Rs 1.5 Bn-2.5 Bn"
+    ],
+    [
+     "Owner",
+     "BDA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s64_1.jpg",
+   "s64_2.jpg",
+   "s64_3.jpg",
+   "s64_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 82,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "DESALINATION PLT FWO",
+   "Revitalization cost are aprox - excat amounts will be given by consultant"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2018"
+    ],
+    [
+     "Op duration",
+     "3 Yrs"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func\n(Eqpt in containers)"
+    ],
+    [
+     "loc",
+     "Now FWO Camp"
+    ],
+    [
+     "Reason for non-func",
+     "Non Payment of Bills and Land Rent"
+    ],
+    [
+     "Revival cost",
+     "Rs. 100 Mn – 200 Mn"
+    ],
+    [
+     "Owner",
+     "FWO"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s65_1.jpg",
+   "s65_2.jpg",
+   "s65_3.jpg",
+   "s65_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 83,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GPA DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2023"
+    ],
+    [
+     "Op duration",
+     "3 Month"
+    ],
+    [
+     "Cap",
+     "1.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Func (Motor faults)"
+    ],
+    [
+     "loc",
+     "On shore"
+    ],
+    [
+     "Reason for non-func",
+     "N/A"
+    ],
+    [
+     "Revival cost",
+     "N/A"
+    ],
+    [
+     "Owner",
+     "GPA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s51_1.jpg",
+   "s62_2.jpg",
+   "s51_2.jpg",
+   "s62_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 84,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GOLDEN PALM SOCIETY DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2007"
+    ],
+    [
+     "Op duration",
+     "18 yrs"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Func"
+    ],
+    [
+     "loc",
+     "1.5 Km for shore line"
+    ],
+    [
+     "Reason for non-func",
+     "N/A"
+    ],
+    [
+     "Revival cost",
+     "N/A"
+    ],
+    [
+     "Owner",
+     "PC (Golden Palms Society)"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s66_1.jpg",
+   "s66_2.jpg",
+   "s66_3.jpg",
+   "s66_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 85,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SANGHAR DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "2004"
+    ],
+    [
+     "Op duration",
+     "1 month"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func"
+    ],
+    [
+     "loc",
+     "Near shore line"
+    ],
+    [
+     "Reason for non-func",
+     "Redundancy of Sanghar housing Scheme"
+    ],
+    [
+     "Revival cost",
+     "Rs. 25 Mn-30 Mn"
+    ],
+    [
+     "Owner",
+     "Sanghar housing society"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s67_1.jpg",
+   "s67_2.jpg",
+   "s67_3.jpg",
+   "s67_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 86,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "GIEDA DESALINATION PLT",
+   "Revitalization cost are aprox - excat amounts will be given by consultant"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "(Proj Not Materialized)"
+    ],
+    [
+     "Op duration",
+     "-"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func"
+    ],
+    [
+     "loc",
+     "Karwat"
+    ],
+    [
+     "Reason for non-func",
+     "N/A"
+    ],
+    [
+     "Op cost",
+     "Rs. 150-300 Mn"
+    ],
+    [
+     "Owner",
+     "GIEDA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s68_1.jpg",
+   "s68_2.jpg",
+   "s68_3.jpg",
+   "s68_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 87,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "PASNI DESALINATION PLT - BDA",
+   "Revitalization cost are aprox - excat amounts will be given by consultant"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "Planned 2017"
+    ],
+    [
+     "Op duration",
+     "Not Operationalized"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (in Container)"
+    ],
+    [
+     "loc",
+     "Pasni"
+    ],
+    [
+     "Reason for non-func",
+     "NAB Investigation"
+    ],
+    [
+     "Op cost",
+     "Rs. 150-300 Mn"
+    ],
+    [
+     "Owner",
+     "BDA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s69_1.jpg",
+   "s69_2.jpg",
+   "s69_3.jpg",
+   "s69_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 88,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "JIWANI DESALINATION PLT - BDA",
+   "Revitalization cost are aprox - excat amounts will be given by consultant"
+  ],
+  "tables": [
+   [
+    [
+     "Factors",
+     "Data"
+    ],
+    [
+     "Const Yr",
+     "Planned 2017"
+    ],
+    [
+     "Op duration",
+     "Not Operationalized"
+    ],
+    [
+     "Cap",
+     "0.2 MGD"
+    ],
+    [
+     "Present cond",
+     "Non Func (in Container)"
+    ],
+    [
+     "loc",
+     "Qta"
+    ],
+    [
+     "Reason for non-func",
+     "NAB Investigation"
+    ],
+    [
+     "Op cost",
+     "Rs. 150-300 Mn"
+    ],
+    [
+     "Owner",
+     "BDA"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s68_1.jpg",
+   "s68_2.jpg",
+   "s68_3.jpg",
+   "s68_4.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 89,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Benficiaries. Gabd, Jiwani & Gwd\nBkgr\nCap (66,000 acre-ft)\nConst started in 2022\nCost 2,630 Mn; Rs. 1,750 Mn released till date\nProj cost inc from Rs. 2,630 Mn to Rs. 7,500 Mn\nImpediments\nGeotech’s investigations absence - design changes\n2022 Bln floods nec redesign of spillway\nPresent Sit\n58% of const completed to date (35% as per new PC-1)",
+   "SHEHZANIK DAM",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s11_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 90,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "AKRA DAM",
+   "Benficiaries. Jiwani & Gwd\nBkgr. \nThe Akra Dam was const in 1995 \nImpediments. \nThe dam's original storage capacity has been reduced to 8,000 Acre-Feet (AF) because of silting the build up of sediments in the reservoir\nPresent Sit. Dried Up",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s46_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 91,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Benficiaries. Shuberkani vill\nBkgr\nConst started in 2021 as part of 100 Dams proj” \nCost 198 Mn approved cost\nImpediments\nLocal population stopped the const of dam due to speculation of water diversion which was addsd by DC Gwd\nPresent Sit\nPhy Progress\t\t38%\nFin progress\t\t34.7%",
+   "SURKAUR DAM"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s54_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 92,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "MIRANI DAM",
+   "Benficiaries. Tbt (Kech Valley comd area 33,200acres)\nBkgr\nCompleted in 2006 under WAPDA \nCap≈ 302,000 AF\nProj Cost 6.2 Bn\nImpediments\nAbsence of link conveyance pipeline to Gwd\nPresent Sit\nWater being drawn via tankers to Gwd",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s28_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 93,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "BELAR DAM",
+   "Benficiaries. Kulanch Valley vill and adjacent settlements (Gabd, Gatti, and surrounding agricultural lands)\nBkgr\nConst in 2003 by the Irrigation Department, GoB\nStorage Cap 10,588 acre-feet\nImpediments\nNil\nPresent Sit\nNon-func; currently in a dry state"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s55_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 94,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SAWAD DAM",
+   "Benficiaries. Gwd Tehsil\nBkgr\nConst in 2017 \nStorage cap 45,000 acre-feet\nProj Cost - 2 Bn\nImpediments\nNil\nPresent Sit\nDry",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s10_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 95,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "KANERO DAM",
+   "Benficiaries. Kulanch Valley\nBkgr\nConst in 1985\nstorage cap: 930 AF\nImpediments\nAbsence of a conveyance pipeline restricts utilization of stored water\nPresent Sit\nWater sup confined to local irrigation channels"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s56_1.png",
+   "s56_2.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 96,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Benficiaries. Pasni City, Churr Town, Gurrani, and Pasni Airport\nBkgr\nConst in Oct 2020 \nCap (16,000 AF) \nCost – 500 Mn\nImpediments\nDam remains unutilized due to non-provn of tx conveyance pipelines \nPresent Sit\nDried Up",
+   "SHINZANI DAM"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s56_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 97,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SHADI KAUR DAM",
+   "Benficiaries. Pasni & Gwd\nBkgr\nStorage cap of 37,000 AF\nConst in 2016 \nCost 7.93 Bn\nImpediments\nDependence on Sawad Dam’s pumping network limits its independent op\nPresent Sit\n1 MGD Water being tx to GWG through pipeline",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s9_1.jpg"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 98,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "SOURCE - SUB SURFACE WATER",
+   "Sunstar Aquifer\u000b0.6 MGD",
+   "Pasni",
+   "Ormara",
+   "Terrain is gen devoid of potable subsurface water Less Sunsatar Aquifer",
+   "Total potential of Sunstar Aquifer – 0.6 MGD"
+  ],
+  "tables": [
+   [
+    [
+     "Total Cap",
+     "0.5 MGD"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [
+   "s98_1.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 99,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Water Tx",
+   "CHALLENGES",
+   "Sunstar & SKD pipelines not delivering at max cap - tx inadequacies",
+   "Drying up of dams (Akra & Sawad) owing to less rain fall",
+   "Existing desalination facilities (GPA Plt) – operating at 60% cap",
+   "Tx lines for Mirani not instl",
+   "Source",
+   "Improper design & delayed exec of under const proj – Shaznik Dam",
+   "Newly delegated Water Mgmt Body – Cap Issues",
+   "Non-Existence of Water Metering , Tiered Pricing & low recovery of bills",
+   "Lack of awareness (water wastage)",
+   "Mgmt",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 100,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WAY FWD – MAIN EFFORT 2025",
+   "Source",
+   "Water Tx",
+   "Mgmt",
+   "Str & cap enhancement of GDA Water Wing",
+   "Awareness campaign & conservation drive to eco water wastage",
+   "Water tx from Sunstar be inc to max 0.6 MGD  (Inc - 0.35 MGD) , 3 Months",
+   "Water tx from SKD be inc to max 2.5 MGD (Inc – 1.5 MGD), 1 Month",
+   "Instl of 7.0 MGD tx Pipeline with booster stas from Mirani Dam to Gwd , 1.5 years",
+   "Imed revitalization of 3/ 7 non func desalination plts – Cap 0.6 MGD (GIEDA & 2 x BDA plts); 6 – 8 Months",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Total Demand– 9.2 MGD",
+     "Sup – 1.87 MGD",
+     "Inc in Sup – 9.45 MGD"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 101,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WAY FWD - MID TERM 2030",
+   "Source",
+   "Mgmt",
+   "Instl of water meters and enforcement of slab based tariff sys",
+   "Pursue Instl of 6/11 x Planned Desalination plts (Cap – 3.25 MGD)",
+   "Intg sup from newly const projs in the sys – Shaznik & Surkaur Dams",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Total Demand– 11.07 MGD",
+     "Sup – 9.7 MGD",
+     "Inc in Sup – 3.25 MGD"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 102,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WAY FWD - LONG TERM 2035",
+   "Source",
+   "Storage & Distr",
+   "Distr mechanism to be enchance in peripheral areas/ outlying vills",
+   "Recharging of Akra (0.8 MGD), Sawad (3.5 MGD) will add 4.3 MGD in sup",
+   "Mandate that no new strat dev proj in gwd proceeds without a parallel sustainable water source",
+   "Instl of remaining 5/11 x Planned Desalination plts (Cap – 2.75 MGD), industries be bound to consume water from desalination plts",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Total Demand– 14.64 MGD",
+     "Sup – 12.95 MGD",
+     "Inc in Sup – 2.75 MGD"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 103,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "TOTAL WATER SUP – 2025",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Ser",
+     "Source",
+     "Sup (MGD)",
+     "Distr"
+    ],
+    [
+     "1",
+     "SKD",
+     "1.0",
+     "1.0 MGD Gwd"
+    ],
+    [
+     "2",
+     "Sunstar Wells",
+     "0.27",
+     "0.27 MGD locally & Jiwani"
+    ],
+    [
+     "3",
+     "Desalination Plt",
+     "0.6",
+     "0.6 MGD Gwd"
+    ],
+    [
+     "Total",
+     "",
+     "1.87",
+     ""
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 104,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "TOTAL WATER SUP – 2030",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Ser",
+     "Source",
+     "Sup (MGD)",
+     "Distr"
+    ],
+    [
+     "1.",
+     "3 x Revitalized Desalination Plts",
+     "0.6",
+     "-"
+    ],
+    [
+     "2.",
+     "SKD",
+     "2.0",
+     "1.0 MGD Gwd"
+    ],
+    [
+     "3.",
+     "Mirani",
+     "6.0",
+     "-"
+    ],
+    [
+     "5.",
+     "Sunstar Wells",
+     "0.5",
+     "0.27 MGD locally & Jiwani"
+    ],
+    [
+     "6.",
+     "Desalination Plt",
+     "0.6",
+     "0.6 MGD Gwd"
+    ],
+    [
+     "Total",
+     "",
+     "9.7",
+     ""
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 105,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "TOTAL WATER SUP – 2035",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Ser",
+     "Source",
+     "Sup (MGD)",
+     "Distr"
+    ],
+    [
+     "1.",
+     "3 x Revitalized Desalination Plts",
+     "0.6",
+     "-"
+    ],
+    [
+     "2.",
+     "SKD",
+     "2.0",
+     "1.0 MGD Gwd"
+    ],
+    [
+     "3.",
+     "Mirani",
+     "6.0",
+     "-"
+    ],
+    [
+     "5.",
+     "Sunstar Wells",
+     "0.5",
+     "0.27 MGD locally & Jiwani"
+    ],
+    [
+     "6.",
+     "Desalination Plt",
+     "0.6",
+     "0.6 MGD Gwd"
+    ],
+    [
+     "7.",
+     "6 x New Desalination Plts",
+     "3.25",
+     ""
+    ],
+    [
+     "Total",
+     "",
+     "12.95",
+     ""
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 106,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER MGMT BODY GDA",
+   "Governing Body\nCM/ Chairman           \nChief Secy\nAddl Chief Secy\nSecy Fin\nSecy Comm\nSecy Railway",
+   "DG GDA",
+   "Dir \nTown Planning",
+   "CM/ Chairman GDA",
+   "Fed Govt\nFunding & Monitoring",
+   "Dir\nEnvironment",
+   "Chief Engr",
+   "Dir\nAdm",
+   "Dir\nEstate & Land\nMgmt",
+   "Secy Governing Body",
+   "Dir \nFin & Accts",
+   "Controller Building",
+   "Wings\nGIS\nSvy \nRegn \nPlanning",
+   "Wings\nAir Qual /Noise\nMunicipal\nAgriculture",
+   "Wings\nAdm\nHRM\nLegal\nIT\nTpt\nStaff Wel",
+   "Wings\nWater Mgmt Wing",
+   "Wings\nRds Sect\nBuildings\nJetties\nElec Sec\nDesign Sec",
+   "Wings\nBuilding Con\nVigilance",
+   "Wings\nFin & Accts\nAuditing",
+   "Wings\nLand Mgmt \nLand Revenue\nLegal \nRecords Sec",
+   "DG GDA\nChairman GPA\nArea MNA \nArea MPA\nMinister GDA\nDist Nazim",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 107,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER MGMT BODY GDA",
+   "Cont…",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "Chairman",
+     "Director Gen, CDMA"
+    ],
+    [
+     "Tech Wing",
+     "Chief Engr (Desalination & Water Infras) – Resp for design, engineering, O&M, and project exec"
+    ],
+    [
+     "Planning & Coord Wing",
+     "Deputy Director (Planning) – Resp for project appraisal, budgeting, and inter  departmental coord"
+    ],
+    [
+     "Monitoring & Qual Con Wing",
+     "Deputy Director (Monitoring) – Resp for performance audits, insp, and water qual testing"
+    ],
+    [
+     "Op Div",
+     "Executive Engineers (XENs) managing clusters of 3–4 plants assisted by SDOs, technicians, and operators"
+    ],
+    [
+     "Admin & Fin Sec",
+     "Deputy Director (Admin/Finance) – Resp for HR, log, procurement, and fin mgmt"
+    ],
+    [
+     "Cen Con Room",
+     "Real time monitoring, fault reporting, and coord with site teams"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 108,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "WATER MGMT BODY GDA",
+   "Mgmt",
+   "Tasks / Resp\nEx unified op con over all WS issues incl desalination facilities in Gwadar Dist\nEnsure Op, maint, and safety SOPs are being fol\nEfforts for revitalizing non func desalination plts - intg main water distr network\nEnsure maint sch of desalination are being fol\nEnsure inter dept coord on all aspects\nPlan and execute future expansions and redundancy measures to ensure uninterrupted water sup\nConduct periodic audits, insp, and qual assurance of  water sources",
+   "Cont…",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 109,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Mgmt",
+   "Implementation Mechanism\nWater Wing to be estab through a joint directive by the Govt of Bln and PHED, with representation from Irr and Energy Departments\nStaffing to be drawn from existing tech cadres under GDA and PHED with nec new inductions for specialized posts\nA Cen Con Room to be estb within GDA premises for live monitoring and reporting of plt performance\nInitial implementation to cover major op plts (e.g., GPA, Karwat, and Jiwani) as a pilot ph, fol by inclusion of all others\nFeasibility for revitalization of defunct plts to be completed within six months of estb\nExpected Outcome\nUnified con over all acct for desalination op\nRestoration and intg of all viable non func plts\nImproved op efficiency and reduction in downtime\nReliable cumulative production capacity from all desalination plts\nLong term sustainability and water security for Gwd region",
+   "WATER MGMT BODY GDA",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 110,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "INSTL OF TX PIPELINE FOR MIRANI DAM",
+   "Cont…",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s110_1.png",
+   "s110_2.png"
+  ],
+  "notes": null
+ },
+ {
+  "slide": 111,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "INSTL OF TX PIPELINE FOR MIRANI DAM",
+   "Oct 26 Update ►"
+  ],
+  "tables": [
+   [
+    [
+     "S.No",
+     "Description",
+     "Estimated Cost (Million Rs.)"
+    ],
+    [
+     "A",
+     "TREATMENT WORKS AND PUMP WELL",
+     ""
+    ],
+    [
+     "A-1",
+     "Construction of Clarifiers",
+     "115.974"
+    ],
+    [
+     "A-2",
+     "Construction of Filter Beds",
+     "61.346"
+    ],
+    [
+     "A-3",
+     "Construction of Clear Water Tank",
+     "18.821"
+    ],
+    [
+     "A-4",
+     "Construction of Over Head Backwash Reservoir",
+     "25.859"
+    ],
+    [
+     "A-5",
+     "Construction of Under Ground Fuel Tank  (2 Nos)",
+     "3.749"
+    ],
+    [
+     "A-6",
+     "Construction of Store, Chemical House, Generator Room (3 Units)",
+     "6.489"
+    ],
+    [
+     "A-7",
+     "Construction of Laboratory and Procurement of Equipments",
+     "7.503"
+    ],
+    [
+     "A-8",
+     "Construction of Pump Sump",
+     "2.307"
+    ],
+    [
+     "A-9",
+     "Construction of Intake Chamber",
+     "0.926"
+    ],
+    [
+     "A-10",
+     "Construction of  Rest House",
+     "6.331"
+    ],
+    [
+     "A-11",
+     "Construction of  Residences For Operation/Maintenance Supervisor, Laboratory Supervisor, Plant Manager, Building/Ground Supervisor (4 Units)",
+     "15.793"
+    ],
+    [
+     "A-12",
+     "Construction of Quarters For Civil Technician, Lab Technician, Electronic/Instrumentation Technician, Mechanical Technician, Security Guard And Operators (10 Units)",
+     "33.058"
+    ],
+    [
+     "A-13",
+     "Construction of Guard Room  (04 Nos)",
+     "3.003"
+    ],
+    [
+     "A-14",
+     "Construction of Road From Dam Site to Treatment Plant And Inside Treatment Plant",
+     "8.671"
+    ],
+    [
+     "A-15",
+     "Construction of Boundary Wall For Treatment Plant and Other Miscellaneou Civil Works in Treatment Plant",
+     "7.240"
+    ],
+    [
+     "A-16",
+     "Procurement And Installation  of Pumping Machinery  For Treatment Works    and Booster Station",
+     "202.500"
+    ],
+    [
+     "A-17",
+     "Pumping Plant For Treatment Works and Other Miscellaneous Items",
+     "37.806"
+    ],
+    [
+     "",
+     "SUB TOTAL A",
+     "557.376"
+    ]
+   ],
+   [
+    [
+     "S.No",
+     "Description",
+     "Estimated Cost (Million Rs.)"
+    ],
+    [
+     "B",
+     "STORAGE TANKS",
+     ""
+    ],
+    [
+     "B-1",
+     "Reservoir at Bosting Station & Gwadar W.Works  (Three Units)",
+     "104.702"
+    ],
+    [
+     "B-2",
+     "Reservoir at Harani Bate 02 Nos",
+     "49.253"
+    ],
+    [
+     "B-3",
+     "Reservoir at Bari Chote Balan 02 Nos",
+     "30.690"
+    ],
+    [
+     "B-4",
+     "Reservoir at Kasar Kabun, Kunchti (02 Units )",
+     "30.690"
+    ],
+    [
+     "B-5",
+     "Reservoir at Qadir Baksh Bazar  02 Nos",
+     "4.880"
+    ],
+    [
+     "B-6",
+     "Reservoir at Bari Chah 01 Nos",
+     "1.200"
+    ],
+    [
+     "B-7",
+     "Reservoir at Kapar  02 Nos",
+     "2.535"
+    ],
+    [
+     "B-8",
+     "Reservoir at Surbunder",
+     "15.552"
+    ],
+    [
+     "B-9",
+     "Reservoir at Sunghi",
+     "1.267"
+    ],
+    [
+     "B-10",
+     "Reservoir at Nelent",
+     "2.574"
+    ],
+    [
+     "B-11",
+     "Reservoir at Shinkar Dar",
+     "1.267"
+    ],
+    [
+     "B-12",
+     "Reservoir at Khundan & Pushkan Kan, Pishkan & Jiwani  (05 Nos)",
+     "12.199"
+    ],
+    [
+     "",
+     "SUB TOTAL-B",
+     "256.809"
+    ],
+    [
+     "C",
+     "LAYING OF PIPELINE",
+     ""
+    ],
+    [
+     "C-1",
+     "Procurement and Laying of Pipe Line  (201.35KM)",
+     "18434.700"
+    ],
+    [
+     "",
+     "SUB TOTAL-C",
+     "18434.700"
+    ],
+    [
+     "D",
+     "POWER SUPPLY",
+     ""
+    ],
+    [
+     "D-1",
+     "Construction of Power Transmission Line",
+     "132.843"
+    ],
+    [
+     "D-2",
+     "Stand by Diesel Generators (6 Nos.)",
+     "73.810"
+    ],
+    [
+     "",
+     "SUB TOTAL-D",
+     "206.653"
+    ],
+    [
+     "E",
+     "TELECOMMUNICATION SYSTEM",
+     ""
+    ],
+    [
+     "E-1",
+     "Telecommunication System for Operation and Maintenance of Pipeline",
+     "10.140"
+    ],
+    [
+     "",
+     "SUB TOTAL-E",
+     "10.140"
+    ],
+    [
+     "F",
+     "LAND COMPENSATION",
+     ""
+    ],
+    [
+     "F-1",
+     "Land Acquiring for Treatment plant, Bosting station & Gwadar W. works",
+     "30.200"
+    ],
+    [
+     "",
+     "TOTAL (A+B+C+D+E+F)",
+     "19495.879"
+    ],
+    [
+     "",
+     "Contigency 1%",
+     "194.959"
+    ],
+    [
+     "",
+     "Detailed Design and Construction Supervision and Administration cost (3%)",
+     "584.876"
+    ],
+    [
+     "",
+     "Vehicle (Double Cabin Hi Lux Revo Pickup) 04 No",
+     "32.000"
+    ],
+    [
+     "",
+     "Environmental charges (plantation)",
+     "25.000"
+    ],
+    [
+     "",
+     "Price Escalation during Construction @ 6.5% per year",
+     "6335.87"
+    ],
+    [
+     "",
+     "Project Implementation Unit Cost",
+     "25.000"
+    ],
+    [
+     "",
+     "GRAND TOTAL",
+     "26693.6"
+    ]
+   ]
+  ],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 112,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Obj\nAddress imed and mid term urban water shortages\n4.1/ 6.5 MGD to be dedicated for current domestic demand (conservative)\nEnsure redundancy and flexibility through modular depl\nScope of Work\nSite sel near coastal areas with proximity to power and intake infras\nDesign, procurement, and instl of Reverse Osmosis (RO) units (each 0.5 MGD)\nConst of intake/ outfall pipelines, civ works, and brine disch sys\nIntg with existing water distr networks and storage reservoirs",
+   "Source",
+   "Cont…",
+   "INSTL OF PLANNED MGD DESALINATION PLT",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 113,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Source",
+   "Cont…",
+   "Timeline\nFeasibility, Site Svy & Approvals: 3–4 months\nDesign, Tendering & Procurement: 1–6 months\nInstl & Commissioning: 1–10 months\nTotal Duration: ~1 years\nResp Agency\nLead Agency: GDA\nSupporting Partners:\nPublic Health Engineering Department (PHED)\nPrivate EPC Contractors",
+   "INSTL OF PLANNED MGD DESALINATION PLT",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 114,
+  "hidden": true,
+  "title": null,
+  "texts": [
+   "Source",
+   "INSTL OF PLANNED MGD DESALINATION PLT",
+   "Resources Req\nModular RO desalination units (containerized/skid-mtd)\nCiv const eqpt (pipeline laying, foundations, enclosures)\nPower connections or backup generation units\nTech Expertise Needed\nDesalination plt engineering (RO design, energy recovery sys)\nMarine works for intake/outfall const\nMech, elec & instrumentation (ME&I) engineering\nO&M trg and plt automation",
+   "2035",
+   "2030",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [],
+  "notes": null
+ },
+ {
+  "slide": 115,
+  "hidden": true,
+  "title": "Sunster To Pallery Direct Pipeline",
+  "texts": [
+   "Sunster To Pallery Direct Pipeline",
+   "Justification\t\nThe existing laid pipeline consists of fol two segments with ltd capacity of 0.35 MGD flow\n30 km of old concrete pipeline (10” Dia) \n22.5 km of newly laid HDPE pipeline (8” Dia) Garok-Palleri \nSunster wells having sustainable potential of 1.0 MGD is under utilized due to ltd pipeline cap\nSalient / Adv\nWill providing an addl 0.4-0.6 MGD in addn to already existing sup of 0.35 MGD, totaling 0.8-1.0 MGD.\nUtilization of solar-powered pumping sys where grid elec is unaval\n20 Mn req for feasibility study\nSuggested 12-14 ” dia HDP pipeline design\nProj cost is around 800 Mn Pkr, under Omani grant\nExpected to benefit over 70,000 residents",
+   "New Proposed Pipeline 45 KM",
+   "Oct 26 Update ►"
+  ],
+  "tables": [],
+  "charts": [],
+  "images": [
+   "s115_1.png",
+   "s115_2.jpg"
+  ],
+  "notes": null
+ }
+]

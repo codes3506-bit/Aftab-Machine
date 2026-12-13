@@ -1,0 +1,2239 @@
+slide,hidden,number,context
+2,N,5,5 Mins
+4,N,25,WATER CRISIS SEP 25 - DEC 26
+4,N,26,WATER CRISIS SEP 25 - DEC 26
+6,N,10,UPDATED DAMS STORAGE - 10 DEC 26
+6,N,26,UPDATED DAMS STORAGE - 10 DEC 26
+6,N,"302,000 AF","Cap 302,000 AF"
+6,N,"150,000 AF","150,000 AF aval (50%)"
+6,N,50%,"150,000 AF aval (50%)"
+6,N,"66,000 AF","Cap 66,000 AF (new PC-1)"
+6,N,1,"Cap 66,000 AF (new PC-1)"
+6,N,40%,40% const – under const
+6,N,930 AF,Cap 930 AF
+6,N,100 AF,100 AF aval (11%)
+6,N,11%,100 AF aval (11%)
+6,N,"10,588 AF","Cap 10,588 AF"
+6,N,"1,100 AF","1,100 AF aval (10%)"
+6,N,10%,"1,100 AF aval (10%)"
+6,N,"37,000 AF","Cap 37,000 AF"
+6,N,"12,500 AF","12,500 AF aval (41%)"
+6,N,41%,"12,500 AF aval (41%)"
+6,N,"6,000 AF","Cap 6,000 AF"
+6,N,500 AF,500 AF aval (11%)
+6,N,11%,500 AF aval (11%)
+6,N,"45,000 AF","Cap 45,000 AF"
+6,N,200 AF,200 AF aval (1.5%)
+6,N,1.5%,200 AF aval (1.5%)
+6,N,"16,000 AF","Cap 16,000 AF"
+6,N,"5,990 AF","5,990 AF aval (37%)"
+6,N,37%,"5,990 AF aval (37%)"
+6,N,396 AF,Cap 396 AF
+6,N,150 AF,150 AF aval (38%)
+6,N,38%,150 AF aval (38%)
+6,N,"47,000 AF","Cap 47,000 AF"
+6,N,"31,500 AF","31,500 AF aval (67%)"
+6,N,67%,"31,500 AF aval (67%)"
+6,N,"6,585 AF","Cap 6,585 AF"
+6,N,25 AF,25 AF aval – req maj upgrd
+6,N,850 AF,Cap 850 AF
+6,N,40%,40% const – under const
+6,N,"17,800 AF","Cap 17,800 AF"
+6,N,"1,000 AF","1,000 AF aval (6%)"
+6,N,6%,"1,000 AF aval (6%)"
+6,N,10,Updated 10 Dec 26
+6,N,26,Updated 10 Dec 26
+6,N,"37,000 AF","NOTE: Total Storage capacity of Shadi kaur Dam and Sawad Dam have been re cfm to be 37,000 AF and 45,000 AF respectively"
+6,N,"45,000 AF","NOTE: Total Storage capacity of Shadi kaur Dam and Sawad Dam have been re cfm to be 37,000 AF and 45,000 AF respectively"
+6,N,200,"Sawad | 200 / 45,000 | Gwd City (via Chawad Dagar) | 0.9 MGD | ~5-8 days | 20 Dec 26"
+6,N,"45,000","Sawad | 200 / 45,000 | Gwd City (via Chawad Dagar) | 0.9 MGD | ~5-8 days | 20 Dec 26"
+6,N,0.9 MGD,"Sawad | 200 / 45,000 | Gwd City (via Chawad Dagar) | 0.9 MGD | ~5-8 days | 20 Dec 26"
+6,N,5,"Sawad | 200 / 45,000 | Gwd City (via Chawad Dagar) | 0.9 MGD | ~5-8 days | 20 Dec 26"
+6,N,8,"Sawad | 200 / 45,000 | Gwd City (via Chawad Dagar) | 0.9 MGD | ~5-8 days | 20 Dec 26"
+6,N,20,"Sawad | 200 / 45,000 | Gwd City (via Chawad Dagar) | 0.9 MGD | ~5-8 days | 20 Dec 26"
+6,N,26,"Sawad | 200 / 45,000 | Gwd City (via Chawad Dagar) | 0.9 MGD | ~5-8 days | 20 Dec 26"
+6,N,"12,500","Shadi Kaur | 12,500 / 37,000 | Gwd City & Pasni (incl agri) | 2.2 MGD | ~2.5–3 months | ~Feb–Mar 27"
+6,N,"37,000","Shadi Kaur | 12,500 / 37,000 | Gwd City & Pasni (incl agri) | 2.2 MGD | ~2.5–3 months | ~Feb–Mar 27"
+6,N,2.2 MGD,"Shadi Kaur | 12,500 / 37,000 | Gwd City & Pasni (incl agri) | 2.2 MGD | ~2.5–3 months | ~Feb–Mar 27"
+6,N,2.5,"Shadi Kaur | 12,500 / 37,000 | Gwd City & Pasni (incl agri) | 2.2 MGD | ~2.5–3 months | ~Feb–Mar 27"
+6,N,3,"Shadi Kaur | 12,500 / 37,000 | Gwd City & Pasni (incl agri) | 2.2 MGD | ~2.5–3 months | ~Feb–Mar 27"
+6,N,27,"Shadi Kaur | 12,500 / 37,000 | Gwd City & Pasni (incl agri) | 2.2 MGD | ~2.5–3 months | ~Feb–Mar 27"
+6,N,500,"Akra | 500 / 6,000 | Jiwani & surroundings | 0.8 MGD | ~3 months | ~Feb–Mar 27"
+6,N,"6,000","Akra | 500 / 6,000 | Jiwani & surroundings | 0.8 MGD | ~3 months | ~Feb–Mar 27"
+6,N,0.8 MGD,"Akra | 500 / 6,000 | Jiwani & surroundings | 0.8 MGD | ~3 months | ~Feb–Mar 27"
+6,N,3,"Akra | 500 / 6,000 | Jiwani & surroundings | 0.8 MGD | ~3 months | ~Feb–Mar 27"
+6,N,27,"Akra | 500 / 6,000 | Jiwani & surroundings | 0.8 MGD | ~3 months | ~Feb–Mar 27"
+6,N,"150,000","Mirani | 150,000 / 302,000 | Not connected (tankers only) | – | – | Pipeline approved"
+6,N,"302,000","Mirani | 150,000 / 302,000 | Not connected (tankers only) | – | – | Pipeline approved"
+6,N,"35,000 AF","Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,"37,000","Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,"46,000 AF","Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,"45,000","Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,17,"Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,23,"Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,700 AF,"Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,20,"Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,26,"Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,"14,500 AF","Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,2.5,"Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+6,N,3,"Sir, the storage cap of Shadi Kaur and Sawad Dams has been re-verified with GoB Irr Dept. Shadi Kaur is 35,000 AF (not 37,000) and Sawad is 46,000 AF (not 45,00"
+7,N,26,DAMS – WATER AVAL (Dec 26)
+7,N,12,"12 (9 large, 3 small)"
+7,N,9,"12 (9 large, 3 small)"
+7,N,3,"12 (9 large, 3 small)"
+7,N,"187,299 AF","187,299 AF"
+7,N,"62,765 AF","62,765 AF (34%)"
+7,N,34%,"62,765 AF (34%)"
+7,N,"66,850 AF","66,850 AF"
+7,N,"150,000","150,000 / 302,000 AF"
+7,N,"302,000 AF","150,000 / 302,000 AF"
+7,N,"31,500","31,500 / 47,000 AF  (67%)"
+7,N,"47,000 AF","31,500 / 47,000 AF  (67%)"
+7,N,67%,"31,500 / 47,000 AF  (67%)"
+7,N,"12,500","12,500 / 37,000 AF  (50%)"
+7,N,"37,000 AF","12,500 / 37,000 AF  (50%)"
+7,N,50%,"12,500 / 37,000 AF  (50%)"
+7,N,"5,990","5,990 / 16,000 AF  (37%)"
+7,N,"16,000 AF","5,990 / 16,000 AF  (37%)"
+7,N,37%,"5,990 / 16,000 AF  (37%)"
+7,N,500,"500 / 6,000 AF  (20%)"
+7,N,"6,000 AF","500 / 6,000 AF  (20%)"
+7,N,20%,"500 / 6,000 AF  (20%)"
+7,N,2,GWD (Jiwani) ~2-3 months
+7,N,3,GWD (Jiwani) ~2-3 months
+7,N,200,"200 / 45,000 AF  (3%)"
+7,N,"45,000 AF","200 / 45,000 AF  (3%)"
+7,N,3%,"200 / 45,000 AF  (3%)"
+7,N,5,GWD ~ 5-8 Days
+7,N,8,GWD ~ 5-8 Days
+7,N,"1,100","1,100 / 10,588 AF  (10%)"
+7,N,"10,588 AF","1,100 / 10,588 AF  (10%)"
+7,N,10%,"1,100 / 10,588 AF  (10%)"
+7,N,"1,000","1,000 / 17,800 AF  (6%)"
+7,N,"17,800 AF","1,000 / 17,800 AF  (6%)"
+7,N,6%,"1,000 / 17,800 AF  (6%)"
+7,N,150,150 / 396 AF  (38%)
+7,N,396 AF,150 / 396 AF  (38%)
+7,N,38%,150 / 396 AF  (38%)
+7,N,100,100 / 930 AF  (11%)
+7,N,930 AF,100 / 930 AF  (11%)
+7,N,11%,100 / 930 AF  (11%)
+7,N,25,"25 / 6,585 AF  (0%)"
+7,N,"6,585 AF","25 / 6,585 AF  (0%)"
+7,N,0%,"25 / 6,585 AF  (0%)"
+7,N,"66,000 AF","66,000 AF – under const"
+7,N,40%,40% const (new PC-1)
+7,N,1,40% const (new PC-1)
+7,N,850 AF,850 AF – under const
+7,N,40%,40% const
+7,N,2.5,GWD ~ 2.5–3 months
+7,N,3,GWD ~ 2.5–3 months
+8,N,26,Demand (Dec 26)
+8,N,4 MGD,4 MGD
+8,N,26,Sup to city ( Oct - Dec 26)
+8,N,3.52,3.52 – 4.61 MGD (Avg)
+8,N,4.61 MGD,3.52 – 4.61 MGD (Avg)
+8,N,0.5 MGD,~0.5 MGD
+8,N,3.1,3.1 / 10–12 MG
+8,N,10,3.1 / 10–12 MG
+8,N,12 MG,3.1 / 10–12 MG
+8,N,300 km,"300 km / 16,000"
+8,N,"16,000","300 km / 16,000"
+8,N,4,4 x pumping motors of 90 HP
+8,N,90 HP,4 x pumping motors of 90 HP
+8,N,1.5 Mn,1.5 Mn Gallon Capacity
+8,N,2,2 x 500 KVA
+8,N,500 KVA,2 x 500 KVA
+8,N,61,61 Kms
+8,N,6,6 Kms
+8,N,19,Water sup ceased on 19 Jun 25
+8,N,25,Water sup ceased on 19 Jun 25
+8,N,8,8 x pumping motors
+8,N,1,1x 530 KVA gen
+8,N,530 KVA,1x 530 KVA gen
+8,N,7.5 Mn,7.5 Mn Gallon Capacity
+8,N,4,4 x pumping motors of 100 HP
+8,N,100 HP,4 x pumping motors of 100 HP
+8,N,1 Mn,1 Mn Gallon Capacity
+8,N,1,1x 500 KVA gen
+8,N,500 KVA,1x 500 KVA gen
+8,N,1,1 x pumping motors of 30 HP
+8,N,30 HP,1 x pumping motors of 30 HP
+8,N,"50,000","50,000 Gln Capacity"
+8,N,1,1 x 60 KVA gen
+8,N,60 KVA,1 x 60 KVA gen
+8,N,2,2 x pumping motors of 30 HP
+8,N,30 HP,2 x pumping motors of 30 HP
+8,N,1,1 x 100 KVA gen
+8,N,100 KVA,1 x 100 KVA gen
+8,N,0.2 Mn,0.2 Mn Gallon Capacity
+8,N,1,1 x pumping motors of 30 HP
+8,N,30 HP,1 x pumping motors of 30 HP
+8,N,"50,000","50,000 Gallon Capacity"
+8,N,1,1 x pumping motors of 30 HP
+8,N,30 HP,1 x pumping motors of 30 HP
+8,N,"50,000","50,000 Gallon Capacity"
+8,N,1,1 x 60 KVA gen
+8,N,60 KVA,1 x 60 KVA gen
+8,N,3,3 x pumping motors of 30 HP
+8,N,30 HP,3 x pumping motors of 30 HP
+8,N,1,1x 60 KVA Gen
+8,N,60 KVA,1x 60 KVA Gen
+8,N,0.3,0.3 & 0.5 Mn Gln tk
+8,N,0.5 Mn,0.3 & 0.5 Mn Gln tk
+8,N,0.2 Mn,0.2 Mn Gln tk (damaged due to rain & is not being used)
+8,N,0.8,Total Capacity 0.8 / 1 Mn Gln
+8,N,1 Mn,Total Capacity 0.8 / 1 Mn Gln
+8,N,6,6 x pumping motors of 100 HP
+8,N,100 HP,6 x pumping motors of 100 HP
+8,N,2 Mn,2 Mn Gln Capacity
+8,N,250,250 & 500 KVA gen
+8,N,500 KVA,250 & 500 KVA gen
+8,N,25,Item | Oct 25 | Latest (Dec 26)
+8,N,26,Item | Oct 25 | Latest (Dec 26)
+8,N,3.52,Sup to city | Crisis – tankers | 3.52 – 4.61 MGD
+8,N,4.61 MGD,Sup to city | Crisis – tankers | 3.52 – 4.61 MGD
+8,N,3.51 MGD,Demand | 3.51 MGD | 4.0 MGD
+8,N,4.0 MGD,Demand | 3.51 MGD | 4.0 MGD
+8,N,3.1 MG,Storage cap | 3.1 MG | 10–12 MG
+8,N,10,Storage cap | 3.1 MG | 10–12 MG
+8,N,12 MG,Storage cap | 3.1 MG | 10–12 MG
+8,N,19 hrs,Storage cover | 19 hrs | 2–3 days
+8,N,2,Storage cover | 19 hrs | 2–3 days
+8,N,3,Storage cover | 19 hrs | 2–3 days
+8,N,0.9 MG,New storage tks | 0.9 MG req | U/G tks under const
+8,N,300 km,Distr network | – | 300 km op
+8,N,"15,000","House conn | – | 15,000 (Feb) → 16,000"
+8,N,"16,000","House conn | – | 15,000 (Feb) → 16,000"
+8,N,2 MG,New 2 MG stn | Test trials | No published update
+8,N,19,Akra to city | Ceased 19 Jun 25 | 0.69 MGD to Gwd
+8,N,25,Akra to city | Ceased 19 Jun 25 | 0.69 MGD to Gwd
+8,N,0.69 MGD,Akra to city | Ceased 19 Jun 25 | 0.69 MGD to Gwd
+9,Y,"14,500","14,500 / 37,000 AF  (41% full)"
+9,Y,"37,000 AF","14,500 / 37,000 AF  (41% full)"
+9,Y,41%,"14,500 / 37,000 AF  (41% full)"
+9,Y,2.2 MGD,Draw 2.2 MGD (Gwd City & Pasni incl agri)  →  Est endurance ~2.5–3 months
+9,Y,2.5,Draw 2.2 MGD (Gwd City & Pasni incl agri)  →  Est endurance ~2.5–3 months
+9,Y,3,Draw 2.2 MGD (Gwd City & Pasni incl agri)  →  Est endurance ~2.5–3 months
+9,Y,"37,000 AF","37,000 AF"
+9,Y,"14,500 AF","14,500 AF"
+9,Y,41%,41% full
+9,Y,2.5,~2.5–3 mths
+9,Y,3,~2.5–3 mths
+9,Y,27,till ~Feb–Mar 27
+9,Y,2016,"Inaugurated 2016;  near Pasni, Dist Gwd"
+9,Y,7.93 Bn,Cost Rs 7.93 Bn (thrice-revised PC-1; orignal Rs 2.637 Bn)
+9,Y,1,Cost Rs 7.93 Bn (thrice-revised PC-1; orignal Rs 2.637 Bn)
+9,Y,2.637 Bn,Cost Rs 7.93 Bn (thrice-revised PC-1; orignal Rs 2.637 Bn)
+9,Y,2.2 MGD,Total draw 2.2 MGD; storage expected to last till ~Feb–Mar 27
+9,Y,27,Total draw 2.2 MGD; storage expected to last till ~Feb–Mar 27
+9,Y,20,"After Sawad dries (~20 Dec), all dam water for Gwd City will come from SKD – prioritizing Gwd over agri draw would stretch endurance"
+9,Y,"37,000","Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,"35,000 AF","Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,17,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,23,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,7.93 Bn,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,2.637 Bn,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,1,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,5,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,26,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,50%,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,"14,500","Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,"35,000","Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+9,Y,41%,"Cap revised 37,000 -> 35,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Cost Rs 7.93 Bn vs orig Rs 2.637 Bn per thrice-revised PC-1 approved by ECNEC "
+10,Y,20,CRITICAL – DRY BY ~20 DEC 26
+10,Y,26,CRITICAL – DRY BY ~20 DEC 26
+10,Y,700,"700 / 45,000 AF  (1.5% full)"
+10,Y,"45,000 AF","700 / 45,000 AF  (1.5% full)"
+10,Y,1.5%,"700 / 45,000 AF  (1.5% full)"
+10,Y,0.9 MGD,Draw 0.9 MGD to Gwd City  →  lasts ~12–14 days (till 20 Dec 26)
+10,Y,12,Draw 0.9 MGD to Gwd City  →  lasts ~12–14 days (till 20 Dec 26)
+10,Y,14,Draw 0.9 MGD to Gwd City  →  lasts ~12–14 days (till 20 Dec 26)
+10,Y,20,Draw 0.9 MGD to Gwd City  →  lasts ~12–14 days (till 20 Dec 26)
+10,Y,26,Draw 0.9 MGD to Gwd City  →  lasts ~12–14 days (till 20 Dec 26)
+10,Y,"45,000 AF","45,000 AF"
+10,Y,700 AF,700 AF
+10,Y,1.5%,1.5% full
+10,Y,12,~12–14 days
+10,Y,14,~12–14 days
+10,Y,20,till 20 Dec 26
+10,Y,26,till 20 Dec 26
+10,Y,2017,Const 2017;  proj cost Rs 2 Bn
+10,Y,2 Bn,Const 2017;  proj cost Rs 2 Bn
+10,Y,700 AF,Near dead level – 700 AF left; drawing 0.9 MGD
+10,Y,0.9 MGD,Near dead level – 700 AF left; drawing 0.9 MGD
+10,Y,20,Expected to stop sup to Gwd City by ~20 Dec 26
+10,Y,26,Expected to stop sup to Gwd City by ~20 Dec 26
+10,Y,"45,000","Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov"
+10,Y,"46,000 AF","Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov"
+10,Y,17,"Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov"
+10,Y,23,"Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov"
+10,Y,700 AF,"Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov"
+10,Y,5,"Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov"
+10,Y,26,"Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov"
+10,Y,26,"Cap revised 45,000 -> 46,000 AF per CE Irr Dept GoB (Express Tribune, 17 Mar 23). Aval 700 AF and endurance from DAMS STORAGE UPDATE (5 Dec 26). Under maint Nov"
+11,Y,10,SHEHZANIK DAM STATUS - 10 DEC 26
+11,Y,26,SHEHZANIK DAM STATUS - 10 DEC 26
+11,Y,40%,UNDER CONST – 40% (NEW PC-1)
+11,Y,1,UNDER CONST – 40% (NEW PC-1)
+11,Y,2022,2022
+11,Y,2.63 Bn,Const started (Rs 2.63 Bn)
+11,Y,2022,2022
+11,Y,1,New PC-1  (approved with a higher dam and more storage)
+11,Y,7.29 Bn,Cost Rs 7.29 Bn
+11,Y,26,Dec 26
+11,Y,40%,40% (new PC-1)
+11,Y,1,40% (new PC-1)
+11,Y,"66,320 AF","66,320 AF"
+11,Y,1.9,≈1.9× Shadi Kaur
+11,Y,7.29 Bn,Rs 7.29 Bn
+11,Y,2.63 Bn,up from Rs 2.63 Bn
+11,Y,2.28 Bn,Rs 2.28 Bn
+11,Y,31.5%,31.5% of new cost
+11,Y,40%,40%
+11,Y,"2,280 Mn","Funds released   Rs 2,280 Mn of Rs 7,295.31 Mn"
+11,Y,"7,295.31 Mn","Funds released   Rs 2,280 Mn of Rs 7,295.31 Mn"
+11,Y,31.5%,31.5%
+11,Y,2022,2022 Bln floods req spillway redesign – no update aval
+11,Y,26,Jul 26
+11,Y,26,All figures from Shehzanik Dam slide (Oct 26 update). Map callout on DAMS STORAGE slide shows 40% const per new PC-1 – reconcile with 35% here. Funds released 1
+11,Y,40%,All figures from Shehzanik Dam slide (Oct 26 update). Map callout on DAMS STORAGE slide shows 40% const per new PC-1 – reconcile with 35% here. Funds released 1
+11,Y,1,All figures from Shehzanik Dam slide (Oct 26 update). Map callout on DAMS STORAGE slide shows 40% const per new PC-1 – reconcile with 35% here. Funds released 1
+11,Y,35%,All figures from Shehzanik Dam slide (Oct 26 update). Map callout on DAMS STORAGE slide shows 40% const per new PC-1 – reconcile with 35% here. Funds released 1
+11,Y,"1,750",All figures from Shehzanik Dam slide (Oct 26 update). Map callout on DAMS STORAGE slide shows 40% const per new PC-1 – reconcile with 35% here. Funds released 1
+11,Y,"7,500",All figures from Shehzanik Dam slide (Oct 26 update). Map callout on DAMS STORAGE slide shows 40% const per new PC-1 – reconcile with 35% here. Funds released 1
+11,Y,23%,All figures from Shehzanik Dam slide (Oct 26 update). Map callout on DAMS STORAGE slide shows 40% const per new PC-1 – reconcile with 35% here. Funds released 1
+12,Y,25,WATER SUP – MONTHLY AVG (OCT 25 – DEC 26)
+12,Y,26,WATER SUP – MONTHLY AVG (OCT 25 – DEC 26)
+12,Y,2.63 MGD,"Sup rose from 2.63 MGD (Oct 25) to a peak of 4.50 MGD (Oct 26) but fell to 2.95 MGD in Dec 26 (Sawad under maint, SKD only)"
+12,Y,25,"Sup rose from 2.63 MGD (Oct 25) to a peak of 4.50 MGD (Oct 26) but fell to 2.95 MGD in Dec 26 (Sawad under maint, SKD only)"
+12,Y,4.50 MGD,"Sup rose from 2.63 MGD (Oct 25) to a peak of 4.50 MGD (Oct 26) but fell to 2.95 MGD in Dec 26 (Sawad under maint, SKD only)"
+12,Y,26,"Sup rose from 2.63 MGD (Oct 25) to a peak of 4.50 MGD (Oct 26) but fell to 2.95 MGD in Dec 26 (Sawad under maint, SKD only)"
+12,Y,2.95 MGD,"Sup rose from 2.63 MGD (Oct 25) to a peak of 4.50 MGD (Oct 26) but fell to 2.95 MGD in Dec 26 (Sawad under maint, SKD only)"
+12,Y,26,"Sup rose from 2.63 MGD (Oct 25) to a peak of 4.50 MGD (Oct 26) but fell to 2.95 MGD in Dec 26 (Sawad under maint, SKD only)"
+12,Y,2025,Month | Avg Sup 2025 (MGD) | Avg Sup 2026 (MGD)
+12,Y,2026,Month | Avg Sup 2025 (MGD) | Avg Sup 2026 (MGD)
+12,Y,3.00,Jan | – | 3.00
+12,Y,2.91,Feb | – | 2.91
+12,Y,3.39,Mar | – | 3.39
+12,Y,3.88,Apr | – | 3.88
+12,Y,4.07,May | – | 4.07
+12,Y,4.08,Jun | – | 4.08
+12,Y,3.81,Jul | – | 3.81
+12,Y,3.93,Aug | – | 3.93
+12,Y,3.99,Sep | – | 3.99
+12,Y,2.63,Oct | 2.63 | 4.50
+12,Y,4.50,Oct | 2.63 | 4.50
+12,Y,3.29,Nov | 3.29 | 3.24
+12,Y,3.24,Nov | 3.29 | 3.24
+12,Y,3.12,Dec | 3.12 | 2.95
+12,Y,2.95,Dec | 3.12 | 2.95
+12,Y,25,Avg (Oct 25 – Dec 26) |  | 3.52
+12,Y,26,Avg (Oct 25 – Dec 26) |  | 3.52
+12,Y,3.52,Avg (Oct 25 – Dec 26) |  | 3.52
+13,Y,82km,82km
+13,Y,42km,42km
+13,Y,45km,45km
+13,Y,84km,84km
+13,Y,67km,67km
+13,Y,10000 AF,(10000 AF)
+13,Y,"6,500 AF","6,500 AF"
+13,Y,37000 AF,SHADI KAUR DAM (37000 AF)
+13,Y,"37,000 AF","37,000 AF"
+13,Y,16000 AF,(16000 AF)
+13,Y,"8,850 AF","8,850 AF"
+13,Y,37000 AF,BASOL DAM (37000 AF)
+13,Y,"32,000 AF","32,000 AF"
+13,Y,17800 AF,SHINZANI DAM (17800 AF)
+13,Y,2600 AF,2600 AF
+13,Y,850 AF,SURKAUR DAM (850 AF)
+13,Y,632 AF,632 AF
+13,Y,65.5%,Under Const  65.5%
+13,Y,396 AF,(396 AF)
+13,Y,396 AF,396 AF
+13,Y,6585 AF,(6585 AF)
+13,Y,"10,588 AF","(10,588 AF)"
+13,Y,"9,500 AF","9,500 AF"
+13,Y,45000 AF,SAWAD DAM(45000 AF)
+13,Y,"17,150 AF","17,150 AF"
+13,Y,930,(930 Acre Feet)
+13,Y,930 AF,930 AF
+13,Y,302000,(302000 Acre Feet)
+13,Y,"302,000 AF","302,000 AF"
+13,Y,"10,000","Dam) | 10,000 | - | 6,500 | - | Cap reduced to 6500 AF due to silting and has reached max lvl"
+13,Y,"6,500","Dam) | 10,000 | - | 6,500 | - | Cap reduced to 6500 AF due to silting and has reached max lvl"
+13,Y,6500 AF,"Dam) | 10,000 | - | 6,500 | - | Cap reduced to 6500 AF due to silting and has reached max lvl"
+13,Y,0.69 MGD,"Daily avg water sup of 0.69 MGD via pipeline to Jiwani &surroundings (Nigore, Ganz,Pishukan, Palleri, Bandri, Paanwan & Daso)"
+13,Y,1,Will Suffice Water Sup req of Jiwani and surroundings for 1 yr 4 months
+13,Y,4,Will Suffice Water Sup req of Jiwani and surroundings for 1 yr 4 months
+13,Y,"302,000","Mirani Dam | 302,000 | 280,139 | 302,000 | 21,861 | At Max Lvl"
+13,Y,"280,139","Mirani Dam | 302,000 | 280,139 | 302,000 | 21,861 | At Max Lvl"
+13,Y,"302,000","Mirani Dam | 302,000 | 280,139 | 302,000 | 21,861 | At Max Lvl"
+13,Y,"21,861","Mirani Dam | 302,000 | 280,139 | 302,000 | 21,861 | At Max Lvl"
+13,Y,"37,000","Shadi Kaur Dam | 37,000 | - | 28,100 | - | At max Lvl"
+13,Y,"28,100","Shadi Kaur Dam | 37,000 | - | 28,100 | - | At max Lvl"
+13,Y,1.5 MGD,Daily Water sup of 1.5 MGD to pasni & surroundings
+13,Y,2,Will Suffice Water Sup req of pasni till Gwd for more than 2 yrs incl agri utilization
+13,Y,"45,000","Sawad Dam | 45,000 | - | 12,150 | - | Will suffice for 1.5 yr, initial 1 yr without pumping"
+13,Y,"12,150","Sawad Dam | 45,000 | - | 12,150 | - | Will suffice for 1.5 yr, initial 1 yr without pumping"
+13,Y,1.5,"Sawad Dam | 45,000 | - | 12,150 | - | Will suffice for 1.5 yr, initial 1 yr without pumping"
+13,Y,1,"Sawad Dam | 45,000 | - | 12,150 | - | Will suffice for 1.5 yr, initial 1 yr without pumping"
+13,Y,3  MGD,Daily Water sup of 3  MGD
+13,Y,"37,000","Basol Dam | 37,000 | 24,000 | 32,000 | 8,000 | Water sup of 0.5 MGD to Ormara  & 7 surrounding vills"
+13,Y,"24,000","Basol Dam | 37,000 | 24,000 | 32,000 | 8,000 | Water sup of 0.5 MGD to Ormara  & 7 surrounding vills"
+13,Y,"32,000","Basol Dam | 37,000 | 24,000 | 32,000 | 8,000 | Water sup of 0.5 MGD to Ormara  & 7 surrounding vills"
+13,Y,"8,000","Basol Dam | 37,000 | 24,000 | 32,000 | 8,000 | Water sup of 0.5 MGD to Ormara  & 7 surrounding vills"
+13,Y,0.5 MGD,"Basol Dam | 37,000 | 24,000 | 32,000 | 8,000 | Water sup of 0.5 MGD to Ormara  & 7 surrounding vills"
+13,Y,7,"Basol Dam | 37,000 | 24,000 | 32,000 | 8,000 | Water sup of 0.5 MGD to Ormara  & 7 surrounding vills"
+13,Y,"16,000","Dosi Dam | 16,000 | - | 8,850 | - | Benefits surrounding areas of pasni"
+13,Y,"8,850","Dosi Dam | 16,000 | - | 8,850 | - | Benefits surrounding areas of pasni"
+13,Y,"17,800","Dam | 17,800 | - | 2,600 | - | Benefits churr town and gurrani"
+13,Y,"2,600","Dam | 17,800 | - | 2,600 | - | Benefits churr town and gurrani"
+13,Y,396,Makola Dam | 396 | - | 396 | - | At Max lvl
+13,Y,396,Makola Dam | 396 | - | 396 | - | At Max lvl
+13,Y,3,Benefits makola and 3 surrounding vills
+13,Y,"10,588","Belar Dam | 10,588 | - | 9,500 | - | Will sup in Surrounding vills incl ghur belar, ambi, raikani etc in Kulanch area for 7/8 months"
+13,Y,"9,500","Belar Dam | 10,588 | - | 9,500 | - | Will sup in Surrounding vills incl ghur belar, ambi, raikani etc in Kulanch area for 7/8 months"
+13,Y,7,"Belar Dam | 10,588 | - | 9,500 | - | Will sup in Surrounding vills incl ghur belar, ambi, raikani etc in Kulanch area for 7/8 months"
+13,Y,8,"Belar Dam | 10,588 | - | 9,500 | - | Will sup in Surrounding vills incl ghur belar, ambi, raikani etc in Kulanch area for 7/8 months"
+13,Y,930,Kanero Dam | 930 | - | 930 | - | At Max lvl
+13,Y,930,Kanero Dam | 930 | - | 930 | - | At Max lvl
+13,Y,"6,585","Rumro Dam | 6,585 | - | 100 | - | Req maj upgrade for Dam crack"
+13,Y,100,"Rumro Dam | 6,585 | - | 100 | - | Req maj upgrade for Dam crack"
+13,Y,850,"SurKaur Dam | 850 | - | 632 | - | Const in progress, 65.5% completed"
+13,Y,632,"SurKaur Dam | 850 | - | 632 | - | Const in progress, 65.5% completed"
+13,Y,65.5%,"SurKaur Dam | 850 | - | 632 | - | Const in progress, 65.5% completed"
+14,Y,7000 AF,Dam) | Cap reduced to 7000 AF due to silting and has reached max lvl
+14,Y,0.69 MGD,"Daily avg water sup of 0.69 MGD via pipeline to Jiwani &surroundings (Nigore, Ganz,Pishukan, Palleri, Bandri, Paanwan & Daso)"
+14,Y,7,Will Suffice Water Sup req of Jiwani and surroundings for 7-9 months
+14,Y,9,Will Suffice Water Sup req of Jiwani and surroundings for 7-9 months
+14,Y,1.5 MGD,Daily Water sup of 1.5 MGD to pasni & surroundings
+14,Y,1.3,Will Suffice Water Sup req of pasni till Gwd for more than 1.3 yrs incl agri utilization
+14,Y,3,Sawad Dam | Will suffice for 3-6 months
+14,Y,6,Sawad Dam | Will suffice for 3-6 months
+14,Y,3  MGD,Daily Water sup of 3  MGD
+14,Y,0.5 MGD,Basol Dam | Water sup of 0.5 MGD to Ormara  & 7 surrounding vills
+14,Y,7,Basol Dam | Water sup of 0.5 MGD to Ormara  & 7 surrounding vills
+14,Y,3,Benefits makola and 3 surrounding vills
+14,Y,0.1 MGD,Belar Dam | Sup 0.1 MGD water for drinking and domestic use to  Kulanch and also sup water for irr purposes
+14,Y,0.06 MGD,Kanero Dam | Sup 0.06 MGD water for drinking and domestic use to  Kulanch areas of the Pasni by PHE dept
+14,Y,65.5%,"SurKaur Dam | Const in progress, 65.5% completed"
+15,N,25,BKGR - WATER CRISIS (SEP 25 - NOV 26)
+15,N,26,BKGR - WATER CRISIS (SEP 25 - NOV 26)
+16,N,25,SEP 25 – CRISIS
+16,N,1.87 MGD,Total Sup – 1.87 MGD
+16,N,7.33 MGD,Shortfall (Ideal) – 7.33 MGD
+16,N,79.6 %,Demand-Sup Gap – 79.6 %
+16,N,1.00,1.00
+16,N,0.60,0.60
+16,N,7.33 MGD,Shortfall 7.33 MGD
+16,N,1.87 MGD,1.87 MGD
+16,N,3.51,Conservative demand 3.51
+16,N,9.2,Ideal demand 9.2
+16,N,2025,"Bar = water delivered to Gwd City, Jiwani & surroundings (MGD); demand = 2025 baseline"
+16,N,1.00 MGD,1.00 MGD
+16,N,0.60 MGD,0.60 MGD
+16,N,0.27 MGD,0.27 MGD
+16,N,25,Sep 25
+16,N,1.87 MGD,"Crisis brief: 1.87 MGD; Akra, Sawad & Belar dry"
+16,N,25,Oct 25
+16,N,1.4 MGD,Emergency: Mirani tankers + bowsers ~1.4 MGD
+16,N,26,Feb 26
+16,N,26,Oct 26
+16,N,4.61 MGD,4.61 MGD piped/plant; Mirani pipeline approved
+17,N,25,OCT 25 – EMERGENCY
+17,N,3.77 MGD,Total Sup – 3.77 MGD
+17,N,5.43 MGD,Shortfall (Ideal) – 5.43 MGD
+17,N,59.0 %,Demand-Sup Gap – 59.0 %
+17,N,1.05,1.05
+17,N,1.05,1.05
+17,N,1.42,1.42
+17,N,5.43 MGD,Shortfall 5.43 MGD
+17,N,3.77 MGD,3.77 MGD
+17,N,3.51,Conservative demand 3.51
+17,N,9.2,Ideal demand 9.2
+17,N,2025,"Bar = water delivered to Gwd City, Jiwani & surroundings (MGD); demand = 2025 baseline"
+17,N,1.05 MGD,1.05 MGD
+17,N,1.05 MGD,1.05 MGD
+17,N,0.25 MGD,0.25 MGD
+17,N,1.42 MGD,1.42 MGD
+17,N,25,Sep 25
+17,N,1.87 MGD,"Crisis brief: 1.87 MGD; Akra, Sawad & Belar dry"
+17,N,25,Oct 25
+17,N,1.4 MGD,Emergency: Mirani tankers + bowsers ~1.4 MGD
+17,N,26,Feb 26
+17,N,26,Oct 26
+17,N,4.61 MGD,4.61 MGD piped/plant; Mirani pipeline approved
+18,N,26,NOV 26 – PRESENT
+18,N,4.61 MGD,Total Sup – 4.61 MGD
+18,N,4.59 MGD,Shortfall (Ideal) – 4.59 MGD
+18,N,49.9 %,Demand-Sup Gap – 49.9 %
+18,N,3.52,3.52
+18,N,0.69,0.69
+18,N,4.59 MGD,Shortfall 4.59 MGD
+18,N,4.61 MGD,4.61 MGD
+18,N,3.51,Conservative demand 3.51
+18,N,9.2,Ideal demand 9.2
+18,N,2025,"Bar = water delivered to Gwd City, Jiwani & surroundings (MGD); demand = 2025 baseline"
+18,N,3.52 MGD,3.52 MGD
+18,N,0.69 MGD,0.69 MGD
+18,N,0.40 MGD,0.40 MGD
+18,N,25,Sep 25
+18,N,1.87 MGD,"Crisis brief: 1.87 MGD; Akra, Sawad & Belar dry"
+18,N,25,Oct 25
+18,N,1.4 MGD,Emergency: Mirani tankers + bowsers ~1.4 MGD
+18,N,26,Feb 26
+18,N,26,Nov 26
+18,N,4.61 MGD,4.61 MGD piped/plant; Mirani pipeline approved
+19,N,2026,TOTAL WATER SUP – DEC 2026
+19,N,1.87,"Sup up from 1.87 to 3.41 MGD (+1.54 MGD) – all from piped & plant sources, no tankers"
+19,N,3.41 MGD,"Sup up from 1.87 to 3.41 MGD (+1.54 MGD) – all from piped & plant sources, no tankers"
+19,N,1.54 MGD,"Sup up from 1.87 to 3.41 MGD (+1.54 MGD) – all from piped & plant sources, no tankers"
+19,N,25,Ser | Source | Sep 25 (MGD) | Dec 26 (MGD) | Distr
+19,N,26,Ser | Source | Sep 25 (MGD) | Dec 26 (MGD) | Distr
+19,N,1,1. | Sawad Dam + SKD (via Chawad Dagar Sta) | 1.0 (SKD) | 2.2 | Gwd City & surroundings
+19,N,1.0,1. | Sawad Dam + SKD (via Chawad Dagar Sta) | 1.0 (SKD) | 2.2 | Gwd City & surroundings
+19,N,2.2,1. | Sawad Dam + SKD (via Chawad Dagar Sta) | 1.0 (SKD) | 2.2 | Gwd City & surroundings
+19,N,2,2. | Akra Dam | Dried up | 0.8 | Jiwani & 7 surrounding vills
+19,N,0.8,2. | Akra Dam | Dried up | 0.8 | Jiwani & 7 surrounding vills
+19,N,7,2. | Akra Dam | Dried up | 0.8 | Jiwani & 7 surrounding vills
+19,N,3,3. | GPA Desalination Plt | 0.6 | 0.40 | Gwd (Old Town)
+19,N,0.6,3. | GPA Desalination Plt | 0.6 | 0.40 | Gwd (Old Town)
+19,N,0.40,3. | GPA Desalination Plt | 0.6 | 0.40 | Gwd (Old Town)
+19,N,4,4. | Sunstar Wells | 0.27 | 0.3 | Locally & Jiwani
+19,N,0.27,4. | Sunstar Wells | 0.27 | 0.3 | Locally & Jiwani
+19,N,0.3,4. | Sunstar Wells | 0.27 | 0.3 | Locally & Jiwani
+19,N,5,5. | Mirani Dam (tankers) | – | Nil | Tankers stopped (Feb 26)
+19,N,26,5. | Mirani Dam (tankers) | – | Nil | Tankers stopped (Feb 26)
+19,N,1.87,Total |  | 1.87 | 3.41 | Excl Sunster Wells
+19,N,3.41,Total |  | 1.87 | 3.41 | Excl Sunster Wells
+20,N,26,WATER DEMAND/ SUP & SHORT FALL – DEC 26
+20,N,79.6%,Conservative demand now met; ideal-demand gap down from 79.6% to 64% – Mirani pipeline is the key to closing it
+20,N,64%,Conservative demand now met; ideal-demand gap down from 79.6% to 64% – Mirani pipeline is the key to closing it
+20,N,2025,Parameter (MGD) | Sep 2025 | Dec 2026 | Remarks
+20,N,2026,Parameter (MGD) | Sep 2025 | Dec 2026 | Remarks
+20,N,1.87,Total Sup | 1.87 | 3.52 (avg) | +1.65 MGD
+20,N,3.52,Total Sup | 1.87 | 3.52 (avg) | +1.65 MGD
+20,N,1.65 MGD,Total Sup | 1.87 | 3.52 (avg) | +1.65 MGD
+20,N,13,Conservative demand – 13 g/p/d | 3.51 | 4.0 (approx) | -
+20,N,3.51,Conservative demand – 13 g/p/d | 3.51 | 4.0 (approx) | -
+20,N,4.0,Conservative demand – 13 g/p/d | 3.51 | 4.0 (approx) | -
+20,N,1.64,Conservative shortfall | 1.64 | 0.48 | Conservative demand met
+20,N,0.48,Conservative shortfall | 1.64 | 0.48 | Conservative demand met
+20,N,40,Ideal demand – 40 g/p/d (WHO) | 9.2 | 9.8 | 2025 baseline
+20,N,9.2,Ideal demand – 40 g/p/d (WHO) | 9.2 | 9.8 | 2025 baseline
+20,N,9.8,Ideal demand – 40 g/p/d (WHO) | 9.2 | 9.8 | 2025 baseline
+20,N,2025,Ideal demand – 40 g/p/d (WHO) | 9.2 | 9.8 | 2025 baseline
+20,N,7.33,Ideal shortfall | 7.33 (79.6%) | 6.28 (64%) | Gap reduced by 37%
+20,N,79.6%,Ideal shortfall | 7.33 (79.6%) | 6.28 (64%) | Gap reduced by 37%
+20,N,6.28,Ideal shortfall | 7.33 (79.6%) | 6.28 (64%) | Gap reduced by 37%
+20,N,64%,Ideal shortfall | 7.33 (79.6%) | 6.28 (64%) | Gap reduced by 37%
+20,N,37%,Ideal shortfall | 7.33 (79.6%) | 6.28 (64%) | Gap reduced by 37%
+21,Y,2025,WAY FWD 2025 – PROGRESS
+21,Y,3,Imed revitalization of 3/7 non func desal plts – 0.6 MGD (6–8 months)  ►  No published revival; GPA plt itself down to 0.40 MGD
+21,Y,7,Imed revitalization of 3/7 non func desal plts – 0.6 MGD (6–8 months)  ►  No published revival; GPA plt itself down to 0.40 MGD
+21,Y,0.6 MGD,Imed revitalization of 3/7 non func desal plts – 0.6 MGD (6–8 months)  ►  No published revival; GPA plt itself down to 0.40 MGD
+21,Y,6,Imed revitalization of 3/7 non func desal plts – 0.6 MGD (6–8 months)  ►  No published revival; GPA plt itself down to 0.40 MGD
+21,Y,8,Imed revitalization of 3/7 non func desal plts – 0.6 MGD (6–8 months)  ►  No published revival; GPA plt itself down to 0.40 MGD
+21,Y,0.40 MGD,Imed revitalization of 3/7 non func desal plts – 0.6 MGD (6–8 months)  ►  No published revival; GPA plt itself down to 0.40 MGD
+21,Y,7.0 MGD,Instl of 7.0 MGD Mirani tx pipeline (1.5 yrs)  ►  PDWP Jul → CDWP Aug → ECNEC 10 Oct 26 (Rs 23.82 Bn)
+21,Y,1.5,Instl of 7.0 MGD Mirani tx pipeline (1.5 yrs)  ►  PDWP Jul → CDWP Aug → ECNEC 10 Oct 26 (Rs 23.82 Bn)
+21,Y,10,Instl of 7.0 MGD Mirani tx pipeline (1.5 yrs)  ►  PDWP Jul → CDWP Aug → ECNEC 10 Oct 26 (Rs 23.82 Bn)
+21,Y,26,Instl of 7.0 MGD Mirani tx pipeline (1.5 yrs)  ►  PDWP Jul → CDWP Aug → ECNEC 10 Oct 26 (Rs 23.82 Bn)
+21,Y,23.82 Bn,Instl of 7.0 MGD Mirani tx pipeline (1.5 yrs)  ►  PDWP Jul → CDWP Aug → ECNEC 10 Oct 26 (Rs 23.82 Bn)
+21,Y,2.5 MGD,SKD tx to be inc to max 2.5 MGD (1 month)  ►  Sawad + SKD now 3.52 MGD at Chawad Dagar
+21,Y,1,SKD tx to be inc to max 2.5 MGD (1 month)  ►  Sawad + SKD now 3.52 MGD at Chawad Dagar
+21,Y,3.52 MGD,SKD tx to be inc to max 2.5 MGD (1 month)  ►  Sawad + SKD now 3.52 MGD at Chawad Dagar
+21,Y,0.6 MGD,Sunstar tx to be inc to max 0.6 MGD (3 months)  ►  Santsar–Pileri line op ~0.28 MGD (Oct 25)
+21,Y,3,Sunstar tx to be inc to max 0.6 MGD (3 months)  ►  Santsar–Pileri line op ~0.28 MGD (Oct 25)
+21,Y,0.28 MGD,Sunstar tx to be inc to max 0.6 MGD (3 months)  ►  Santsar–Pileri line op ~0.28 MGD (Oct 25)
+21,Y,25,Sunstar tx to be inc to max 0.6 MGD (3 months)  ►  Santsar–Pileri line op ~0.28 MGD (Oct 25)
+21,Y,"15,000","Str & cap enhancement of GDA Water Wing  ►  GDA lead agency; zonal framework; 15,000+ connections"
+21,Y,9.2 MGD,Total Demand – 9.2 MGD | Sup (Nov 26) – 4.61 MGD | Shortfall – 4.59 MGD
+21,Y,26,Total Demand – 9.2 MGD | Sup (Nov 26) – 4.61 MGD | Shortfall – 4.59 MGD
+21,Y,4.61 MGD,Total Demand – 9.2 MGD | Sup (Nov 26) – 4.61 MGD | Shortfall – 4.59 MGD
+21,Y,4.59 MGD,Total Demand – 9.2 MGD | Sup (Nov 26) – 4.61 MGD | Shortfall – 4.59 MGD
+22,Y,8.4 MGD,8.4 MGD
+22,Y,6.21 MGD,6.21 MGD
+22,Y,6.83 MG,6.83 MG
+22,Y,1.84 MG,1.84 MG (Gwd + Pasni)
+22,Y,4.0 MGD,Demand 4.0 MGD
+22,Y,3.52 MGD,Sup 3.52 MGD
+22,Y,3.10 MG,Storage 3.10 MG
+22,Y,48,48-72  hrs cover
+22,Y,72  hrs,48-72  hrs cover
+22,Y,0.9 MG,0.9 MG req
+22,Y,2.0 MGD,Demand 2.0 MGD
+22,Y,1.50 MGD,Sup 1.50 MGD
+22,Y,1.06 MG,Storage 1.06 MG
+22,Y,13 hrs,13 hrs cover
+22,Y,0.94 MG,0.94 MG req
+22,Y,0.8 MGD,Demand 0.8 MGD
+22,Y,0.50 MGD,Sup 0.50 MGD
+22,Y,1.60 MG,Storage 1.60 MG
+22,Y,48 hrs,48 hrs cover
+22,Y,1.6 MGD,Demand 1.6 MGD
+22,Y,0.69 MGD,Sup 0.69 MGD
+22,Y,1.07 MG,Storage 1.07 MG
+22,Y,16 hrs,16 hrs cover
+22,Y,0.5 MG,0.5 MG const
+22,Y,2,"Storage buffer < 2-3 days in Gwd, Pasni & Jiwani – 1.84 MG addl storage req (Gwd 0.9 MG, Pasni 0.94 MG); Ormara sufficient"
+22,Y,3,"Storage buffer < 2-3 days in Gwd, Pasni & Jiwani – 1.84 MG addl storage req (Gwd 0.9 MG, Pasni 0.94 MG); Ormara sufficient"
+22,Y,1.84 MG,"Storage buffer < 2-3 days in Gwd, Pasni & Jiwani – 1.84 MG addl storage req (Gwd 0.9 MG, Pasni 0.94 MG); Ormara sufficient"
+22,Y,0.9 MG,"Storage buffer < 2-3 days in Gwd, Pasni & Jiwani – 1.84 MG addl storage req (Gwd 0.9 MG, Pasni 0.94 MG); Ormara sufficient"
+22,Y,0.94 MG,"Storage buffer < 2-3 days in Gwd, Pasni & Jiwani – 1.84 MG addl storage req (Gwd 0.9 MG, Pasni 0.94 MG); Ormara sufficient"
+22,Y,25,"Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pa"
+22,Y,26,"Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pa"
+22,Y,3.52,"Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pa"
+22,Y,0.69 MGD,"Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pa"
+22,Y,27,"Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pa"
+22,Y,26,"Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pa"
+22,Y,1.5,"Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pa"
+22,Y,0.5 MGD,"Storage cover = storage cap ÷ daily demand. Demand & storage: Gwd Water Mgmt update brief (25 Oct 26). Sup: Gwd 3.52 & Jiwani 0.69 MGD (Irr Dept, 27 Oct 26); Pa"
+23,N,26,WEATHER OUTLOOK – GWD (DEC 26 – FEB 27)
+23,N,27,WEATHER OUTLOOK – GWD (DEC 26 – FEB 27)
+23,N,70 mm,70 mm = 78% of yr
+23,N,78%,70 mm = 78% of yr
+23,N,1 °C,> 1 °C above normal
+23,N,26,Bln rain Sep – Nov 26
+23,N,75.6 %,– 75.6 % vs normal
+23,N,74%,Last winter BLN got only 74% of normal rain; this winter starts drier & hotter and forecast below normal again
+23,N,25,Dec 25 – Feb 26
+23,N,26,Dec 25 – Feb 26
+23,N,41.9 %,(actual) | – 41.9 % | 36.6 mm  (– 26 %) | +1.5 / –0.3 / +3.2 °C
+23,N,36.6 mm,(actual) | – 41.9 % | 36.6 mm  (– 26 %) | +1.5 / –0.3 / +3.2 °C
+23,N,26 %,(actual) | – 41.9 % | 36.6 mm  (– 26 %) | +1.5 / –0.3 / +3.2 °C
+23,N,1.5,(actual) | – 41.9 % | 36.6 mm  (– 26 %) | +1.5 / –0.3 / +3.2 °C
+23,N,–0.3,(actual) | – 41.9 % | 36.6 mm  (– 26 %) | +1.5 / –0.3 / +3.2 °C
+23,N,3.2 °C,(actual) | – 41.9 % | 36.6 mm  (– 26 %) | +1.5 / –0.3 / +3.2 °C
+23,N,26,Dec 26 – Feb 27
+23,N,27,Dec 26 – Feb 27
+23,N,75.6 %,(expected) | – 75.6 %  (drier start) | Slightly below normal (Forecast) | > +1 °C (Forecast)
+23,N,1 °C,(expected) | – 75.6 %  (drier start) | Slightly below normal (Forecast) | > +1 °C (Forecast)
+23,N,24,Month | Normal rain / rainy days | Normal daily chance of rain | PMD outlook | Expected rainy days (est) | Temp (normal max / min) | Heaviest 24-h rain on recor
+23,N,26,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,21.6 mm,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,2.4,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,8 %,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,1,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,2,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,25.0,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,15.1 °C,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,71.2 mm,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,6,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,1997,DEC 26 | 21.6 mm / 2.4 days | ~ 8 % | Near-normal likeliest | 1 – 2 | 25.0 / 15.1 °C → warmer | 71.2 mm (6 Dec 1997)
+23,N,27,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,25.9 mm,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,3.6,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,12 %,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,2,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,3,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,24.1,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,13.8 °C,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,99 mm,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,13,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,1970,JAN 27 | 25.9 mm / 3.6 days | ~ 12 % | Slightly below normal | 2 – 3 | 24.1 / 13.8 °C → warmer | 99 mm (13 Jan 1970)
+23,N,27,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,22.7 mm,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,2.7,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,10 %,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,1,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,2,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,25.0,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,15.1 °C,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,145.8 mm,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,21,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+23,N,1987,FEB 27 | 22.7 mm / 2.7 days | ~ 10 % | Slightly below normal | 1 – 2 | 25.0 / 15.1 °C → warmer | 145.8 mm (21 Feb 1987)
+24,Y,2026,Seasonal Outlook (Dec 2026 – Feb 2027) & Monthly Outlook (Dec 2026)
+24,Y,2027,Seasonal Outlook (Dec 2026 – Feb 2027) & Monthly Outlook (Dec 2026)
+24,Y,2026,Seasonal Outlook (Dec 2026 – Feb 2027) & Monthly Outlook (Dec 2026)
+24,Y,1,Issued 1–2 Dec 2026  •  Normals = 1991–2020 avg
+24,Y,2,Issued 1–2 Dec 2026  •  Normals = 1991–2020 avg
+24,Y,2026,Issued 1–2 Dec 2026  •  Normals = 1991–2020 avg
+24,Y,1991,Issued 1–2 Dec 2026  •  Normals = 1991–2020 avg
+24,Y,2020,Issued 1–2 Dec 2026  •  Normals = 1991–2020 avg
+24,Y,21,Issued 21 Nov 2026  •  Nov figures = 1–20 Nov only (*)
+24,Y,2026,Issued 21 Nov 2026  •  Nov figures = 1–20 Nov only (*)
+24,Y,1,Issued 21 Nov 2026  •  Nov figures = 1–20 Nov only (*)
+24,Y,20,Issued 21 Nov 2026  •  Nov figures = 1–20 Nov only (*)
+24,Y,10,Issued 10 Dec 2026
+24,Y,2026,Issued 10 Dec 2026
+24,Y,2026,Issued Nov 2026
+25,Y,26,WEATHER OUTLOOK – GWD (DEC 26 – FEB 27)
+25,Y,27,WEATHER OUTLOOK – GWD (DEC 26 – FEB 27)
+25,Y,70 mm,70 mm = 78% of yr
+25,Y,78%,70 mm = 78% of yr
+25,Y,1 °C,> 1 °C above normal
+25,Y,26,Balochistan rain Sep – Nov 26
+25,Y,75.6 %,– 75.6 % vs normal
+25,Y,77 %,Very strong: 77 %
+25,Y,2026,BLN RAIN DEFICIT 2026 (% vs NORMAL)
+25,Y,26,DEC 26 | 21.6 | 25.0 / 15.1 | Rain: near to sl below normal; W Bal near to sl above | Mainly dry & mild; isolated WD spell possible
+25,Y,21.6,DEC 26 | 21.6 | 25.0 / 15.1 | Rain: near to sl below normal; W Bal near to sl above | Mainly dry & mild; isolated WD spell possible
+25,Y,25.0,DEC 26 | 21.6 | 25.0 / 15.1 | Rain: near to sl below normal; W Bal near to sl above | Mainly dry & mild; isolated WD spell possible
+25,Y,15.1,DEC 26 | 21.6 | 25.0 / 15.1 | Rain: near to sl below normal; W Bal near to sl above | Mainly dry & mild; isolated WD spell possible
+25,Y,27,JAN 27 | 25.9 | 24.1 / 13.8 | Rain: sl below normal; warmer than usual | Wettest month normally; 1–2 light spells at best
+25,Y,25.9,JAN 27 | 25.9 | 24.1 / 13.8 | Rain: sl below normal; warmer than usual | Wettest month normally; 1–2 light spells at best
+25,Y,24.1,JAN 27 | 25.9 | 24.1 / 13.8 | Rain: sl below normal; warmer than usual | Wettest month normally; 1–2 light spells at best
+25,Y,13.8,JAN 27 | 25.9 | 24.1 / 13.8 | Rain: sl below normal; warmer than usual | Wettest month normally; 1–2 light spells at best
+25,Y,1,JAN 27 | 25.9 | 24.1 / 13.8 | Rain: sl below normal; warmer than usual | Wettest month normally; 1–2 light spells at best
+25,Y,2,JAN 27 | 25.9 | 24.1 / 13.8 | Rain: sl below normal; warmer than usual | Wettest month normally; 1–2 light spells at best
+25,Y,27,"FEB 27 | 22.7 | 25.0 / 15.1 | Rain: sl below normal; warmer than usual | Dry, warming; El Niño weakening"
+25,Y,22.7,"FEB 27 | 22.7 | 25.0 / 15.1 | Rain: sl below normal; warmer than usual | Dry, warming; El Niño weakening"
+25,Y,25.0,"FEB 27 | 22.7 | 25.0 / 15.1 | Rain: sl below normal; warmer than usual | Dry, warming; El Niño weakening"
+25,Y,15.1,"FEB 27 | 22.7 | 25.0 / 15.1 | Rain: sl below normal; warmer than usual | Dry, warming; El Niño weakening"
+25,Y,70.2,TOTAL | 70.2 | 24.7 / 14.7 (avg) | Season below normal; drought risk persists | Expect < 70 mm; no reliable dam inflow
+25,Y,24.7,TOTAL | 70.2 | 24.7 / 14.7 (avg) | Season below normal; drought risk persists | Expect < 70 mm; no reliable dam inflow
+25,Y,14.7,TOTAL | 70.2 | 24.7 / 14.7 (avg) | Season below normal; drought risk persists | Expect < 70 mm; no reliable dam inflow
+25,Y,70 mm,TOTAL | 70.2 | 24.7 / 14.7 (avg) | Season below normal; drought risk persists | Expect < 70 mm; no reliable dam inflow
+26,N,26,CHALLENGES – STATUS DEC 26
+26,N,0.69 MGD,Drying up of dams (Akra & Sawad)  ►  Akra: 0.69 MGD to Jiwani; Sawad nearing depletion (Oct 26)
+26,N,26,Drying up of dams (Akra & Sawad)  ►  Akra: 0.69 MGD to Jiwani; Sawad nearing depletion (Oct 26)
+26,N,60%,GPA Desal Plt at 60% cap  ►  Peaked 84% (Oct 25); now 0.40 MGD = 33%
+26,N,84%,GPA Desal Plt at 60% cap  ►  Peaked 84% (Oct 25); now 0.40 MGD = 33%
+26,N,25,GPA Desal Plt at 60% cap  ►  Peaked 84% (Oct 25); now 0.40 MGD = 33%
+26,N,0.40 MGD,GPA Desal Plt at 60% cap  ►  Peaked 84% (Oct 25); now 0.40 MGD = 33%
+26,N,33%,GPA Desal Plt at 60% cap  ►  Peaked 84% (Oct 25); now 0.40 MGD = 33%
+26,N,40%,Delayed Shaznik Dam  ►  40% of Const progress as per New PC-1 & Financial Progress – 30% spent; Rs 220
+26,N,1,Delayed Shaznik Dam  ►  40% of Const progress as per New PC-1 & Financial Progress – 30% spent; Rs 220
+26,N,30%,Delayed Shaznik Dam  ►  40% of Const progress as per New PC-1 & Financial Progress – 30% spent; Rs 220
+26,N,220,Delayed Shaznik Dam  ►  40% of Const progress as per New PC-1 & Financial Progress – 30% spent; Rs 220
+26,N,3.52 MGD,Sunstar & SKD pipelines below max cap  ►  SKD line restored – 3.52 MGD at Chawad Dagar; Santsar–Pileri op
+26,N,10,"Tx lines for Mirani not instl  ►  ECNEC approved 10 Oct 26 – Rs 29 Bn, 125 km"
+26,N,26,"Tx lines for Mirani not instl  ►  ECNEC approved 10 Oct 26 – Rs 29 Bn, 125 km"
+26,N,29 Bn,"Tx lines for Mirani not instl  ►  ECNEC approved 10 Oct 26 – Rs 29 Bn, 125 km"
+26,N,125 km,"Tx lines for Mirani not instl  ►  ECNEC approved 10 Oct 26 – Rs 29 Bn, 125 km"
+26,N,25,Water Mgmt Body – cap issues  ►  GDA took over WS (Aug 25); zonal framework; task force
+28,Y,2006,"Bkgr: completed 2006 under WAPDA; cap ~302,000 AF; Kech Valley (Tbt) comd area 33,200 acres"
+28,Y,"302,000 AF","Bkgr: completed 2006 under WAPDA; cap ~302,000 AF; Kech Valley (Tbt) comd area 33,200 acres"
+28,Y,"33,200","Bkgr: completed 2006 under WAPDA; cap ~302,000 AF; Kech Valley (Tbt) comd area 33,200 acres"
+28,Y,"150,000 AF","Aval: 150,000 AF (50 %) – not connected to Gwd"
+28,Y,50 %,"Aval: 150,000 AF (50 %) – not connected to Gwd"
+28,Y,1.1 MGD,Tankers: ~1.1 MGD (Oct 25); stopped Feb 26 once SKD line was restored
+28,Y,25,Tankers: ~1.1 MGD (Oct 25); stopped Feb 26 once SKD line was restored
+28,Y,26,Tankers: ~1.1 MGD (Oct 25); stopped Feb 26 once SKD line was restored
+28,Y,29 Bn,"Pipeline: ECNEC has approved the proj, PC-I awaited (Rs. 29 Bn) for 125 km pipeline"
+28,Y,125 km,"Pipeline: ECNEC has approved the proj, PC-I awaited (Rs. 29 Bn) for 125 km pipeline"
+28,Y,125 km,Note: approved scope is 125 km vs 201 km in Sep 25 PC-I; Tankers cost ~Rs 5 / gal (2026)
+28,Y,201 km,Note: approved scope is 125 km vs 201 km in Sep 25 PC-I; Tankers cost ~Rs 5 / gal (2026)
+28,Y,25,Note: approved scope is 125 km vs 201 km in Sep 25 PC-I; Tankers cost ~Rs 5 / gal (2026)
+28,Y,5,Note: approved scope is 125 km vs 201 km in Sep 25 PC-I; Tankers cost ~Rs 5 / gal (2026)
+28,Y,2026,Note: approved scope is 125 km vs 201 km in Sep 25 PC-I; Tankers cost ~Rs 5 / gal (2026)
+29,Y,2023,Po 	-	Population of 2023 census
+29,Y,2.71828,e	-	Eulers Number (2.71828)
+29,Y,2026,2026
+29,Y,2023,Population Growth % | 2023 | 2026 | 2035 | 2050
+29,Y,2026,Population Growth % | 2023 | 2026 | 2035 | 2050
+29,Y,2035,Population Growth % | 2023 | 2026 | 2035 | 2050
+29,Y,2050,Population Growth % | 2023 | 2026 | 2035 | 2050
+29,Y,1.86%,"Baseline Growth 1.86% | 305,160 | 316,726 | 381,471 | 504,232"
+29,Y,"305,160","Baseline Growth 1.86% | 305,160 | 316,726 | 381,471 | 504,232"
+29,Y,"316,726","Baseline Growth 1.86% | 305,160 | 316,726 | 381,471 | 504,232"
+29,Y,"381,471","Baseline Growth 1.86% | 305,160 | 316,726 | 381,471 | 504,232"
+29,Y,"504,232","Baseline Growth 1.86% | 305,160 | 316,726 | 381,471 | 504,232"
+29,Y,3.7%,"High Growth 3.7% | 305,160 | 328,598 | 475,723 | 828,681"
+29,Y,"305,160","High Growth 3.7% | 305,160 | 328,598 | 475,723 | 828,681"
+29,Y,"328,598","High Growth 3.7% | 305,160 | 328,598 | 475,723 | 828,681"
+29,Y,"475,723","High Growth 3.7% | 305,160 | 328,598 | 475,723 | 828,681"
+29,Y,"828,681","High Growth 3.7% | 305,160 | 328,598 | 475,723 | 828,681"
+30,Y,2026,2026
+30,Y,2026,2026
+30,Y,2023,Population Growth % | 2023 | 2026 | 2035 | 2050
+30,Y,2026,Population Growth % | 2023 | 2026 | 2035 | 2050
+30,Y,2035,Population Growth % | 2023 | 2026 | 2035 | 2050
+30,Y,2050,Population Growth % | 2023 | 2026 | 2035 | 2050
+30,Y,1.86%,"Baseline Growth 1.86% | 147,673 | 153.270 | 184.602 | 244.008"
+30,Y,"147,673","Baseline Growth 1.86% | 147,673 | 153.270 | 184.602 | 244.008"
+30,Y,153.270,"Baseline Growth 1.86% | 147,673 | 153.270 | 184.602 | 244.008"
+30,Y,184.602,"Baseline Growth 1.86% | 147,673 | 153.270 | 184.602 | 244.008"
+30,Y,244.008,"Baseline Growth 1.86% | 147,673 | 153.270 | 184.602 | 244.008"
+30,Y,3.7%,"High Growth 3.7% | 147,673 | 159.015 | 230.212 | 401.015"
+30,Y,"147,673","High Growth 3.7% | 147,673 | 159.015 | 230.212 | 401.015"
+30,Y,159.015,"High Growth 3.7% | 147,673 | 159.015 | 230.212 | 401.015"
+30,Y,230.212,"High Growth 3.7% | 147,673 | 159.015 | 230.212 | 401.015"
+30,Y,401.015,"High Growth 3.7% | 147,673 | 159.015 | 230.212 | 401.015"
+30,Y,2023,Population Growth % | 2023 | 2026 | 2035 | 2050
+30,Y,2026,Population Growth % | 2023 | 2026 | 2035 | 2050
+30,Y,2035,Population Growth % | 2023 | 2026 | 2035 | 2050
+30,Y,2050,Population Growth % | 2023 | 2026 | 2035 | 2050
+30,Y,1.86%,"Baseline Growth 1.86% | 74,128 | 76,937 | 92,665 | 122,486"
+30,Y,"74,128","Baseline Growth 1.86% | 74,128 | 76,937 | 92,665 | 122,486"
+30,Y,"76,937","Baseline Growth 1.86% | 74,128 | 76,937 | 92,665 | 122,486"
+30,Y,"92,665","Baseline Growth 1.86% | 74,128 | 76,937 | 92,665 | 122,486"
+30,Y,"122,486","Baseline Growth 1.86% | 74,128 | 76,937 | 92,665 | 122,486"
+30,Y,3.7%,"High Growth 3.7% | 74,128 | 79,822 | 115,560 | 201,299"
+30,Y,"74,128","High Growth 3.7% | 74,128 | 79,822 | 115,560 | 201,299"
+30,Y,"79,822","High Growth 3.7% | 74,128 | 79,822 | 115,560 | 201,299"
+30,Y,"115,560","High Growth 3.7% | 74,128 | 79,822 | 115,560 | 201,299"
+30,Y,"201,299","High Growth 3.7% | 74,128 | 79,822 | 115,560 | 201,299"
+31,Y,2026,2026
+31,Y,2026,2026
+31,Y,2023,Population Growth % | 2023 | 2026 | 2035 | 2050
+31,Y,2026,Population Growth % | 2023 | 2026 | 2035 | 2050
+31,Y,2035,Population Growth % | 2023 | 2026 | 2035 | 2050
+31,Y,2050,Population Growth % | 2023 | 2026 | 2035 | 2050
+31,Y,1.86%,"Baseline Growth 1.86% | 35,004 | 36,331 | 43,757 | 57,839"
+31,Y,"35,004","Baseline Growth 1.86% | 35,004 | 36,331 | 43,757 | 57,839"
+31,Y,"36,331","Baseline Growth 1.86% | 35,004 | 36,331 | 43,757 | 57,839"
+31,Y,"43,757","Baseline Growth 1.86% | 35,004 | 36,331 | 43,757 | 57,839"
+31,Y,"57,839","Baseline Growth 1.86% | 35,004 | 36,331 | 43,757 | 57,839"
+31,Y,3.7%,"High Growth 3.7% | 35,004 | 37,693 | 54,569 | 95,056"
+31,Y,"35,004","High Growth 3.7% | 35,004 | 37,693 | 54,569 | 95,056"
+31,Y,"37,693","High Growth 3.7% | 35,004 | 37,693 | 54,569 | 95,056"
+31,Y,"54,569","High Growth 3.7% | 35,004 | 37,693 | 54,569 | 95,056"
+31,Y,"95,056","High Growth 3.7% | 35,004 | 37,693 | 54,569 | 95,056"
+31,Y,2023,Population Growth % | 2023 | 2026 | 2035 | 2050
+31,Y,2026,Population Growth % | 2023 | 2026 | 2035 | 2050
+31,Y,2035,Population Growth % | 2023 | 2026 | 2035 | 2050
+31,Y,2050,Population Growth % | 2023 | 2026 | 2035 | 2050
+31,Y,1.86%,"Baseline Growth 1.86% | 27,832 | 28,887 | 34,792 | 45,988"
+31,Y,"27,832","Baseline Growth 1.86% | 27,832 | 28,887 | 34,792 | 45,988"
+31,Y,"28,887","Baseline Growth 1.86% | 27,832 | 28,887 | 34,792 | 45,988"
+31,Y,"34,792","Baseline Growth 1.86% | 27,832 | 28,887 | 34,792 | 45,988"
+31,Y,"45,988","Baseline Growth 1.86% | 27,832 | 28,887 | 34,792 | 45,988"
+31,Y,3.7%,"High Growth 3.7% | 27,832 | 29,970 | 43,388 | 75,580"
+31,Y,"27,832","High Growth 3.7% | 27,832 | 29,970 | 43,388 | 75,580"
+31,Y,"29,970","High Growth 3.7% | 27,832 | 29,970 | 43,388 | 75,580"
+31,Y,"43,388","High Growth 3.7% | 27,832 | 29,970 | 43,388 | 75,580"
+31,Y,"75,580","High Growth 3.7% | 27,832 | 29,970 | 43,388 | 75,580"
+32,Y,2026,2026
+32,Y,2023,Population Growth % | 2023 | 2026 | 2035 | 2050
+32,Y,2026,Population Growth % | 2023 | 2026 | 2035 | 2050
+32,Y,2035,Population Growth % | 2023 | 2026 | 2035 | 2050
+32,Y,2050,Population Growth % | 2023 | 2026 | 2035 | 2050
+32,Y,1.86%,"Baseline Growth 1.86% | 20,523 | 21301 | 25655 | 33911"
+32,Y,"20,523","Baseline Growth 1.86% | 20,523 | 21301 | 25655 | 33911"
+32,Y,21301,"Baseline Growth 1.86% | 20,523 | 21301 | 25655 | 33911"
+32,Y,25655,"Baseline Growth 1.86% | 20,523 | 21301 | 25655 | 33911"
+32,Y,33911,"Baseline Growth 1.86% | 20,523 | 21301 | 25655 | 33911"
+32,Y,3.7%,"High Growth 3.7% | 20,523 | 22099 | 31994 | 55732"
+32,Y,"20,523","High Growth 3.7% | 20,523 | 22099 | 31994 | 55732"
+32,Y,22099,"High Growth 3.7% | 20,523 | 22099 | 31994 | 55732"
+32,Y,31994,"High Growth 3.7% | 20,523 | 22099 | 31994 | 55732"
+32,Y,55732,"High Growth 3.7% | 20,523 | 22099 | 31994 | 55732"
+33,Y,50%,Domestic Sec (50%)	-	1st Pri
+33,Y,1,Domestic Sec (50%)	-	1st Pri
+33,Y,20%,Industrial (20%)	-	2nd Pri
+33,Y,2,Industrial (20%)	-	2nd Pri
+33,Y,15%,Commercial (15%)	-	Least Pri
+33,Y,5%,Envmt (5%)		-	Least Pri
+33,Y,10%,Losses (10%)		-
+34,Y,40,"Demand  calc with 40 GPCD for domestic sec (Considered Ideal, depending on climate and plumbing efficiency)"
+34,Y,2026,2026
+34,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+34,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+34,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+34,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+34,Y,50%,Water Demand Domestic (50%) | 12.2 | 14.2 | 15.3 | 20.2
+34,Y,12.2,Water Demand Domestic (50%) | 12.2 | 14.2 | 15.3 | 20.2
+34,Y,14.2,Water Demand Domestic (50%) | 12.2 | 14.2 | 15.3 | 20.2
+34,Y,15.3,Water Demand Domestic (50%) | 12.2 | 14.2 | 15.3 | 20.2
+34,Y,20.2,Water Demand Domestic (50%) | 12.2 | 14.2 | 15.3 | 20.2
+34,Y,20%,Water Demand Industrial (20%) | 4.9 | 5.7 | 6.1 | 8.1
+34,Y,4.9,Water Demand Industrial (20%) | 4.9 | 5.7 | 6.1 | 8.1
+34,Y,5.7,Water Demand Industrial (20%) | 4.9 | 5.7 | 6.1 | 8.1
+34,Y,6.1,Water Demand Industrial (20%) | 4.9 | 5.7 | 6.1 | 8.1
+34,Y,8.1,Water Demand Industrial (20%) | 4.9 | 5.7 | 6.1 | 8.1
+34,Y,15%,Water Demand Comercial (15%) | 3.7 | 4.2 | 4.6 | 6.1
+34,Y,3.7,Water Demand Comercial (15%) | 3.7 | 4.2 | 4.6 | 6.1
+34,Y,4.2,Water Demand Comercial (15%) | 3.7 | 4.2 | 4.6 | 6.1
+34,Y,4.6,Water Demand Comercial (15%) | 3.7 | 4.2 | 4.6 | 6.1
+34,Y,6.1,Water Demand Comercial (15%) | 3.7 | 4.2 | 4.6 | 6.1
+34,Y,5%,Water Demand Envmt (5%) | 1.2 | 1.4 | 1.5 | 2.0
+34,Y,1.2,Water Demand Envmt (5%) | 1.2 | 1.4 | 1.5 | 2.0
+34,Y,1.4,Water Demand Envmt (5%) | 1.2 | 1.4 | 1.5 | 2.0
+34,Y,1.5,Water Demand Envmt (5%) | 1.2 | 1.4 | 1.5 | 2.0
+34,Y,2.0,Water Demand Envmt (5%) | 1.2 | 1.4 | 1.5 | 2.0
+34,Y,10%,Losses (10%) | 2.4 | 2.8 | 3.1 | 4.0
+34,Y,2.4,Losses (10%) | 2.4 | 2.8 | 3.1 | 4.0
+34,Y,2.8,Losses (10%) | 2.4 | 2.8 | 3.1 | 4.0
+34,Y,3.1,Losses (10%) | 2.4 | 2.8 | 3.1 | 4.0
+34,Y,4.0,Losses (10%) | 2.4 | 2.8 | 3.1 | 4.0
+34,Y,24.4,Total Water Demand (MGD) | 24.4 | 28.3 | 30.5 | 40.3
+34,Y,28.3,Total Water Demand (MGD) | 24.4 | 28.3 | 30.5 | 40.3
+34,Y,30.5,Total Water Demand (MGD) | 24.4 | 28.3 | 30.5 | 40.3
+34,Y,40.3,Total Water Demand (MGD) | 24.4 | 28.3 | 30.5 | 40.3
+35,Y,40,"Demand  cal  with 40 GPCD for domestic sec (Considered Ideal, depending on climate and plumbing efficiency)"
+35,Y,2026,2026
+35,Y,2026,2026
+35,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+35,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+35,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+35,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+35,Y,50%,Water Demand Domestic (50%) | 5.9 | 6.9 | 7.4 | 9.8
+35,Y,5.9,Water Demand Domestic (50%) | 5.9 | 6.9 | 7.4 | 9.8
+35,Y,6.9,Water Demand Domestic (50%) | 5.9 | 6.9 | 7.4 | 9.8
+35,Y,7.4,Water Demand Domestic (50%) | 5.9 | 6.9 | 7.4 | 9.8
+35,Y,9.8,Water Demand Domestic (50%) | 5.9 | 6.9 | 7.4 | 9.8
+35,Y,20%,Water Demand Industrial (20%) | 2.4 | 2.7 | 3.0 | 3.9
+35,Y,2.4,Water Demand Industrial (20%) | 2.4 | 2.7 | 3.0 | 3.9
+35,Y,2.7,Water Demand Industrial (20%) | 2.4 | 2.7 | 3.0 | 3.9
+35,Y,3.0,Water Demand Industrial (20%) | 2.4 | 2.7 | 3.0 | 3.9
+35,Y,3.9,Water Demand Industrial (20%) | 2.4 | 2.7 | 3.0 | 3.9
+35,Y,15%,Water Demand Comercial (15%) | 1.8 | 2.1 | 2.2 | 2.9
+35,Y,1.8,Water Demand Comercial (15%) | 1.8 | 2.1 | 2.2 | 2.9
+35,Y,2.1,Water Demand Comercial (15%) | 1.8 | 2.1 | 2.2 | 2.9
+35,Y,2.2,Water Demand Comercial (15%) | 1.8 | 2.1 | 2.2 | 2.9
+35,Y,2.9,Water Demand Comercial (15%) | 1.8 | 2.1 | 2.2 | 2.9
+35,Y,5%,Water Demand Envmt (5%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,0.6,Water Demand Envmt (5%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,0.7,Water Demand Envmt (5%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,0.7,Water Demand Envmt (5%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,1.0,Water Demand Envmt (5%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,10%,Losses (10%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,1.2,Losses (10%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,1.4,Losses (10%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,1.5,Losses (10%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,2.0,Losses (10%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,11.8,Total Water Demand (MGD) | 11.8 | 13.7 | 14.8 | 19.5
+35,Y,13.7,Total Water Demand (MGD) | 11.8 | 13.7 | 14.8 | 19.5
+35,Y,14.8,Total Water Demand (MGD) | 11.8 | 13.7 | 14.8 | 19.5
+35,Y,19.5,Total Water Demand (MGD) | 11.8 | 13.7 | 14.8 | 19.5
+35,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+35,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+35,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+35,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+35,Y,50%,Water Demand Domestic (50%) | 3.0 | 3.4 | 3.7 | 4.9
+35,Y,3.0,Water Demand Domestic (50%) | 3.0 | 3.4 | 3.7 | 4.9
+35,Y,3.4,Water Demand Domestic (50%) | 3.0 | 3.4 | 3.7 | 4.9
+35,Y,3.7,Water Demand Domestic (50%) | 3.0 | 3.4 | 3.7 | 4.9
+35,Y,4.9,Water Demand Domestic (50%) | 3.0 | 3.4 | 3.7 | 4.9
+35,Y,20%,Water Demand Industrial (20%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,1.2,Water Demand Industrial (20%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,1.4,Water Demand Industrial (20%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,1.5,Water Demand Industrial (20%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,2.0,Water Demand Industrial (20%) | 1.2 | 1.4 | 1.5 | 2.0
+35,Y,15%,Water Demand Comercial (15%) | 0.9 | 1.0 | 1.1 | 1.5
+35,Y,0.9,Water Demand Comercial (15%) | 0.9 | 1.0 | 1.1 | 1.5
+35,Y,1.0,Water Demand Comercial (15%) | 0.9 | 1.0 | 1.1 | 1.5
+35,Y,1.1,Water Demand Comercial (15%) | 0.9 | 1.0 | 1.1 | 1.5
+35,Y,1.5,Water Demand Comercial (15%) | 0.9 | 1.0 | 1.1 | 1.5
+35,Y,5%,Water Demand Envmt (5%) | 0.3 | 0.3 | 0.4 | 0.5
+35,Y,0.3,Water Demand Envmt (5%) | 0.3 | 0.3 | 0.4 | 0.5
+35,Y,0.3,Water Demand Envmt (5%) | 0.3 | 0.3 | 0.4 | 0.5
+35,Y,0.4,Water Demand Envmt (5%) | 0.3 | 0.3 | 0.4 | 0.5
+35,Y,0.5,Water Demand Envmt (5%) | 0.3 | 0.3 | 0.4 | 0.5
+35,Y,10%,Losses (10%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,0.6,Losses (10%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,0.7,Losses (10%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,0.7,Losses (10%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,1.0,Losses (10%) | 0.6 | 0.7 | 0.7 | 1.0
+35,Y,5.9,Total Water Demand (MGD) | 5.9 | 6.9 | 7.4 | 9.8
+35,Y,6.9,Total Water Demand (MGD) | 5.9 | 6.9 | 7.4 | 9.8
+35,Y,7.4,Total Water Demand (MGD) | 5.9 | 6.9 | 7.4 | 9.8
+35,Y,9.8,Total Water Demand (MGD) | 5.9 | 6.9 | 7.4 | 9.8
+36,Y,40,"Demand  cal  with 40 GPCD for domestic sec (Considered Ideal, depending on climate and plumbing efficiency)"
+36,Y,2026,2026
+36,Y,2026,2026
+36,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+36,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+36,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+36,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+36,Y,50%,Water Demand Domestic (50%) | 1.4 | 1.6 | 1.8 | 2.3
+36,Y,1.4,Water Demand Domestic (50%) | 1.4 | 1.6 | 1.8 | 2.3
+36,Y,1.6,Water Demand Domestic (50%) | 1.4 | 1.6 | 1.8 | 2.3
+36,Y,1.8,Water Demand Domestic (50%) | 1.4 | 1.6 | 1.8 | 2.3
+36,Y,2.3,Water Demand Domestic (50%) | 1.4 | 1.6 | 1.8 | 2.3
+36,Y,20%,Water Demand Industrial (20%) | 0.6 | 0.6 | 0.7 | 0.9
+36,Y,0.6,Water Demand Industrial (20%) | 0.6 | 0.6 | 0.7 | 0.9
+36,Y,0.6,Water Demand Industrial (20%) | 0.6 | 0.6 | 0.7 | 0.9
+36,Y,0.7,Water Demand Industrial (20%) | 0.6 | 0.6 | 0.7 | 0.9
+36,Y,0.9,Water Demand Industrial (20%) | 0.6 | 0.6 | 0.7 | 0.9
+36,Y,15%,Water Demand Comercial (15%) | 0.4 | 0.5 | 0.5 | 0.7
+36,Y,0.4,Water Demand Comercial (15%) | 0.4 | 0.5 | 0.5 | 0.7
+36,Y,0.5,Water Demand Comercial (15%) | 0.4 | 0.5 | 0.5 | 0.7
+36,Y,0.5,Water Demand Comercial (15%) | 0.4 | 0.5 | 0.5 | 0.7
+36,Y,0.7,Water Demand Comercial (15%) | 0.4 | 0.5 | 0.5 | 0.7
+36,Y,5%,Water Demand Envmt (5%) | 0.1 | 0.2 | 0.2 | 0.2
+36,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.2 | 0.2 | 0.2
+36,Y,0.2,Water Demand Envmt (5%) | 0.1 | 0.2 | 0.2 | 0.2
+36,Y,0.2,Water Demand Envmt (5%) | 0.1 | 0.2 | 0.2 | 0.2
+36,Y,0.2,Water Demand Envmt (5%) | 0.1 | 0.2 | 0.2 | 0.2
+36,Y,10%,Losses (10%) | 0.3 | 0.3 | 0.4 | 0.5
+36,Y,0.3,Losses (10%) | 0.3 | 0.3 | 0.4 | 0.5
+36,Y,0.3,Losses (10%) | 0.3 | 0.3 | 0.4 | 0.5
+36,Y,0.4,Losses (10%) | 0.3 | 0.3 | 0.4 | 0.5
+36,Y,0.5,Losses (10%) | 0.3 | 0.3 | 0.4 | 0.5
+36,Y,2.8,Total Water Demand (MGD) | 2.8 | 3.2 | 3.5 | 4.6
+36,Y,3.2,Total Water Demand (MGD) | 2.8 | 3.2 | 3.5 | 4.6
+36,Y,3.5,Total Water Demand (MGD) | 2.8 | 3.2 | 3.5 | 4.6
+36,Y,4.6,Total Water Demand (MGD) | 2.8 | 3.2 | 3.5 | 4.6
+36,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+36,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+36,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+36,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+36,Y,50%,Water Demand Domestic (50%) | 1.1 | 1.3 | 1.4 | 1.8
+36,Y,1.1,Water Demand Domestic (50%) | 1.1 | 1.3 | 1.4 | 1.8
+36,Y,1.3,Water Demand Domestic (50%) | 1.1 | 1.3 | 1.4 | 1.8
+36,Y,1.4,Water Demand Domestic (50%) | 1.1 | 1.3 | 1.4 | 1.8
+36,Y,1.8,Water Demand Domestic (50%) | 1.1 | 1.3 | 1.4 | 1.8
+36,Y,20%,Water Demand Industrial (20%) | 0.4 | 0.5 | 0.6 | 0.7
+36,Y,0.4,Water Demand Industrial (20%) | 0.4 | 0.5 | 0.6 | 0.7
+36,Y,0.5,Water Demand Industrial (20%) | 0.4 | 0.5 | 0.6 | 0.7
+36,Y,0.6,Water Demand Industrial (20%) | 0.4 | 0.5 | 0.6 | 0.7
+36,Y,0.7,Water Demand Industrial (20%) | 0.4 | 0.5 | 0.6 | 0.7
+36,Y,15%,Water Demand Comercial (15%) | 0.3 | 0.4 | 0.4 | 0.6
+36,Y,0.3,Water Demand Comercial (15%) | 0.3 | 0.4 | 0.4 | 0.6
+36,Y,0.4,Water Demand Comercial (15%) | 0.3 | 0.4 | 0.4 | 0.6
+36,Y,0.4,Water Demand Comercial (15%) | 0.3 | 0.4 | 0.4 | 0.6
+36,Y,0.6,Water Demand Comercial (15%) | 0.3 | 0.4 | 0.4 | 0.6
+36,Y,5%,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.2
+36,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.2
+36,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.2
+36,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.2
+36,Y,0.2,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.2
+36,Y,10%,Losses (10%) | 0.2 | 0.3 | 0.3 | 0.4
+36,Y,0.2,Losses (10%) | 0.2 | 0.3 | 0.3 | 0.4
+36,Y,0.3,Losses (10%) | 0.2 | 0.3 | 0.3 | 0.4
+36,Y,0.3,Losses (10%) | 0.2 | 0.3 | 0.3 | 0.4
+36,Y,0.4,Losses (10%) | 0.2 | 0.3 | 0.3 | 0.4
+36,Y,2.2,Total Water Demand (MGD) | 2.2 | 2.6 | 2.8 | 3.7
+36,Y,2.6,Total Water Demand (MGD) | 2.2 | 2.6 | 2.8 | 3.7
+36,Y,2.8,Total Water Demand (MGD) | 2.2 | 2.6 | 2.8 | 3.7
+36,Y,3.7,Total Water Demand (MGD) | 2.2 | 2.6 | 2.8 | 3.7
+37,Y,40,"Demand  cal  with 40 GPCD for domestic sec (Considered Ideal, depending on climate and plumbing efficiency)"
+37,Y,2026,2026
+37,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+37,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+37,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+37,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+37,Y,50%,Water Demand Domestic (50%) | 0.8 | 1.0 | 1.0 | 1.4
+37,Y,0.8,Water Demand Domestic (50%) | 0.8 | 1.0 | 1.0 | 1.4
+37,Y,1.0,Water Demand Domestic (50%) | 0.8 | 1.0 | 1.0 | 1.4
+37,Y,1.0,Water Demand Domestic (50%) | 0.8 | 1.0 | 1.0 | 1.4
+37,Y,1.4,Water Demand Domestic (50%) | 0.8 | 1.0 | 1.0 | 1.4
+37,Y,20%,Water Demand Industrial (20%) | 0.3 | 0.4 | 0.4 | 0.5
+37,Y,0.3,Water Demand Industrial (20%) | 0.3 | 0.4 | 0.4 | 0.5
+37,Y,0.4,Water Demand Industrial (20%) | 0.3 | 0.4 | 0.4 | 0.5
+37,Y,0.4,Water Demand Industrial (20%) | 0.3 | 0.4 | 0.4 | 0.5
+37,Y,0.5,Water Demand Industrial (20%) | 0.3 | 0.4 | 0.4 | 0.5
+37,Y,15%,Water Demand Comercial (15%) | 0.2 | 0.3 | 0.3 | 0.4
+37,Y,0.2,Water Demand Comercial (15%) | 0.2 | 0.3 | 0.3 | 0.4
+37,Y,0.3,Water Demand Comercial (15%) | 0.2 | 0.3 | 0.3 | 0.4
+37,Y,0.3,Water Demand Comercial (15%) | 0.2 | 0.3 | 0.3 | 0.4
+37,Y,0.4,Water Demand Comercial (15%) | 0.2 | 0.3 | 0.3 | 0.4
+37,Y,5%,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.1
+37,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.1
+37,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.1
+37,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.1
+37,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.1 | 0.1 | 0.1
+37,Y,10%,Losses (10%) | 0.2 | 0.2 | 0.2 | 0.3
+37,Y,0.2,Losses (10%) | 0.2 | 0.2 | 0.2 | 0.3
+37,Y,0.2,Losses (10%) | 0.2 | 0.2 | 0.2 | 0.3
+37,Y,0.2,Losses (10%) | 0.2 | 0.2 | 0.2 | 0.3
+37,Y,0.3,Losses (10%) | 0.2 | 0.2 | 0.2 | 0.3
+37,Y,1.6,Total Water Demand (MGD) | 1.6 | 1.9 | 2.1 | 2.7
+37,Y,1.9,Total Water Demand (MGD) | 1.6 | 1.9 | 2.1 | 2.7
+37,Y,2.1,Total Water Demand (MGD) | 1.6 | 1.9 | 2.1 | 2.7
+37,Y,2.7,Total Water Demand (MGD) | 1.6 | 1.9 | 2.1 | 2.7
+38,Y,13,"Demand  calc with 13 GPCD for domestic sec (As per WHO guidelines, min for basic needs)"
+38,Y,2026,2026
+38,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+38,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+38,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+38,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+38,Y,50%,Domestic (50%) | 4.0 | 4.1 | 5.0 | 6.6
+38,Y,4.0,Domestic (50%) | 4.0 | 4.1 | 5.0 | 6.6
+38,Y,4.1,Domestic (50%) | 4.0 | 4.1 | 5.0 | 6.6
+38,Y,5.0,Domestic (50%) | 4.0 | 4.1 | 5.0 | 6.6
+38,Y,6.6,Domestic (50%) | 4.0 | 4.1 | 5.0 | 6.6
+38,Y,20%,Industrial (20%) | 1.6 | 1.6 | 2.0 | 2.6
+38,Y,1.6,Industrial (20%) | 1.6 | 1.6 | 2.0 | 2.6
+38,Y,1.6,Industrial (20%) | 1.6 | 1.6 | 2.0 | 2.6
+38,Y,2.0,Industrial (20%) | 1.6 | 1.6 | 2.0 | 2.6
+38,Y,2.6,Industrial (20%) | 1.6 | 1.6 | 2.0 | 2.6
+38,Y,15%,Commercial (15%) | 1.2 | 1.2 | 1.5 | 2.0
+38,Y,1.2,Commercial (15%) | 1.2 | 1.2 | 1.5 | 2.0
+38,Y,1.2,Commercial (15%) | 1.2 | 1.2 | 1.5 | 2.0
+38,Y,1.5,Commercial (15%) | 1.2 | 1.2 | 1.5 | 2.0
+38,Y,2.0,Commercial (15%) | 1.2 | 1.2 | 1.5 | 2.0
+38,Y,5%,Envmt (5%) | 0.4 | 0.4 | 0.5 | 0.7
+38,Y,0.4,Envmt (5%) | 0.4 | 0.4 | 0.5 | 0.7
+38,Y,0.4,Envmt (5%) | 0.4 | 0.4 | 0.5 | 0.7
+38,Y,0.5,Envmt (5%) | 0.4 | 0.4 | 0.5 | 0.7
+38,Y,0.7,Envmt (5%) | 0.4 | 0.4 | 0.5 | 0.7
+38,Y,10%,Losses (10%) | 0.8 | 0.8 | 1.0 | 1.3
+38,Y,0.8,Losses (10%) | 0.8 | 0.8 | 1.0 | 1.3
+38,Y,0.8,Losses (10%) | 0.8 | 0.8 | 1.0 | 1.3
+38,Y,1.0,Losses (10%) | 0.8 | 0.8 | 1.0 | 1.3
+38,Y,1.3,Losses (10%) | 0.8 | 0.8 | 1.0 | 1.3
+38,Y,7.9,Total Water Demand | 7.9 | 8.2 | 9.9 | 13.1
+38,Y,8.2,Total Water Demand | 7.9 | 8.2 | 9.9 | 13.1
+38,Y,9.9,Total Water Demand | 7.9 | 8.2 | 9.9 | 13.1
+38,Y,13.1,Total Water Demand | 7.9 | 8.2 | 9.9 | 13.1
+39,Y,13,Demand  calc  with 13 GPCD for domestic sec (As per WHO guidelines min for basic needs)
+39,Y,2026,2026
+39,Y,2026,2026
+39,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+39,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+39,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+39,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+39,Y,50%,Water Demand Domestic (50%) | 1.9 | 2.0 | 2.4 | 3.2
+39,Y,1.9,Water Demand Domestic (50%) | 1.9 | 2.0 | 2.4 | 3.2
+39,Y,2.0,Water Demand Domestic (50%) | 1.9 | 2.0 | 2.4 | 3.2
+39,Y,2.4,Water Demand Domestic (50%) | 1.9 | 2.0 | 2.4 | 3.2
+39,Y,3.2,Water Demand Domestic (50%) | 1.9 | 2.0 | 2.4 | 3.2
+39,Y,20%,Water Demand Industrial (20%) | 0.8 | 0.8 | 1.0 | 1.3
+39,Y,0.8,Water Demand Industrial (20%) | 0.8 | 0.8 | 1.0 | 1.3
+39,Y,0.8,Water Demand Industrial (20%) | 0.8 | 0.8 | 1.0 | 1.3
+39,Y,1.0,Water Demand Industrial (20%) | 0.8 | 0.8 | 1.0 | 1.3
+39,Y,1.3,Water Demand Industrial (20%) | 0.8 | 0.8 | 1.0 | 1.3
+39,Y,15%,Water Demand Comercial (15%) | 0.6 | 0.6 | 0.7 | 1.0
+39,Y,0.6,Water Demand Comercial (15%) | 0.6 | 0.6 | 0.7 | 1.0
+39,Y,0.6,Water Demand Comercial (15%) | 0.6 | 0.6 | 0.7 | 1.0
+39,Y,0.7,Water Demand Comercial (15%) | 0.6 | 0.6 | 0.7 | 1.0
+39,Y,1.0,Water Demand Comercial (15%) | 0.6 | 0.6 | 0.7 | 1.0
+39,Y,5%,Water Demand Envmt (5%) | 0.2 | 0.2 | 0.2 | 0.3
+39,Y,0.2,Water Demand Envmt (5%) | 0.2 | 0.2 | 0.2 | 0.3
+39,Y,0.2,Water Demand Envmt (5%) | 0.2 | 0.2 | 0.2 | 0.3
+39,Y,0.2,Water Demand Envmt (5%) | 0.2 | 0.2 | 0.2 | 0.3
+39,Y,0.3,Water Demand Envmt (5%) | 0.2 | 0.2 | 0.2 | 0.3
+39,Y,10%,Losses (10%) | 0.4 | 0.4 | 0.5 | 0.6
+39,Y,0.4,Losses (10%) | 0.4 | 0.4 | 0.5 | 0.6
+39,Y,0.4,Losses (10%) | 0.4 | 0.4 | 0.5 | 0.6
+39,Y,0.5,Losses (10%) | 0.4 | 0.4 | 0.5 | 0.6
+39,Y,0.6,Losses (10%) | 0.4 | 0.4 | 0.5 | 0.6
+39,Y,3.8,Total Water Demand (MGD) | 3.8 | 4.0 | 4.8 | 6.3
+39,Y,4.0,Total Water Demand (MGD) | 3.8 | 4.0 | 4.8 | 6.3
+39,Y,4.8,Total Water Demand (MGD) | 3.8 | 4.0 | 4.8 | 6.3
+39,Y,6.3,Total Water Demand (MGD) | 3.8 | 4.0 | 4.8 | 6.3
+39,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+39,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+39,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+39,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+39,Y,50%,Water Demand Domestic (50%) | 1.0 | 1.00 | 1.2 | 1.6
+39,Y,1.0,Water Demand Domestic (50%) | 1.0 | 1.00 | 1.2 | 1.6
+39,Y,1.00,Water Demand Domestic (50%) | 1.0 | 1.00 | 1.2 | 1.6
+39,Y,1.2,Water Demand Domestic (50%) | 1.0 | 1.00 | 1.2 | 1.6
+39,Y,1.6,Water Demand Domestic (50%) | 1.0 | 1.00 | 1.2 | 1.6
+39,Y,20%,Water Demand Industrial (20%) | 0.4 | 0.40 | 0.5 | 0.6
+39,Y,0.4,Water Demand Industrial (20%) | 0.4 | 0.40 | 0.5 | 0.6
+39,Y,0.40,Water Demand Industrial (20%) | 0.4 | 0.40 | 0.5 | 0.6
+39,Y,0.5,Water Demand Industrial (20%) | 0.4 | 0.40 | 0.5 | 0.6
+39,Y,0.6,Water Demand Industrial (20%) | 0.4 | 0.40 | 0.5 | 0.6
+39,Y,15%,Water Demand Comercial (15%) | 0.3 | 0.30 | 0.4 | 0.5
+39,Y,0.3,Water Demand Comercial (15%) | 0.3 | 0.30 | 0.4 | 0.5
+39,Y,0.30,Water Demand Comercial (15%) | 0.3 | 0.30 | 0.4 | 0.5
+39,Y,0.4,Water Demand Comercial (15%) | 0.3 | 0.30 | 0.4 | 0.5
+39,Y,0.5,Water Demand Comercial (15%) | 0.3 | 0.30 | 0.4 | 0.5
+39,Y,5%,Water Demand Envmt (5%) | 0.1 | 0.10 | 0.1 | 0.2
+39,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.10 | 0.1 | 0.2
+39,Y,0.10,Water Demand Envmt (5%) | 0.1 | 0.10 | 0.1 | 0.2
+39,Y,0.1,Water Demand Envmt (5%) | 0.1 | 0.10 | 0.1 | 0.2
+39,Y,0.2,Water Demand Envmt (5%) | 0.1 | 0.10 | 0.1 | 0.2
+39,Y,10%,Losses (10%) | 0.2 | 0.20 | 0.2 | 0.3
+39,Y,0.2,Losses (10%) | 0.2 | 0.20 | 0.2 | 0.3
+39,Y,0.20,Losses (10%) | 0.2 | 0.20 | 0.2 | 0.3
+39,Y,0.2,Losses (10%) | 0.2 | 0.20 | 0.2 | 0.3
+39,Y,0.3,Losses (10%) | 0.2 | 0.20 | 0.2 | 0.3
+39,Y,1.9,Total Water Demand (MGD) | 1.9 | 2.00 | 2.4 | 3.2
+39,Y,2.00,Total Water Demand (MGD) | 1.9 | 2.00 | 2.4 | 3.2
+39,Y,2.4,Total Water Demand (MGD) | 1.9 | 2.00 | 2.4 | 3.2
+39,Y,3.2,Total Water Demand (MGD) | 1.9 | 2.00 | 2.4 | 3.2
+40,Y,13,Demand  calc  with 13 GPCD for domestic sec (As per WHO guidelines min for basic needs)
+40,Y,2026,2026
+40,Y,2026,2026
+40,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+40,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+40,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+40,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+40,Y,50%,Water Demand Domestic (50%) | 0.5 | 0.5 | 0.6 | 0.8
+40,Y,0.5,Water Demand Domestic (50%) | 0.5 | 0.5 | 0.6 | 0.8
+40,Y,0.5,Water Demand Domestic (50%) | 0.5 | 0.5 | 0.6 | 0.8
+40,Y,0.6,Water Demand Domestic (50%) | 0.5 | 0.5 | 0.6 | 0.8
+40,Y,0.8,Water Demand Domestic (50%) | 0.5 | 0.5 | 0.6 | 0.8
+40,Y,20%,Water Demand Industrial (20%) | 0.2 | 0.2 | 0.2 | 0.3
+40,Y,0.2,Water Demand Industrial (20%) | 0.2 | 0.2 | 0.2 | 0.3
+40,Y,0.2,Water Demand Industrial (20%) | 0.2 | 0.2 | 0.2 | 0.3
+40,Y,0.2,Water Demand Industrial (20%) | 0.2 | 0.2 | 0.2 | 0.3
+40,Y,0.3,Water Demand Industrial (20%) | 0.2 | 0.2 | 0.2 | 0.3
+40,Y,15%,Water Demand Comercial (15%) | 0.1 | 0.1 | 0.2 | 0.2
+40,Y,0.1,Water Demand Comercial (15%) | 0.1 | 0.1 | 0.2 | 0.2
+40,Y,0.1,Water Demand Comercial (15%) | 0.1 | 0.1 | 0.2 | 0.2
+40,Y,0.2,Water Demand Comercial (15%) | 0.1 | 0.1 | 0.2 | 0.2
+40,Y,0.2,Water Demand Comercial (15%) | 0.1 | 0.1 | 0.2 | 0.2
+40,Y,5%,Water Demand Envmt (5%) | 0.0 | 0.0 | 0.1 | 0.1
+40,Y,0.0,Water Demand Envmt (5%) | 0.0 | 0.0 | 0.1 | 0.1
+40,Y,0.0,Water Demand Envmt (5%) | 0.0 | 0.0 | 0.1 | 0.1
+40,Y,0.1,Water Demand Envmt (5%) | 0.0 | 0.0 | 0.1 | 0.1
+40,Y,0.1,Water Demand Envmt (5%) | 0.0 | 0.0 | 0.1 | 0.1
+40,Y,10%,Losses (10%) | 0.1 | 0.1 | 0.1 | 0.2
+40,Y,0.1,Losses (10%) | 0.1 | 0.1 | 0.1 | 0.2
+40,Y,0.1,Losses (10%) | 0.1 | 0.1 | 0.1 | 0.2
+40,Y,0.1,Losses (10%) | 0.1 | 0.1 | 0.1 | 0.2
+40,Y,0.2,Losses (10%) | 0.1 | 0.1 | 0.1 | 0.2
+40,Y,0.9,Total Water Demand (MGD) | 0.9 | 0.94 | 1.14 | 1.5
+40,Y,0.94,Total Water Demand (MGD) | 0.9 | 0.94 | 1.14 | 1.5
+40,Y,1.14,Total Water Demand (MGD) | 0.9 | 0.94 | 1.14 | 1.5
+40,Y,1.5,Total Water Demand (MGD) | 0.9 | 0.94 | 1.14 | 1.5
+40,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+40,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+40,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+40,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+40,Y,50%,Water Demand Domestic (50%) | 0.36 | 0.38 | 0.45 | 0.60
+40,Y,0.36,Water Demand Domestic (50%) | 0.36 | 0.38 | 0.45 | 0.60
+40,Y,0.38,Water Demand Domestic (50%) | 0.36 | 0.38 | 0.45 | 0.60
+40,Y,0.45,Water Demand Domestic (50%) | 0.36 | 0.38 | 0.45 | 0.60
+40,Y,0.60,Water Demand Domestic (50%) | 0.36 | 0.38 | 0.45 | 0.60
+40,Y,20%,Water Demand Industrial (20%) | 0.14 | 0.15 | 0.18 | 0.24
+40,Y,0.14,Water Demand Industrial (20%) | 0.14 | 0.15 | 0.18 | 0.24
+40,Y,0.15,Water Demand Industrial (20%) | 0.14 | 0.15 | 0.18 | 0.24
+40,Y,0.18,Water Demand Industrial (20%) | 0.14 | 0.15 | 0.18 | 0.24
+40,Y,0.24,Water Demand Industrial (20%) | 0.14 | 0.15 | 0.18 | 0.24
+40,Y,15%,Water Demand Comercial (15%) | 0.11 | 0.11 | 0.14 | 0.18
+40,Y,0.11,Water Demand Comercial (15%) | 0.11 | 0.11 | 0.14 | 0.18
+40,Y,0.11,Water Demand Comercial (15%) | 0.11 | 0.11 | 0.14 | 0.18
+40,Y,0.14,Water Demand Comercial (15%) | 0.11 | 0.11 | 0.14 | 0.18
+40,Y,0.18,Water Demand Comercial (15%) | 0.11 | 0.11 | 0.14 | 0.18
+40,Y,5%,Water Demand Envmt (5%) | 0.04 | 0.04 | 0.05 | 0.06
+40,Y,0.04,Water Demand Envmt (5%) | 0.04 | 0.04 | 0.05 | 0.06
+40,Y,0.04,Water Demand Envmt (5%) | 0.04 | 0.04 | 0.05 | 0.06
+40,Y,0.05,Water Demand Envmt (5%) | 0.04 | 0.04 | 0.05 | 0.06
+40,Y,0.06,Water Demand Envmt (5%) | 0.04 | 0.04 | 0.05 | 0.06
+40,Y,10%,Losses (10%) | 0.07 | 0.08 | 0.09 | 0.12
+40,Y,0.07,Losses (10%) | 0.07 | 0.08 | 0.09 | 0.12
+40,Y,0.08,Losses (10%) | 0.07 | 0.08 | 0.09 | 0.12
+40,Y,0.09,Losses (10%) | 0.07 | 0.08 | 0.09 | 0.12
+40,Y,0.12,Losses (10%) | 0.07 | 0.08 | 0.09 | 0.12
+40,Y,0.7,Total Water Demand (MGD) | 0.7 | 0.8 | 0.9 | 1.2
+40,Y,0.8,Total Water Demand (MGD) | 0.7 | 0.8 | 0.9 | 1.2
+40,Y,0.9,Total Water Demand (MGD) | 0.7 | 0.8 | 0.9 | 1.2
+40,Y,1.2,Total Water Demand (MGD) | 0.7 | 0.8 | 0.9 | 1.2
+41,Y,13,Demand  calc  with 13 GPCD for domestic sec (As per WHO guidelines min for basic needs)
+41,Y,2026,2026
+41,Y,2023,Year | 2023 | 2026 | 2035 | 2050
+41,Y,2026,Year | 2023 | 2026 | 2035 | 2050
+41,Y,2035,Year | 2023 | 2026 | 2035 | 2050
+41,Y,2050,Year | 2023 | 2026 | 2035 | 2050
+41,Y,50%,Water Demand Domestic (50%) | 0.27 | 0.28 | 0.33 | 0.44
+41,Y,0.27,Water Demand Domestic (50%) | 0.27 | 0.28 | 0.33 | 0.44
+41,Y,0.28,Water Demand Domestic (50%) | 0.27 | 0.28 | 0.33 | 0.44
+41,Y,0.33,Water Demand Domestic (50%) | 0.27 | 0.28 | 0.33 | 0.44
+41,Y,0.44,Water Demand Domestic (50%) | 0.27 | 0.28 | 0.33 | 0.44
+41,Y,20%,Water Demand Industrial (20%) | 0.11 | 0.11 | 0.13 | 0.18
+41,Y,0.11,Water Demand Industrial (20%) | 0.11 | 0.11 | 0.13 | 0.18
+41,Y,0.11,Water Demand Industrial (20%) | 0.11 | 0.11 | 0.13 | 0.18
+41,Y,0.13,Water Demand Industrial (20%) | 0.11 | 0.11 | 0.13 | 0.18
+41,Y,0.18,Water Demand Industrial (20%) | 0.11 | 0.11 | 0.13 | 0.18
+41,Y,15%,Water Demand Comercial (15%) | 0.08 | 0.08 | 0.10 | 0.13
+41,Y,0.08,Water Demand Comercial (15%) | 0.08 | 0.08 | 0.10 | 0.13
+41,Y,0.08,Water Demand Comercial (15%) | 0.08 | 0.08 | 0.10 | 0.13
+41,Y,0.10,Water Demand Comercial (15%) | 0.08 | 0.08 | 0.10 | 0.13
+41,Y,0.13,Water Demand Comercial (15%) | 0.08 | 0.08 | 0.10 | 0.13
+41,Y,5%,Water Demand Envmt (5%) | 0.03 | 0.03 | 0.03 | 0.04
+41,Y,0.03,Water Demand Envmt (5%) | 0.03 | 0.03 | 0.03 | 0.04
+41,Y,0.03,Water Demand Envmt (5%) | 0.03 | 0.03 | 0.03 | 0.04
+41,Y,0.03,Water Demand Envmt (5%) | 0.03 | 0.03 | 0.03 | 0.04
+41,Y,0.04,Water Demand Envmt (5%) | 0.03 | 0.03 | 0.03 | 0.04
+41,Y,10%,Losses (10%) | 0.05 | 0.06 | 0.07 | 0.09
+41,Y,0.05,Losses (10%) | 0.05 | 0.06 | 0.07 | 0.09
+41,Y,0.06,Losses (10%) | 0.05 | 0.06 | 0.07 | 0.09
+41,Y,0.07,Losses (10%) | 0.05 | 0.06 | 0.07 | 0.09
+41,Y,0.09,Losses (10%) | 0.05 | 0.06 | 0.07 | 0.09
+41,Y,0.53,Total Water Demand (MGD) | 0.53 | 0.55 | 0.67 | 0.88
+41,Y,0.55,Total Water Demand (MGD) | 0.53 | 0.55 | 0.67 | 0.88
+41,Y,0.67,Total Water Demand (MGD) | 0.53 | 0.55 | 0.67 | 0.88
+41,Y,0.88,Total Water Demand (MGD) | 0.53 | 0.55 | 0.67 | 0.88
+42,Y,18,Main Pipeline (18”)
+42,Y,2.0 MGD,2.0 MGD
+42,Y,18,"Current sup (SKD (18"" main)"
+42,Y,1.50 MGD,1.50 MGD
+42,Y,1.06 MG,1.06 MG
+42,Y,13 hrs,13 hrs of demand
+42,Y,0.94 MG,0.94 MG req
+42,Y,"12,500 AF","SKD 12,500 AF aval feeds Pasni via 18"" main pipeline"
+42,Y,18,"SKD 12,500 AF aval feeds Pasni via 18"" main pipeline"
+42,Y,"5,990 AF","Dosi Dam 5,990 AF aval – conveyance pipeline not laid"
+43,Y,24,Main Pipeline (24”)
+43,Y,0.8 MGD,0.8 MGD
+43,Y,24,"Current sup (Basol (24"" main))"
+43,Y,0.50 MGD,0.50 MGD
+43,Y,1.60 MG,1.60 MG
+43,Y,48 hrs,48 hrs of demand
+43,Y,"31,500 AF","Basol Dam func as dam has been plugged – 31,500 AF aval"
+43,Y,1,1 x 0.5 MG tk const in Ormara city
+43,Y,0.5 MG,1 x 0.5 MG tk const in Ormara city
+43,Y,1,1 x 0.5 MG tk planned at New Masjid near ZP
+43,Y,0.5 MG,1 x 0.5 MG tk planned at New Masjid near ZP
+44,Y,0.1,0.1
+44,Y,0.1,0.1
+44,Y,8.5km,8.5km
+44,Y,42km,42km
+44,Y,0.5,0.5
+44,Y,17km,17km
+44,Y,30km,30km
+44,Y,22km,22km
+44,Y,40km,40km
+44,Y,70,70 Branches
+44,Y,0.1,0.1
+44,Y,30,30 Branches
+44,Y,20,20 Branches
+44,Y,0.02,0.02
+44,Y,0.15,0.15
+44,Y,34,34 Branches
+44,Y,0.1,0.1
+44,Y,76,76 Branches
+44,Y,40,40 Branches
+44,Y,0.5,0.5
+44,Y,1.6 MGD,1.6 MGD
+44,Y,0.69 MGD,0.69 MGD
+44,Y,1.07 MG,1.07 MG
+44,Y,16 hrs,16 hrs of demand
+44,Y,0.5 MG,0.5 MG const
+44,Y,0.5 MG,Addl 0.5 MG storage const at Pishukan
+44,Y,0.69 MGD,"Akra 0.69 MGD (~6–7 months at 3,000 AF) + Sunstar wells via Paleri"
+44,Y,6,"Akra 0.69 MGD (~6–7 months at 3,000 AF) + Sunstar wells via Paleri"
+44,Y,7,"Akra 0.69 MGD (~6–7 months at 3,000 AF) + Sunstar wells via Paleri"
+44,Y,"3,000 AF","Akra 0.69 MGD (~6–7 months at 3,000 AF) + Sunstar wells via Paleri"
+45,Y,43km,43km
+45,Y,42km,42km
+45,Y,31 km,31 km
+45,Y,61km,61km
+45,Y,67000,(67000 Acre Feet)
+45,Y,8000 AF,8000 AF
+45,Y,37000 AF,SHADI KAUR DAM37000 AF
+45,Y,47000 AF,47000 AF
+45,Y,"57,000 AF","Shehzanik Dam (57,000 AF for Gabd-Gwd) conceived & feasibility done in 2019"
+45,Y,2019,"Shehzanik Dam (57,000 AF for Gabd-Gwd) conceived & feasibility done in 2019"
+45,Y,2022,Const started in 2022 with completion tgt Jun 2025
+45,Y,2025,Const started in 2022 with completion tgt Jun 2025
+45,Y,2019,Absence of geotech investigations in 2019 feasibility led to unexpected site conditions & design changes post mob of proj
+45,Y,2022,2022 Bln floods nec redesign & upgrade of spillway for future resilience
+45,Y,1,New PC 1 Approved
+45,Y,"57,000 AF","Revised design inc dam ht & storage cap from 57,000 AF to 67,000 AF"
+45,Y,"67,000 AF","Revised design inc dam ht & storage cap from 57,000 AF to 67,000 AF"
+45,Y,"2,630 Mn","Proj cost inc from Rs. 2,630 Mn to Rs. 7,296 Mn"
+45,Y,"7,296 Mn","Proj cost inc from Rs. 2,630 Mn to Rs. 7,296 Mn"
+45,Y,"2,040 Mn","Rs 2,040 Mn rel till date"
+45,Y,40%,40% Const Progress and 30% Fin progress
+45,Y,30%,40% Const Progress and 30% Fin progress
+45,Y,43km,43km
+45,Y,38km,38km
+46,Y,25,Sep 25 Sit
+46,Y,"8,000 AF","Cap reduced by silting (8,000 AF per Sep 25 brief)"
+46,Y,25,"Cap reduced by silting (8,000 AF per Sep 25 brief)"
+46,Y,26,Present Sit (Oct 26)
+46,Y,650  AF,"Aval 650  AF of 6,000 AF cap (Dec 26)"
+46,Y,"6,000 AF","Aval 650  AF of 6,000 AF cap (Dec 26)"
+46,Y,26,"Aval 650  AF of 6,000 AF cap (Dec 26)"
+46,Y,0.69 MGD,"0.69 MGD via pipeline to Jiwani & surroundings (Nigore, Ganz, Pishukan, Palleri, Bandri, Paanwan & Daso)"
+46,Y,2.5,Will suffice for ~2.5 – 3  months (Feb 27)
+46,Y,3,Will suffice for ~2.5 – 3  months (Feb 27)
+46,Y,27,Will suffice for ~2.5 – 3  months (Feb 27)
+46,Y,26,Jiwani’s Saiji Dam also reported clogged with sediment (Jan 26)
+47,Y,2017,Const in 2017
+47,Y,"45,000 AF","Storage cap 45,000 AF"
+47,Y,2 Bn,Proj Cost – 2 Bn
+47,Y,26,Present Sit (Oct 26)
+47,Y,800 AF,800 AF aval (3%) – connected
+47,Y,3%,800 AF aval (3%) – connected
+47,Y,3.52 MGD,Sawad + SKD: 3.52 MGD reaching Chawad Dagar Sta
+47,Y,12,Nearing depletion – will suffice ~12 – 14 Day (20 Dec 26)
+47,Y,14,Nearing depletion – will suffice ~12 – 14 Day (20 Dec 26)
+47,Y,20,Nearing depletion – will suffice ~12 – 14 Day (20 Dec 26)
+47,Y,26,Nearing depletion – will suffice ~12 – 14 Day (20 Dec 26)
+48,Y,25,Sep 25 Sit
+48,Y,1 MGD,1 MGD tx to Gwd from SKD
+48,Y,150 km,~150 km SKD–Gwd line rehabilitated (idle 3+ yrs); flow raised Present Sit (27 Oct 26)
+48,Y,3,~150 km SKD–Gwd line rehabilitated (idle 3+ yrs); flow raised Present Sit (27 Oct 26)
+48,Y,27,~150 km SKD–Gwd line rehabilitated (idle 3+ yrs); flow raised Present Sit (27 Oct 26)
+48,Y,26,~150 km SKD–Gwd line rehabilitated (idle 3+ yrs); flow raised Present Sit (27 Oct 26)
+48,Y,3.52 MGD,3.52 MGD reaching Chawad Dagar Sta from Sawad Dam & SKD
+48,Y,800 AF,"Sawad only 800 AF aval – ~12-14 Days; SKD 14,500 AF – ~2.5 – 3Months (Feb 27)"
+48,Y,12,"Sawad only 800 AF aval – ~12-14 Days; SKD 14,500 AF – ~2.5 – 3Months (Feb 27)"
+48,Y,14,"Sawad only 800 AF aval – ~12-14 Days; SKD 14,500 AF – ~2.5 – 3Months (Feb 27)"
+48,Y,"14,500 AF","Sawad only 800 AF aval – ~12-14 Days; SKD 14,500 AF – ~2.5 – 3Months (Feb 27)"
+48,Y,2.5,"Sawad only 800 AF aval – ~12-14 Days; SKD 14,500 AF – ~2.5 – 3Months (Feb 27)"
+48,Y,3,"Sawad only 800 AF aval – ~12-14 Days; SKD 14,500 AF – ~2.5 – 3Months (Feb 27)"
+48,Y,27,"Sawad only 800 AF aval – ~12-14 Days; SKD 14,500 AF – ~2.5 – 3Months (Feb 27)"
+49,Y,25,Sep 25 Sit
+49,Y,26.69 Bn,Water drawn via tankers to Gwd; PC-I Rs 26.69 Bn (201 km)
+49,Y,201 km,Water drawn via tankers to Gwd; PC-I Rs 26.69 Bn (201 km)
+49,Y,25,Oct 25: Ph-1 tankers ~1.1 MGD/day; Ph-2 pipeline feasibility started
+49,Y,1,Oct 25: Ph-1 tankers ~1.1 MGD/day; Ph-2 pipeline feasibility started
+49,Y,1.1 MGD,Oct 25: Ph-1 tankers ~1.1 MGD/day; Ph-2 pipeline feasibility started
+49,Y,2,Oct 25: Ph-1 tankers ~1.1 MGD/day; Ph-2 pipeline feasibility started
+49,Y,26,Feb 26: tanker reliance ended (SKD line restored)
+49,Y,3,3 Jul 26: PDWP approved
+49,Y,26,3 Jul 26: PDWP approved
+49,Y,26,"Aug 26: CDWP cleared Rs 29 Bn, 125 km"
+49,Y,29 Bn,"Aug 26: CDWP cleared Rs 29 Bn, 125 km"
+49,Y,125 km,"Aug 26: CDWP cleared Rs 29 Bn, 125 km"
+49,Y,10,10 Oct 26: ECNEC approved – exec / award awaited
+49,Y,26,10 Oct 26: ECNEC approved – exec / award awaited
+49,Y,125 km,Approved scope 125 km vs 201 km in Sep 25 PC-I – confirm coverage of Jiwani / Pishukan reservoirs
+49,Y,201 km,Approved scope 125 km vs 201 km in Sep 25 PC-I – confirm coverage of Jiwani / Pishukan reservoirs
+49,Y,25,Approved scope 125 km vs 201 km in Sep 25 PC-I – confirm coverage of Jiwani / Pishukan reservoirs
+50,Y,"37,000 AF","Storage cap of 37,000 AF"
+50,Y,2016,Const in 2016
+50,Y,7.93 Bn,Cost 7.93 Bn
+50,Y,3,High fuel cost of pumping – dedicated power feeder directed (3 Oct 26)
+50,Y,26,High fuel cost of pumping – dedicated power feeder directed (3 Oct 26)
+50,Y,26,Present Sit (Oct 26)
+50,Y,"14,500 AF","14,500 AF aval (20%) – connected"
+50,Y,20%,"14,500 AF aval (20%) – connected"
+50,Y,150 km,~150 km SKD–Gwd line restored (Feb 26)
+50,Y,26,~150 km SKD–Gwd line restored (Feb 26)
+50,Y,3.52 MGD,With Sawad: 3.52 MGD reaching Chawad Dagar Sta
+50,Y,2.5,Will suffice ~2.5-3 months
+50,Y,3,Will suffice ~2.5-3 months
+51,Y,60%,Output down 60% from Oct 25 peak – O&M / chemicals / power review req
+51,Y,25,Output down 60% from Oct 25 peak – O&M / chemicals / power review req
+51,Y,7,"7 non-func plts (Karwat, FWO, Sanghar, GIEDA, BDA Pasni & Jiwani): no published revival progress"
+51,Y,1.2 MGD,Date | Output (Cap 1.2 MGD)
+51,Y,25,Sep 25 | 0.6 MGD – Func (motor faults)
+51,Y,0.6 MGD,Sep 25 | 0.6 MGD – Func (motor faults)
+51,Y,30,30 Oct 25 | 1.006 MGD (84%)
+51,Y,25,30 Oct 25 | 1.006 MGD (84%)
+51,Y,1.006 MGD,30 Oct 25 | 1.006 MGD (84%)
+51,Y,84%,30 Oct 25 | 1.006 MGD (84%)
+51,Y,5,5 Nov 25 | Halted – technical malfunction
+51,Y,25,5 Nov 25 | Halted – technical malfunction
+51,Y,26,Jan 26 | Chemicals tender; plt part of daily network
+51,Y,26,Dec 26 | 0.40 MGD (33%)
+51,Y,0.40 MGD,Dec 26 | 0.40 MGD (33%)
+51,Y,33%,Dec 26 | 0.40 MGD (33%)
+52,Y,"33,200","Benficiaries. Tbt (Kech Valley comd area 33,200 acres); Gwd (planned pipeline)"
+52,Y,2006,Completed in 2006 under WAPDA
+52,Y,"302,000 AF","Cap ≈ 302,000 AF"
+52,Y,6.2 Bn,Proj Cost 6.2 Bn
+52,Y,26,Present Sit (Oct 26)
+52,Y,"150,000 AF","150,000 AF aval (50%) – not connected"
+52,Y,50%,"150,000 AF aval (50%) – not connected"
+52,Y,26,Tanker sup to Gwd stopped (Feb 26)
+52,Y,23.82 Bn,"Gwd pipeline: PDWP Jul → CDWP Aug (Rs 23.82 Bn, 125 km) → ECNEC 10 Oct 26"
+52,Y,125 km,"Gwd pipeline: PDWP Jul → CDWP Aug (Rs 23.82 Bn, 125 km) → ECNEC 10 Oct 26"
+52,Y,10,"Gwd pipeline: PDWP Jul → CDWP Aug (Rs 23.82 Bn, 125 km) → ECNEC 10 Oct 26"
+52,Y,26,"Gwd pipeline: PDWP Jul → CDWP Aug (Rs 23.82 Bn, 125 km) → ECNEC 10 Oct 26"
+52,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,16,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,31,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,10,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Daily Independent, 16 Feb 26;  Balochistan P&D, Jul 26;  Minute Mirror, 31 Aug 26;  Pakera, 10 Oct 26 (ECNEC)"
+52,Y,26,Updated Oct 26
+53,Y,"66,000 AF","Cap 66,000 AF (as per new PC-1)"
+53,Y,1,"Cap 66,000 AF (as per new PC-1)"
+53,Y,2022,Const started in 2022
+53,Y,2022,2022 Bln floods nec redesign of spillway
+53,Y,26,Present Sit (Oct 26)
+53,Y,40%,40% const as per new PC-1 (58% per old PC-1)
+53,Y,1,40% const as per new PC-1 (58% per old PC-1)
+53,Y,58%,40% const as per new PC-1 (58% per old PC-1)
+53,Y,1,40% const as per new PC-1 (58% per old PC-1)
+53,Y,2.23 Bn,PSDP: total cost Rs 2.23 Bn; Rs 1.75 Bn spent till Jun 25
+53,Y,1.75 Bn,PSDP: total cost Rs 2.23 Bn; Rs 1.75 Bn spent till Jun 25
+53,Y,25,PSDP: total cost Rs 2.23 Bn; Rs 1.75 Bn spent till Jun 25
+53,Y,220 Mn,Rs 220 Mn allocated in PSDP 2025-26
+53,Y,2025,Rs 220 Mn allocated in PSDP 2025-26
+53,Y,26,Rs 220 Mn allocated in PSDP 2025-26
+53,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  APP, 16 Apr 26 (PSDP)"
+53,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  APP, 16 Apr 26 (PSDP)"
+53,Y,16,"Source: Irr Dept storage map, 25 Oct 26;  APP, 16 Apr 26 (PSDP)"
+53,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  APP, 16 Apr 26 (PSDP)"
+53,Y,26,Updated Oct 26
+54,Y,2021,Const started in 2021 as part of “100 Dams proj”
+54,Y,100,Const started in 2021 as part of “100 Dams proj”
+54,Y,198 Mn,Cost 198 Mn approved cost
+54,Y,850 AF,Storage cap 850 AF
+54,Y,26,Present Sit (Oct 26)
+54,Y,40%,40% const (25 Oct 26 map)
+54,Y,25,40% const (25 Oct 26 map)
+54,Y,26,40% const (25 Oct 26 map)
+54,Y,25,"Sep 25: phy 38%, fin 34.7%"
+54,Y,38%,"Sep 25: phy 38%, fin 34.7%"
+54,Y,34.7%,"Sep 25: phy 38%, fin 34.7%"
+54,Y,25,"Source: Irr Dept storage map, 25 Oct 26"
+54,Y,26,"Source: Irr Dept storage map, 25 Oct 26"
+54,Y,26,Updated Oct 26
+55,Y,2003,"Const in 2003 by the Irrigation Department, GoB"
+55,Y,"10,588","Storage Cap 10,588 acre-feet"
+55,Y,26,Present Sit (Oct 26)
+55,Y,"1,100 AF","1,100 AF aval (10%) – connected (Sep 25: dry)"
+55,Y,10%,"1,100 AF aval (10%) – connected (Sep 25: dry)"
+55,Y,25,"1,100 AF aval (10%) – connected (Sep 25: dry)"
+55,Y,0.1 MGD,Sup 0.1 MGD for drinking & domestic use to Kulanch + irr
+55,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+55,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+55,Y,26,Updated Oct 26
+56,Y,1985,Const in 1985
+56,Y,930 AF,Storage cap: 930 AF
+56,Y,26,Present Sit (Oct 26)
+56,Y,100 AF,100 AF aval (11%) – not connected
+56,Y,11%,100 AF aval (11%) – not connected
+56,Y,0.06 MGD,Sup 0.06 MGD for drinking & domestic use to Kulanch by PHE dept
+56,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+56,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+56,Y,26,Updated Oct 26
+57,Y,2020,Const in Oct 2020
+57,Y,"17,800 AF","Cap 17,800 AF (25 Oct 26 map)"
+57,Y,25,"Cap 17,800 AF (25 Oct 26 map)"
+57,Y,26,"Cap 17,800 AF (25 Oct 26 map)"
+57,Y,500 Mn,Cost – 500 Mn
+57,Y,26,Present Sit (Oct 26)
+57,Y,"1,000 AF","1,000 AF aval (6%)"
+57,Y,6%,"1,000 AF aval (6%)"
+57,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+57,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+57,Y,26,Updated Oct 26
+58,Y,"16,000 AF","Storage cap 16,000 AF"
+58,Y,26,Upgrade / fast-tracking reported (Jan 26)
+58,Y,26,Present Sit (Oct 26)
+58,Y,"5,990 AF","5,990 AF aval (37%)"
+58,Y,37%,"5,990 AF aval (37%)"
+58,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+58,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+58,Y,27,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+58,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+58,Y,2,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+58,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+58,Y,26,Updated Oct 26
+58,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update;  Express Tribune, 18 Jan 26"
+58,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update;  Express Tribune, 18 Jan 26"
+58,Y,18,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update;  Express Tribune, 18 Jan 26"
+58,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update;  Express Tribune, 18 Jan 26"
+58,Y,26,Added Oct 26
+59,Y,7,Benficiaries. Ormara & 7 surrounding vills
+59,Y,"47,000 AF","Storage cap 47,000 AF (25 Oct 26 map)"
+59,Y,25,"Storage cap 47,000 AF (25 Oct 26 map)"
+59,Y,26,"Storage cap 47,000 AF (25 Oct 26 map)"
+59,Y,24,24” main pipeline to Ormara
+59,Y,26,Present Sit (Oct 26)
+59,Y,"31,500 AF","31,500 AF aval (67%) – connected"
+59,Y,67%,"31,500 AF aval (67%) – connected"
+59,Y,0.5 MGD,Sup 0.5 MGD to Ormara & 7 vills
+59,Y,7,Sup 0.5 MGD to Ormara & 7 vills
+59,Y,1.6 MG,Ormara storage 1.6 MG vs demand 0.8 MGD – sufficient
+59,Y,0.8 MGD,Ormara storage 1.6 MG vs demand 0.8 MGD – sufficient
+59,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+59,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+59,Y,27,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+59,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+59,Y,2,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+59,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+59,Y,26,Updated Oct 26
+59,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update;  Ormara storage brief"
+59,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update;  Ormara storage brief"
+59,Y,26,Added Oct 26
+60,Y,3,Benficiaries. Makola & 3 surrounding vills
+60,Y,396 AF,Small dam – storage cap 396 AF
+60,Y,26,Present Sit (Oct 26)
+60,Y,150 AF,150 AF aval (38%)
+60,Y,38%,150 AF aval (38%)
+60,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+60,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+60,Y,27,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+60,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+60,Y,2,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+60,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+60,Y,26,Updated Oct 26
+60,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+60,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+60,Y,26,Added Oct 26
+61,Y,"6,585 AF","Storage cap 6,585 AF"
+61,Y,26,Present Sit (Oct 26)
+61,Y,25 AF,25 AF aval (0.4%) – effectively empty
+61,Y,0.4%,25 AF aval (0.4%) – effectively empty
+61,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+61,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+61,Y,27,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+61,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+61,Y,2,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+61,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept msg, 27 Oct 26;  Daily Independent, 2 Oct 26"
+61,Y,26,Updated Oct 26
+61,Y,25,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+61,Y,26,"Source: Irr Dept storage map, 25 Oct 26;  Irr Dept dams storage update"
+61,Y,26,Added Oct 26
+62,Y,27,"Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26"
+62,Y,26,"Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26"
+62,Y,30,"Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26"
+62,Y,25,"Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26"
+62,Y,5,"Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26"
+62,Y,25,"Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26"
+62,Y,4,"Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26"
+62,Y,26,"Status source: Irr Dept msg, 27 Oct 26;  Gwadar Pro, 30 Oct 25;  APP, 5 Nov 25;  Daily Independent, 4 Jan 26"
+62,Y,26,Updated Oct 26
+62,Y,2023,Const Yr | 2023
+62,Y,23,Op duration | Since Dec 23
+62,Y,1.2 MGD,Cap | 1.2 MGD
+62,Y,0.40 MGD,Present cond | Func – 0.40 MGD (33%)
+62,Y,33%,Present cond | Func – 0.40 MGD (33%)
+62,Y,1.006 MGD,Reason for non-func | Output down from 1.006 MGD (Oct 25)
+62,Y,25,Reason for non-func | Output down from 1.006 MGD (Oct 25)
+63,Y,26,Status Oct 26: no revival / change reported in Irr Dept updates or published news
+63,Y,26,Updated Oct 26
+63,Y,2002,Const Yr | 2002
+63,Y,18,Op duration | 18 yrs
+63,Y,0.2 MGD,Cap | 0.2 MGD
+63,Y,26,"Present cond | Non Func (no change, Oct 26)"
+63,Y,1 km,loc | 1 km from Shore line
+64,Y,26,Status Oct 26: no revival / change reported in Irr Dept updates or published news
+64,Y,26,Updated Oct 26
+64,Y,2004,Const Yr | 2004
+64,Y,1,Op duration | 1 Month
+64,Y,2 MGD,Cap | 2 MGD
+64,Y,26,"Present cond | Non Func (no change, Oct 26)"
+64,Y,1.5 Bn,Revival cost | Rs 1.5 Bn-2.5 Bn
+64,Y,2.5 Bn,Revival cost | Rs 1.5 Bn-2.5 Bn
+65,Y,26,Status Oct 26: no revival / change reported in Irr Dept updates or published news
+65,Y,26,Updated Oct 26
+65,Y,2018,Const Yr | 2018
+65,Y,3,Op duration | 3 Yrs
+65,Y,0.2 MGD,Cap | 0.2 MGD
+65,Y,26,"Present cond | Non Func (no change, Oct 26)"
+65,Y,100 Mn,Revival cost | Rs. 100 Mn – 200 Mn
+65,Y,200 Mn,Revival cost | Rs. 100 Mn – 200 Mn
+66,Y,26,Status Oct 26: no revival / change reported in Irr Dept updates or published news
+66,Y,26,Updated Oct 26
+66,Y,2007,Const Yr | 2007
+66,Y,18,Op duration | 18 yrs
+66,Y,0.2 MGD,Cap | 0.2 MGD
+66,Y,26,"Present cond | Func (no change, Oct 26)"
+66,Y,1.5,loc | 1.5 Km for shore line
+67,Y,26,Status Oct 26: no revival / change reported in Irr Dept updates or published news
+67,Y,26,Updated Oct 26
+67,Y,2004,Const Yr | 2004
+67,Y,1,Op duration | 1 month
+67,Y,0.2 MGD,Cap | 0.2 MGD
+67,Y,26,"Present cond | Non Func (no change, Oct 26)"
+67,Y,25 Mn,Revival cost | Rs. 25 Mn-30 Mn
+67,Y,30 Mn,Revival cost | Rs. 25 Mn-30 Mn
+68,Y,26,Status Oct 26: no revival / change reported in Irr Dept updates or published news
+68,Y,26,Updated Oct 26
+68,Y,0.2 MGD,Cap | 0.2 MGD
+68,Y,26,"Present cond | Non Func (no change, Oct 26)"
+68,Y,150,Op cost | Rs. 150-300 Mn
+68,Y,300 Mn,Op cost | Rs. 150-300 Mn
+69,Y,26,Status Oct 26: no revival / change reported in Irr Dept updates or published news
+69,Y,26,Updated Oct 26
+69,Y,2017,Const Yr | Planned 2017
+69,Y,0.2 MGD,Cap | 0.2 MGD
+69,Y,26,"Present cond | Non Func (no change, Oct 26)"
+69,Y,150,Op cost | Rs. 150-300 Mn
+69,Y,300 Mn,Op cost | Rs. 150-300 Mn
+70,Y,26,Status Oct 26: no revival / change reported in Irr Dept updates or published news
+70,Y,26,Updated Oct 26
+70,Y,2017,Const Yr | Planned 2017
+70,Y,0.2 MGD,Cap | 0.2 MGD
+70,Y,26,"Present cond | Non Func (no change, Oct 26)"
+70,Y,150,Op cost | Rs. 150-300 Mn
+70,Y,300 Mn,Op cost | Rs. 150-300 Mn
+71,Y,25,GDA took back WS responsibility from PHED (Aug 25)
+71,Y,11 Bn,"Rs 11 Bn WS project: ~150 km tx + ~150 km distr lines, 4 tanks (10 M gln)"
+71,Y,150 km,"Rs 11 Bn WS project: ~150 km tx + ~150 km distr lines, 4 tanks (10 M gln)"
+71,Y,150 km,"Rs 11 Bn WS project: ~150 km tx + ~150 km distr lines, 4 tanks (10 M gln)"
+71,Y,4,"Rs 11 Bn WS project: ~150 km tx + ~150 km distr lines, 4 tanks (10 M gln)"
+71,Y,10,"Rs 11 Bn WS project: ~150 km tx + ~150 km distr lines, 4 tanks (10 M gln)"
+71,Y,"15,000","15,000+ house connections shifted to new sys"
+71,Y,70,Tanker ops run transparently (Rs 70 crore); Mirani tanker reliance ended
+71,Y,1,"1 Oct 26: Makran Commissioner directed joint task force (PHED, Distr/Tehsil admin, GDA) for Pasni tx"
+71,Y,26,"1 Oct 26: Makran Commissioner directed joint task force (PHED, Distr/Tehsil admin, GDA) for Pasni tx"
+71,Y,5,"5 Oct 26: GoB review of GDA – water distr improvements, resources prioritized"
+71,Y,26,"5 Oct 26: GoB review of GDA – water distr improvements, resources prioritized"
+72,Y,1,"1. Irr Dept msg 'Provn of Water to Gwd', 27 Oct 26 (unpublished)"
+72,Y,27,"1. Irr Dept msg 'Provn of Water to Gwd', 27 Oct 26 (unpublished)"
+72,Y,26,"1. Irr Dept msg 'Provn of Water to Gwd', 27 Oct 26 (unpublished)"
+72,Y,2,2. Dams Storage Update (slides 1-2)
+72,Y,1,2. Dams Storage Update (slides 1-2)
+72,Y,2,2. Dams Storage Update (slides 1-2)
+72,Y,3,"3. Gwd Water Mgmt brief, Sep 25 (baseline)"
+72,Y,25,"3. Gwd Water Mgmt brief, Sep 25 (baseline)"
+72,Y,4,"4. APP, 31 Oct 25 – Gwadar water supply efforts intensified"
+72,Y,31,"4. APP, 31 Oct 25 – Gwadar water supply efforts intensified"
+72,Y,25,"4. APP, 31 Oct 25 – Gwadar water supply efforts intensified"
+72,Y,5,"5. APP, 5 Nov 25 – Water supply continues from various sources"
+72,Y,5,"5. APP, 5 Nov 25 – Water supply continues from various sources"
+72,Y,25,"5. APP, 5 Nov 25 – Water supply continues from various sources"
+72,Y,6,"6. APP, 13 Oct 25 – Santsar–Pileri pipeline delivers results"
+72,Y,13,"6. APP, 13 Oct 25 – Santsar–Pileri pipeline delivers results"
+72,Y,25,"6. APP, 13 Oct 25 – Santsar–Pileri pipeline delivers results"
+72,Y,7,"7. Daily Independent, 13 Feb 26 – GDA media briefing on water sup"
+72,Y,13,"7. Daily Independent, 13 Feb 26 – GDA media briefing on water sup"
+72,Y,26,"7. Daily Independent, 13 Feb 26 – GDA media briefing on water sup"
+72,Y,8,"8. Daily Independent, 16 Feb 26 – GDA brings water crisis under control"
+72,Y,16,"8. Daily Independent, 16 Feb 26 – GDA brings water crisis under control"
+72,Y,26,"8. Daily Independent, 16 Feb 26 – GDA brings water crisis under control"
+72,Y,9,"9. Daily Independent, 1 Oct 26 – Gwadar reviews water supply"
+72,Y,1,"9. Daily Independent, 1 Oct 26 – Gwadar reviews water supply"
+72,Y,26,"9. Daily Independent, 1 Oct 26 – Gwadar reviews water supply"
+72,Y,10,"10. Daily Independent, 2 Oct 26 – Sawad Dam reserves decline"
+72,Y,2,"10. Daily Independent, 2 Oct 26 – Sawad Dam reserves decline"
+72,Y,26,"10. Daily Independent, 2 Oct 26 – Sawad Dam reserves decline"
+72,Y,11,"11. Daily Independent, 4 Jan 26 – GPA desalination plant operations"
+72,Y,4,"11. Daily Independent, 4 Jan 26 – GPA desalination plant operations"
+72,Y,26,"11. Daily Independent, 4 Jan 26 – GPA desalination plant operations"
+72,Y,12,"12. Gwadar Pro, 30 Oct 25 – GPA plant produces 1 M gallons/day"
+72,Y,30,"12. Gwadar Pro, 30 Oct 25 – GPA plant produces 1 M gallons/day"
+72,Y,25,"12. Gwadar Pro, 30 Oct 25 – GPA plant produces 1 M gallons/day"
+72,Y,1,"12. Gwadar Pro, 30 Oct 25 – GPA plant produces 1 M gallons/day"
+72,Y,13,"13. Balochistan P&D, Jul 26 – PDWP endorses Mirani scheme"
+72,Y,26,"13. Balochistan P&D, Jul 26 – PDWP endorses Mirani scheme"
+72,Y,14,"14. Minute Mirror, 31 Aug 26 – CDWP clears Mirani scheme (Rs 23.82 Bn)"
+72,Y,31,"14. Minute Mirror, 31 Aug 26 – CDWP clears Mirani scheme (Rs 23.82 Bn)"
+72,Y,26,"14. Minute Mirror, 31 Aug 26 – CDWP clears Mirani scheme (Rs 23.82 Bn)"
+72,Y,23.82 Bn,"14. Minute Mirror, 31 Aug 26 – CDWP clears Mirani scheme (Rs 23.82 Bn)"
+72,Y,15,"15. Pakera, 10 Oct 26 – ECNEC approves Gwadar water from Mirani"
+72,Y,10,"15. Pakera, 10 Oct 26 – ECNEC approves Gwadar water from Mirani"
+72,Y,26,"15. Pakera, 10 Oct 26 – ECNEC approves Gwadar water from Mirani"
+72,Y,16,"16. Balochistan Pulse, 8 Oct 25 – Mirani two-phase plan"
+72,Y,8,"16. Balochistan Pulse, 8 Oct 25 – Mirani two-phase plan"
+72,Y,25,"16. Balochistan Pulse, 8 Oct 25 – Mirani two-phase plan"
+72,Y,17,"17. Express Tribune, 18 Jan 26 – Running out of water"
+72,Y,18,"17. Express Tribune, 18 Jan 26 – Running out of water"
+72,Y,26,"17. Express Tribune, 18 Jan 26 – Running out of water"
+72,Y,18,"18. APP, 16 Apr 26 – Rs 5.36 Bn spent on Gwadar PSDP projects"
+72,Y,16,"18. APP, 16 Apr 26 – Rs 5.36 Bn spent on Gwadar PSDP projects"
+72,Y,26,"18. APP, 16 Apr 26 – Rs 5.36 Bn spent on Gwadar PSDP projects"
+72,Y,5.36 Bn,"18. APP, 16 Apr 26 – Rs 5.36 Bn spent on Gwadar PSDP projects"
+72,Y,19,"19. Dawn, 5 Oct 26 – Govt to fast-track Gwadar projects"
+72,Y,5,"19. Dawn, 5 Oct 26 – Govt to fast-track Gwadar projects"
+72,Y,26,"19. Dawn, 5 Oct 26 – Govt to fast-track Gwadar projects"
+73,Y,1.87 MGD,Current Sup – 1.87 MGD & Conservative Shortfall  – 1.64 MGD Ideal Shortfall 7.33 MGD
+73,Y,1.64 MGD,Current Sup – 1.87 MGD & Conservative Shortfall  – 1.64 MGD Ideal Shortfall 7.33 MGD
+73,Y,7.33 MGD,Current Sup – 1.87 MGD & Conservative Shortfall  – 1.64 MGD Ideal Shortfall 7.33 MGD
+73,Y,3.51 MGD,Conservative demand –  3.51 MGD & Ideal demand – 9.2 MGD
+73,Y,9.2 MGD,Conservative demand –  3.51 MGD & Ideal demand – 9.2 MGD
+73,Y,4.22 MGD,Conservative demand –  4.22 MGD & Ideal demand – 11.07 MGD
+73,Y,11.07 MGD,Conservative demand –  4.22 MGD & Ideal demand – 11.07 MGD
+73,Y,5.59 MGD,Conservative demand –  5.59 MGD & Ideal demand – 14.64 MGD
+73,Y,14.64 MGD,Conservative demand –  5.59 MGD & Ideal demand – 14.64 MGD
+73,Y,2025,Demand 2025
+73,Y,2030,Demand 2030
+73,Y,2035,Demand 2035
+73,Y,2030,"Gwd Master Plan - 2030 proposed ph expansion of WS sources (Ident desalination as the primary source, supplemented by dams), Proposed infras not materialized ef"
+73,Y,79.6 %,"Presently, demand - sup gap of  79.6 % exist – exacerbated by drying up of dams & lack of rainfall"
+73,Y,26,Oct 26 Update ►
+74,Y,13,Conservative Scale – 13 g/p/d & Ideal Scale 40 g/p/d as per WHO guidelines
+74,Y,40,Conservative Scale – 13 g/p/d & Ideal Scale 40 g/p/d as per WHO guidelines
+74,Y,2025,2025
+74,Y,2030,2030
+74,Y,2035,2035
+74,Y,26,Oct 26 Update ►
+74,Y,2025,Demand 2025 (MGD) |  | Demand 2030 (MGD) |  | Demand 2030 (MGD) |  | Current Sup | Current Shortfall
+74,Y,2030,Demand 2025 (MGD) |  | Demand 2030 (MGD) |  | Demand 2030 (MGD) |  | Current Sup | Current Shortfall
+74,Y,2030,Demand 2025 (MGD) |  | Demand 2030 (MGD) |  | Demand 2030 (MGD) |  | Current Sup | Current Shortfall
+74,Y,13,13 G/P/D | Ideal
+74,Y,40,40 G/P/D | Conservative13 G/P/D | Ideal
+74,Y,40,40 G/P/D | Conservative
+74,Y,13,13 G/P/D | Ideal
+74,Y,40,40 G/P/D |  |  |
+74,Y,3.51,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,9.2,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,4.22,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,11.07,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,5.59,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,14.64,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,1.87,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,1.64,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,7.33,3.51 | 9.2 | 4.22 | 11.07 | 5.59 | 14.64 | 1.87 | 1.64 | 7.33
+74,Y,79.6%,(79.6%)
+75,Y,1.86%,Total Water Demand is calc for population based on growth baseline growth 1.86%
+75,Y,"52,860","*Water Demand for Agven & Henging factory is 52,860 gln/ day (Approx)"
+75,Y,2025,| Year | 2025 | 2030 | 2035 | Current Sup | Current Shortfall
+75,Y,2030,| Year | 2025 | 2030 | 2035 | Current Sup | Current Shortfall
+75,Y,2035,| Year | 2025 | 2030 | 2035 | Current Sup | Current Shortfall
+75,Y,50%,Gwd | Domestic (50%) | 1.99 | 2.40 | 3.17 | 1.6 | 0.89
+75,Y,1.99,Gwd | Domestic (50%) | 1.99 | 2.40 | 3.17 | 1.6 | 0.89
+75,Y,2.40,Gwd | Domestic (50%) | 1.99 | 2.40 | 3.17 | 1.6 | 0.89
+75,Y,3.17,Gwd | Domestic (50%) | 1.99 | 2.40 | 3.17 | 1.6 | 0.89
+75,Y,1.6,Gwd | Domestic (50%) | 1.99 | 2.40 | 3.17 | 1.6 | 0.89
+75,Y,0.89,Gwd | Domestic (50%) | 1.99 | 2.40 | 3.17 | 1.6 | 0.89
+75,Y,0.30,| Industrial | 0.30 | 0.36 | 0.48 |  |
+75,Y,0.36,| Industrial | 0.30 | 0.36 | 0.48 |  |
+75,Y,0.48,| Industrial | 0.30 | 0.36 | 0.48 |  |
+75,Y,15%,| Commercial (15%) | 0.20 | 0.24 | 0.32 |  |
+75,Y,0.20,| Commercial (15%) | 0.20 | 0.24 | 0.32 |  |
+75,Y,0.24,| Commercial (15%) | 0.20 | 0.24 | 0.32 |  |
+75,Y,0.32,| Commercial (15%) | 0.20 | 0.24 | 0.32 |  |
+75,Y,2.49,| Total Water Demand | 2.49 | 3.00 | 3.97 |  |
+75,Y,3.00,| Total Water Demand | 2.49 | 3.00 | 3.97 |  |
+75,Y,3.97,| Total Water Demand | 2.49 | 3.00 | 3.97 |  |
+75,Y,50%,Jiwani | Domestic (50%) | 0.47 | 0.57 | 0.75 | - | 0.64
+75,Y,0.47,Jiwani | Domestic (50%) | 0.47 | 0.57 | 0.75 | - | 0.64
+75,Y,0.57,Jiwani | Domestic (50%) | 0.47 | 0.57 | 0.75 | - | 0.64
+75,Y,0.75,Jiwani | Domestic (50%) | 0.47 | 0.57 | 0.75 | - | 0.64
+75,Y,0.64,Jiwani | Domestic (50%) | 0.47 | 0.57 | 0.75 | - | 0.64
+75,Y,0.10,| Industrial | 0.10 | 0.12 | 0.16 |  |
+75,Y,0.12,| Industrial | 0.10 | 0.12 | 0.16 |  |
+75,Y,0.16,| Industrial | 0.10 | 0.12 | 0.16 |  |
+75,Y,15%,| Commercial (15%) | 0.07 | 0.08 | 0.11 |  |
+75,Y,0.07,| Commercial (15%) | 0.07 | 0.08 | 0.11 |  |
+75,Y,0.08,| Commercial (15%) | 0.07 | 0.08 | 0.11 |  |
+75,Y,0.11,| Commercial (15%) | 0.07 | 0.08 | 0.11 |  |
+75,Y,0.64,| Total Water Demand | 0.64 | 0.77 | 1.02 |  |
+75,Y,0.77,| Total Water Demand | 0.64 | 0.77 | 1.02 |  |
+75,Y,1.02,| Total Water Demand | 0.64 | 0.77 | 1.02 |  |
+75,Y,50%,Sunstar | Domestic (50%) | 0.28 | 0.33 | 0.44 | 0.27 | 0.11
+75,Y,0.28,Sunstar | Domestic (50%) | 0.28 | 0.33 | 0.44 | 0.27 | 0.11
+75,Y,0.33,Sunstar | Domestic (50%) | 0.28 | 0.33 | 0.44 | 0.27 | 0.11
+75,Y,0.44,Sunstar | Domestic (50%) | 0.28 | 0.33 | 0.44 | 0.27 | 0.11
+75,Y,0.27,Sunstar | Domestic (50%) | 0.28 | 0.33 | 0.44 | 0.27 | 0.11
+75,Y,0.11,Sunstar | Domestic (50%) | 0.28 | 0.33 | 0.44 | 0.27 | 0.11
+75,Y,0.06,| Industrial | 0.06 | 0.07 | 0.10 |  |
+75,Y,0.07,| Industrial | 0.06 | 0.07 | 0.10 |  |
+75,Y,0.10,| Industrial | 0.06 | 0.07 | 0.10 |  |
+75,Y,15%,| Commercial (15%) | 0.04 | 0.05 | 0.06 |  |
+75,Y,0.04,| Commercial (15%) | 0.04 | 0.05 | 0.06 |  |
+75,Y,0.05,| Commercial (15%) | 0.04 | 0.05 | 0.06 |  |
+75,Y,0.06,| Commercial (15%) | 0.04 | 0.05 | 0.06 |  |
+75,Y,0.38,| Total Water Demand | 0.38 | 0.45 | 0.60 |  |
+75,Y,0.45,| Total Water Demand | 0.38 | 0.45 | 0.60 |  |
+75,Y,0.60,| Total Water Demand | 0.38 | 0.45 | 0.60 |  |
+75,Y,3.51,G Total |  | 3.51 | 4.22 | 5.59 | 1.87 | 1.64
+75,Y,4.22,G Total |  | 3.51 | 4.22 | 5.59 | 1.87 | 1.64
+75,Y,5.59,G Total |  | 3.51 | 4.22 | 5.59 | 1.87 | 1.64
+75,Y,1.87,G Total |  | 3.51 | 4.22 | 5.59 | 1.87 | 1.64
+75,Y,1.64,G Total |  | 3.51 | 4.22 | 5.59 | 1.87 | 1.64
+76,Y,1.86%,Total Water Demand is calc for population based on growth baseline growth 1.86%
+76,Y,"52,860","*Water Demand for Agven & Henging factory is 52,860 gln/ day (Approx)"
+76,Y,2025,| Year | 2025 | 2030 | 2035 | Current Sup | Current Shortfall
+76,Y,2030,| Year | 2025 | 2030 | 2035 | Current Sup | Current Shortfall
+76,Y,2035,| Year | 2025 | 2030 | 2035 | Current Sup | Current Shortfall
+76,Y,50%,Gwd | Domestic (50%) | 6.12 | 7.38 | 9.75 | 1.6 | 5.02
+76,Y,6.12,Gwd | Domestic (50%) | 6.12 | 7.38 | 9.75 | 1.6 | 5.02
+76,Y,7.38,Gwd | Domestic (50%) | 6.12 | 7.38 | 9.75 | 1.6 | 5.02
+76,Y,9.75,Gwd | Domestic (50%) | 6.12 | 7.38 | 9.75 | 1.6 | 5.02
+76,Y,1.6,Gwd | Domestic (50%) | 6.12 | 7.38 | 9.75 | 1.6 | 5.02
+76,Y,5.02,Gwd | Domestic (50%) | 6.12 | 7.38 | 9.75 | 1.6 | 5.02
+76,Y,0.30,| Industrial | 0.30 | 0.36 | 0.48 |  |
+76,Y,0.36,| Industrial | 0.30 | 0.36 | 0.48 |  |
+76,Y,0.48,| Industrial | 0.30 | 0.36 | 0.48 |  |
+76,Y,0.20,| Commercial | 0.20 | 0.24 | 0.32 |  |
+76,Y,0.24,| Commercial | 0.20 | 0.24 | 0.32 |  |
+76,Y,0.32,| Commercial | 0.20 | 0.24 | 0.32 |  |
+76,Y,6.62,| Total Water Demand | 6.62 | 7.98 | 10.55 |  |
+76,Y,7.98,| Total Water Demand | 6.62 | 7.98 | 10.55 |  |
+76,Y,10.55,| Total Water Demand | 6.62 | 7.98 | 10.55 |  |
+76,Y,50%,Jiwani | Domestic (50%) | 1.45 | 1.75 | 2.31 | - | 1.61
+76,Y,1.45,Jiwani | Domestic (50%) | 1.45 | 1.75 | 2.31 | - | 1.61
+76,Y,1.75,Jiwani | Domestic (50%) | 1.45 | 1.75 | 2.31 | - | 1.61
+76,Y,2.31,Jiwani | Domestic (50%) | 1.45 | 1.75 | 2.31 | - | 1.61
+76,Y,1.61,Jiwani | Domestic (50%) | 1.45 | 1.75 | 2.31 | - | 1.61
+76,Y,0.10,| Industrial | 0.10 | 0.12 | 0.16 |  |
+76,Y,0.12,| Industrial | 0.10 | 0.12 | 0.16 |  |
+76,Y,0.16,| Industrial | 0.10 | 0.12 | 0.16 |  |
+76,Y,15%,| Commercial (15%) | 0.07 | 0.08 | 0.11 |  |
+76,Y,0.07,| Commercial (15%) | 0.07 | 0.08 | 0.11 |  |
+76,Y,0.08,| Commercial (15%) | 0.07 | 0.08 | 0.11 |  |
+76,Y,0.11,| Commercial (15%) | 0.07 | 0.08 | 0.11 |  |
+76,Y,1.61,| Total Water Demand | 1.61 | 1.95 | 2.57 |  |
+76,Y,1.95,| Total Water Demand | 1.61 | 1.95 | 2.57 |  |
+76,Y,2.57,| Total Water Demand | 1.61 | 1.95 | 2.57 |  |
+76,Y,50%,Sunstar | Domestic (50%) | 0.86 | 1.02 | 1.35 | 0.27 | 0.69
+76,Y,0.86,Sunstar | Domestic (50%) | 0.86 | 1.02 | 1.35 | 0.27 | 0.69
+76,Y,1.02,Sunstar | Domestic (50%) | 0.86 | 1.02 | 1.35 | 0.27 | 0.69
+76,Y,1.35,Sunstar | Domestic (50%) | 0.86 | 1.02 | 1.35 | 0.27 | 0.69
+76,Y,0.27,Sunstar | Domestic (50%) | 0.86 | 1.02 | 1.35 | 0.27 | 0.69
+76,Y,0.69,Sunstar | Domestic (50%) | 0.86 | 1.02 | 1.35 | 0.27 | 0.69
+76,Y,0.06,| Industrial | 0.06 | 0.07 | 0.10 |  |
+76,Y,0.07,| Industrial | 0.06 | 0.07 | 0.10 |  |
+76,Y,0.10,| Industrial | 0.06 | 0.07 | 0.10 |  |
+76,Y,15%,| Commercial (15%) | 0.04 | 0.05 | 0.06 |  |
+76,Y,0.04,| Commercial (15%) | 0.04 | 0.05 | 0.06 |  |
+76,Y,0.05,| Commercial (15%) | 0.04 | 0.05 | 0.06 |  |
+76,Y,0.06,| Commercial (15%) | 0.04 | 0.05 | 0.06 |  |
+76,Y,0.96,| Total Water Demand | 0.96 | 1.14 | 1.51 |  |
+76,Y,1.14,| Total Water Demand | 0.96 | 1.14 | 1.51 |  |
+76,Y,1.51,| Total Water Demand | 0.96 | 1.14 | 1.51 |  |
+76,Y,9.20,G Total |  | 9.20 | 11.07 | 14.64 | 1.87 | 7.33
+76,Y,11.07,G Total |  | 9.20 | 11.07 | 14.64 | 1.87 | 7.33
+76,Y,14.64,G Total |  | 9.20 | 11.07 | 14.64 | 1.87 | 7.33
+76,Y,1.87,G Total |  | 9.20 | 11.07 | 14.64 | 1.87 | 7.33
+76,Y,7.33,G Total |  | 9.20 | 11.07 | 14.64 | 1.87 | 7.33
+77,Y,1.87 MGD,Current sup is 1.87 MGD with Akra Sawad & Belar Dried Up
+77,Y,26,Oct 26 Update ►
+77,Y,1,1. | Akra Dam | - | -
+77,Y,2,2. | SKD | 1.0 | 1.0 MGD Gwd
+77,Y,1.0,2. | SKD | 1.0 | 1.0 MGD Gwd
+77,Y,1.0 MGD,2. | SKD | 1.0 | 1.0 MGD Gwd
+77,Y,3,3. | Sawad Dam | - | -
+77,Y,4,4. | Belar Dam | - | -
+77,Y,5,5. | Sunstar Wells | 0.27 | 0.27 MGD locally & Jiwani
+77,Y,0.27,5. | Sunstar Wells | 0.27 | 0.27 MGD locally & Jiwani
+77,Y,0.27 MGD,5. | Sunstar Wells | 0.27 | 0.27 MGD locally & Jiwani
+77,Y,6,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+77,Y,0.6,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+77,Y,0.6 MGD,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+77,Y,1.87,Total |  | 1.87 |
+78,Y,57000 AF,57000 AF
+78,Y,"302,000 AF","302,000 AF"
+78,Y,"150,000 AF","150,000 AF"
+78,Y,8000 AF,8000 AF
+78,Y,"10,588 AF","10,588 AF"
+78,Y,"47,000 AF","47,000 AF"
+78,Y,"37,000 AF","37,000 AF"
+78,Y,"18,000 AF","18,000 AF"
+78,Y,730 AF,730 AF
+78,Y,38%,UNDER CONST 38%
+78,Y,9,Total 9 x Dams which can influence WS in Gwd  (7 Large & 2 small dams) – incl Mirani
+78,Y,7,Total 9 x Dams which can influence WS in Gwd  (7 Large & 2 small dams) – incl Mirani
+78,Y,2,Total 9 x Dams which can influence WS in Gwd  (7 Large & 2 small dams) – incl Mirani
+78,Y,930 AF,930 AF
+78,Y,0.6 MGD,0.6 MGD
+78,Y,0.6 MGD,Sunstar Sub Surface Aquifer has the potential of 0.6 MGD
+78,Y,"17,800 AF","17,800 AF"
+78,Y,11,11”
+78,Y,11,11”
+78,Y,11,11”
+78,Y,38,38 Km
+78,Y,42,42 Km
+78,Y,61,61 Km
+78,Y,32,32 Km
+78,Y,42,42 Km
+78,Y,18,18”
+78,Y,19.5,19.5”
+78,Y,28,28”
+78,Y,9,9”
+78,Y,9,9”
+78,Y,82,82 Km
+78,Y,67,67 Km
+78,Y,84,84 Km
+78,Y,42,42 Km
+78,Y,275,"275 Kms pipeline is already laid, 42 km is under const and PC-I fwd for 173 km pipeline"
+78,Y,42 km,"275 Kms pipeline is already laid, 42 km is under const and PC-I fwd for 173 km pipeline"
+78,Y,173 km,"275 Kms pipeline is already laid, 42 km is under const and PC-I fwd for 173 km pipeline"
+78,Y,26,Oct 26 Update ►
+79,Y,0.2 MGD,0.2 MGD
+79,Y,0.2 MGD,0.2 MGD
+79,Y,0.2 MGD,0.2 MGD
+79,Y,0.2 MGD,0.2 MGD
+79,Y,2 MGD,2 MGD
+79,Y,0.2 MGD,0.2 MGD
+79,Y,0.2 MGD,0.2 MGD
+79,Y,0.2 MGD,0.2 MGD
+79,Y,0.6,0.6/1.2 MGD
+79,Y,1.2 MGD,0.6/1.2 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.75 MGD,0.75 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,0.5 MGD,0.5 MGD
+79,Y,9,"9 x existing Desalination Plts in Gwd Dist - 2 x func (0.8 MGD), 3 x non func (0.6 MGD)  & 4 x Abandoned (2.6 MGD)"
+79,Y,2,"9 x existing Desalination Plts in Gwd Dist - 2 x func (0.8 MGD), 3 x non func (0.6 MGD)  & 4 x Abandoned (2.6 MGD)"
+79,Y,0.8 MGD,"9 x existing Desalination Plts in Gwd Dist - 2 x func (0.8 MGD), 3 x non func (0.6 MGD)  & 4 x Abandoned (2.6 MGD)"
+79,Y,3,"9 x existing Desalination Plts in Gwd Dist - 2 x func (0.8 MGD), 3 x non func (0.6 MGD)  & 4 x Abandoned (2.6 MGD)"
+79,Y,0.6 MGD,"9 x existing Desalination Plts in Gwd Dist - 2 x func (0.8 MGD), 3 x non func (0.6 MGD)  & 4 x Abandoned (2.6 MGD)"
+79,Y,4,"9 x existing Desalination Plts in Gwd Dist - 2 x func (0.8 MGD), 3 x non func (0.6 MGD)  & 4 x Abandoned (2.6 MGD)"
+79,Y,2.6 MGD,"9 x existing Desalination Plts in Gwd Dist - 2 x func (0.8 MGD), 3 x non func (0.6 MGD)  & 4 x Abandoned (2.6 MGD)"
+79,Y,11,11 x New Desalination Plts (Cap 5.75 MGD) are planned in future
+79,Y,5.75 MGD,11 x New Desalination Plts (Cap 5.75 MGD) are planned in future
+79,Y,26,Oct 26 Update ►
+80,Y,2002,Const Yr | 2002
+80,Y,18,Op duration | 18 yrs
+80,Y,0.2 MGD,Cap | 0.2 MGD
+80,Y,1 km,loc | 1 km from Shore line
+81,Y,2004,Const Yr | 2004
+81,Y,1,Op duration | 1 Month
+81,Y,2 MGD,Cap | 2 MGD
+81,Y,1.5 Bn,Revival cost | Rs 1.5 Bn-2.5 Bn
+81,Y,2.5 Bn,Revival cost | Rs 1.5 Bn-2.5 Bn
+82,Y,2018,Const Yr | 2018
+82,Y,3,Op duration | 3 Yrs
+82,Y,0.2 MGD,Cap | 0.2 MGD
+82,Y,100 Mn,Revival cost | Rs. 100 Mn – 200 Mn
+82,Y,200 Mn,Revival cost | Rs. 100 Mn – 200 Mn
+83,Y,26,Oct 26 Update ►
+83,Y,2023,Const Yr | 2023
+83,Y,3,Op duration | 3 Month
+83,Y,1.2 MGD,Cap | 1.2 MGD
+84,Y,2007,Const Yr | 2007
+84,Y,18,Op duration | 18 yrs
+84,Y,0.2 MGD,Cap | 0.2 MGD
+84,Y,1.5,loc | 1.5 Km for shore line
+85,Y,2004,Const Yr | 2004
+85,Y,1,Op duration | 1 month
+85,Y,0.2 MGD,Cap | 0.2 MGD
+85,Y,25 Mn,Revival cost | Rs. 25 Mn-30 Mn
+85,Y,30 Mn,Revival cost | Rs. 25 Mn-30 Mn
+86,Y,0.2 MGD,Cap | 0.2 MGD
+86,Y,150,Op cost | Rs. 150-300 Mn
+86,Y,300 Mn,Op cost | Rs. 150-300 Mn
+87,Y,2017,Const Yr | Planned 2017
+87,Y,0.2 MGD,Cap | 0.2 MGD
+87,Y,150,Op cost | Rs. 150-300 Mn
+87,Y,300 Mn,Op cost | Rs. 150-300 Mn
+88,Y,2017,Const Yr | Planned 2017
+88,Y,0.2 MGD,Cap | 0.2 MGD
+88,Y,150,Op cost | Rs. 150-300 Mn
+88,Y,300 Mn,Op cost | Rs. 150-300 Mn
+89,Y,"66,000","Cap (66,000 acre-ft)"
+89,Y,2022,Const started in 2022
+89,Y,"2,630 Mn","Cost 2,630 Mn; Rs. 1,750 Mn released till date"
+89,Y,"1,750 Mn","Cost 2,630 Mn; Rs. 1,750 Mn released till date"
+89,Y,"2,630 Mn","Proj cost inc from Rs. 2,630 Mn to Rs. 7,500 Mn"
+89,Y,"7,500 Mn","Proj cost inc from Rs. 2,630 Mn to Rs. 7,500 Mn"
+89,Y,2022,2022 Bln floods nec redesign of spillway
+89,Y,58%,58% of const completed to date (35% as per new PC-1)
+89,Y,35%,58% of const completed to date (35% as per new PC-1)
+89,Y,1,58% of const completed to date (35% as per new PC-1)
+89,Y,26,Oct 26 Update ►
+90,Y,1995,The Akra Dam was const in 1995
+90,Y,"8,000","The dam's original storage capacity has been reduced to 8,000 Acre-Feet (AF) because of silting the build up of sediments in the reservoir"
+90,Y,26,Oct 26 Update ►
+91,Y,2021,Const started in 2021 as part of 100 Dams proj”
+91,Y,100,Const started in 2021 as part of 100 Dams proj”
+91,Y,198 Mn,Cost 198 Mn approved cost
+91,Y,38%,Phy Progress		38%
+91,Y,34.7%,Fin progress		34.7%
+92,Y,"33,200","Benficiaries. Tbt (Kech Valley comd area 33,200acres)"
+92,Y,2006,Completed in 2006 under WAPDA
+92,Y,"302,000 AF","Cap≈ 302,000 AF"
+92,Y,6.2 Bn,Proj Cost 6.2 Bn
+92,Y,26,Oct 26 Update ►
+93,Y,2003,"Const in 2003 by the Irrigation Department, GoB"
+93,Y,"10,588","Storage Cap 10,588 acre-feet"
+94,Y,2017,Const in 2017
+94,Y,"45,000","Storage cap 45,000 acre-feet"
+94,Y,2 Bn,Proj Cost - 2 Bn
+94,Y,26,Oct 26 Update ►
+95,Y,1985,Const in 1985
+95,Y,930 AF,storage cap: 930 AF
+96,Y,2020,Const in Oct 2020
+96,Y,"16,000 AF","Cap (16,000 AF)"
+96,Y,500 Mn,Cost – 500 Mn
+97,Y,"37,000 AF","Storage cap of 37,000 AF"
+97,Y,2016,Const in 2016
+97,Y,7.93 Bn,Cost 7.93 Bn
+97,Y,1 MGD,1 MGD Water being tx to GWG through pipeline
+97,Y,26,Oct 26 Update ►
+98,Y,0.6 MGD,Sunstar Aquifer0.6 MGD
+98,Y,0.6 MGD,Total potential of Sunstar Aquifer – 0.6 MGD
+98,Y,0.5 MGD,Total Cap | 0.5 MGD
+99,Y,60%,Existing desalination facilities (GPA Plt) – operating at 60% cap
+99,Y,26,Oct 26 Update ►
+100,Y,2025,WAY FWD – MAIN EFFORT 2025
+100,Y,0.6 MGD,"Water tx from Sunstar be inc to max 0.6 MGD  (Inc - 0.35 MGD) , 3 Months"
+100,Y,0.35 MGD,"Water tx from Sunstar be inc to max 0.6 MGD  (Inc - 0.35 MGD) , 3 Months"
+100,Y,3,"Water tx from Sunstar be inc to max 0.6 MGD  (Inc - 0.35 MGD) , 3 Months"
+100,Y,2.5 MGD,"Water tx from SKD be inc to max 2.5 MGD (Inc – 1.5 MGD), 1 Month"
+100,Y,1.5 MGD,"Water tx from SKD be inc to max 2.5 MGD (Inc – 1.5 MGD), 1 Month"
+100,Y,1,"Water tx from SKD be inc to max 2.5 MGD (Inc – 1.5 MGD), 1 Month"
+100,Y,7.0 MGD,"Instl of 7.0 MGD tx Pipeline with booster stas from Mirani Dam to Gwd , 1.5 years"
+100,Y,1.5,"Instl of 7.0 MGD tx Pipeline with booster stas from Mirani Dam to Gwd , 1.5 years"
+100,Y,3,Imed revitalization of 3/ 7 non func desalination plts – Cap 0.6 MGD (GIEDA & 2 x BDA plts); 6 – 8 Months
+100,Y,7,Imed revitalization of 3/ 7 non func desalination plts – Cap 0.6 MGD (GIEDA & 2 x BDA plts); 6 – 8 Months
+100,Y,0.6 MGD,Imed revitalization of 3/ 7 non func desalination plts – Cap 0.6 MGD (GIEDA & 2 x BDA plts); 6 – 8 Months
+100,Y,2,Imed revitalization of 3/ 7 non func desalination plts – Cap 0.6 MGD (GIEDA & 2 x BDA plts); 6 – 8 Months
+100,Y,6,Imed revitalization of 3/ 7 non func desalination plts – Cap 0.6 MGD (GIEDA & 2 x BDA plts); 6 – 8 Months
+100,Y,8,Imed revitalization of 3/ 7 non func desalination plts – Cap 0.6 MGD (GIEDA & 2 x BDA plts); 6 – 8 Months
+100,Y,26,Oct 26 Update ►
+100,Y,9.2 MGD,Total Demand– 9.2 MGD | Sup – 1.87 MGD | Inc in Sup – 9.45 MGD
+100,Y,1.87 MGD,Total Demand– 9.2 MGD | Sup – 1.87 MGD | Inc in Sup – 9.45 MGD
+100,Y,9.45 MGD,Total Demand– 9.2 MGD | Sup – 1.87 MGD | Inc in Sup – 9.45 MGD
+101,Y,2030,WAY FWD - MID TERM 2030
+101,Y,6,Pursue Instl of 6/11 x Planned Desalination plts (Cap – 3.25 MGD)
+101,Y,11,Pursue Instl of 6/11 x Planned Desalination plts (Cap – 3.25 MGD)
+101,Y,3.25 MGD,Pursue Instl of 6/11 x Planned Desalination plts (Cap – 3.25 MGD)
+101,Y,26,Oct 26 Update ►
+101,Y,11.07 MGD,Total Demand– 11.07 MGD | Sup – 9.7 MGD | Inc in Sup – 3.25 MGD
+101,Y,9.7 MGD,Total Demand– 11.07 MGD | Sup – 9.7 MGD | Inc in Sup – 3.25 MGD
+101,Y,3.25 MGD,Total Demand– 11.07 MGD | Sup – 9.7 MGD | Inc in Sup – 3.25 MGD
+102,Y,2035,WAY FWD - LONG TERM 2035
+102,Y,0.8 MGD,"Recharging of Akra (0.8 MGD), Sawad (3.5 MGD) will add 4.3 MGD in sup"
+102,Y,3.5 MGD,"Recharging of Akra (0.8 MGD), Sawad (3.5 MGD) will add 4.3 MGD in sup"
+102,Y,4.3 MGD,"Recharging of Akra (0.8 MGD), Sawad (3.5 MGD) will add 4.3 MGD in sup"
+102,Y,5,"Instl of remaining 5/11 x Planned Desalination plts (Cap – 2.75 MGD), industries be bound to consume water from desalination plts"
+102,Y,11,"Instl of remaining 5/11 x Planned Desalination plts (Cap – 2.75 MGD), industries be bound to consume water from desalination plts"
+102,Y,2.75 MGD,"Instl of remaining 5/11 x Planned Desalination plts (Cap – 2.75 MGD), industries be bound to consume water from desalination plts"
+102,Y,26,Oct 26 Update ►
+102,Y,14.64 MGD,Total Demand– 14.64 MGD | Sup – 12.95 MGD | Inc in Sup – 2.75 MGD
+102,Y,12.95 MGD,Total Demand– 14.64 MGD | Sup – 12.95 MGD | Inc in Sup – 2.75 MGD
+102,Y,2.75 MGD,Total Demand– 14.64 MGD | Sup – 12.95 MGD | Inc in Sup – 2.75 MGD
+103,Y,2025,TOTAL WATER SUP – 2025
+103,Y,26,Oct 26 Update ►
+103,Y,1,1 | SKD | 1.0 | 1.0 MGD Gwd
+103,Y,1.0,1 | SKD | 1.0 | 1.0 MGD Gwd
+103,Y,1.0 MGD,1 | SKD | 1.0 | 1.0 MGD Gwd
+103,Y,2,2 | Sunstar Wells | 0.27 | 0.27 MGD locally & Jiwani
+103,Y,0.27,2 | Sunstar Wells | 0.27 | 0.27 MGD locally & Jiwani
+103,Y,0.27 MGD,2 | Sunstar Wells | 0.27 | 0.27 MGD locally & Jiwani
+103,Y,3,3 | Desalination Plt | 0.6 | 0.6 MGD Gwd
+103,Y,0.6,3 | Desalination Plt | 0.6 | 0.6 MGD Gwd
+103,Y,0.6 MGD,3 | Desalination Plt | 0.6 | 0.6 MGD Gwd
+103,Y,1.87,Total |  | 1.87 |
+104,Y,2030,TOTAL WATER SUP – 2030
+104,Y,26,Oct 26 Update ►
+104,Y,1,1. | 3 x Revitalized Desalination Plts | 0.6 | -
+104,Y,3,1. | 3 x Revitalized Desalination Plts | 0.6 | -
+104,Y,0.6,1. | 3 x Revitalized Desalination Plts | 0.6 | -
+104,Y,2,2. | SKD | 2.0 | 1.0 MGD Gwd
+104,Y,2.0,2. | SKD | 2.0 | 1.0 MGD Gwd
+104,Y,1.0 MGD,2. | SKD | 2.0 | 1.0 MGD Gwd
+104,Y,3,3. | Mirani | 6.0 | -
+104,Y,6.0,3. | Mirani | 6.0 | -
+104,Y,5,5. | Sunstar Wells | 0.5 | 0.27 MGD locally & Jiwani
+104,Y,0.5,5. | Sunstar Wells | 0.5 | 0.27 MGD locally & Jiwani
+104,Y,0.27 MGD,5. | Sunstar Wells | 0.5 | 0.27 MGD locally & Jiwani
+104,Y,6,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+104,Y,0.6,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+104,Y,0.6 MGD,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+104,Y,9.7,Total |  | 9.7 |
+105,Y,2035,TOTAL WATER SUP – 2035
+105,Y,26,Oct 26 Update ►
+105,Y,1,1. | 3 x Revitalized Desalination Plts | 0.6 | -
+105,Y,3,1. | 3 x Revitalized Desalination Plts | 0.6 | -
+105,Y,0.6,1. | 3 x Revitalized Desalination Plts | 0.6 | -
+105,Y,2,2. | SKD | 2.0 | 1.0 MGD Gwd
+105,Y,2.0,2. | SKD | 2.0 | 1.0 MGD Gwd
+105,Y,1.0 MGD,2. | SKD | 2.0 | 1.0 MGD Gwd
+105,Y,3,3. | Mirani | 6.0 | -
+105,Y,6.0,3. | Mirani | 6.0 | -
+105,Y,5,5. | Sunstar Wells | 0.5 | 0.27 MGD locally & Jiwani
+105,Y,0.5,5. | Sunstar Wells | 0.5 | 0.27 MGD locally & Jiwani
+105,Y,0.27 MGD,5. | Sunstar Wells | 0.5 | 0.27 MGD locally & Jiwani
+105,Y,6,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+105,Y,0.6,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+105,Y,0.6 MGD,6. | Desalination Plt | 0.6 | 0.6 MGD Gwd
+105,Y,7,7. | 6 x New Desalination Plts | 3.25 |
+105,Y,6,7. | 6 x New Desalination Plts | 3.25 |
+105,Y,3.25,7. | 6 x New Desalination Plts | 3.25 |
+105,Y,12.95,Total |  | 12.95 |
+106,Y,26,Oct 26 Update ►
+107,Y,26,Oct 26 Update ►
+107,Y,3,"Op Div | Executive Engineers (XENs) managing clusters of 3–4 plants assisted by SDOs, technicians, and operators"
+107,Y,4,"Op Div | Executive Engineers (XENs) managing clusters of 3–4 plants assisted by SDOs, technicians, and operators"
+108,Y,26,Oct 26 Update ►
+109,Y,26,Oct 26 Update ►
+110,Y,26,Oct 26 Update ►
+111,Y,26,Oct 26 Update ►
+111,Y,1,A-1 | Construction of Clarifiers | 115.974
+111,Y,115.974,A-1 | Construction of Clarifiers | 115.974
+111,Y,2,A-2 | Construction of Filter Beds | 61.346
+111,Y,61.346,A-2 | Construction of Filter Beds | 61.346
+111,Y,3,A-3 | Construction of Clear Water Tank | 18.821
+111,Y,18.821,A-3 | Construction of Clear Water Tank | 18.821
+111,Y,4,A-4 | Construction of Over Head Backwash Reservoir | 25.859
+111,Y,25.859,A-4 | Construction of Over Head Backwash Reservoir | 25.859
+111,Y,5,A-5 | Construction of Under Ground Fuel Tank  (2 Nos) | 3.749
+111,Y,2,A-5 | Construction of Under Ground Fuel Tank  (2 Nos) | 3.749
+111,Y,3.749,A-5 | Construction of Under Ground Fuel Tank  (2 Nos) | 3.749
+111,Y,6,"A-6 | Construction of Store, Chemical House, Generator Room (3 Units) | 6.489"
+111,Y,3,"A-6 | Construction of Store, Chemical House, Generator Room (3 Units) | 6.489"
+111,Y,6.489,"A-6 | Construction of Store, Chemical House, Generator Room (3 Units) | 6.489"
+111,Y,7,A-7 | Construction of Laboratory and Procurement of Equipments | 7.503
+111,Y,7.503,A-7 | Construction of Laboratory and Procurement of Equipments | 7.503
+111,Y,8,A-8 | Construction of Pump Sump | 2.307
+111,Y,2.307,A-8 | Construction of Pump Sump | 2.307
+111,Y,9,A-9 | Construction of Intake Chamber | 0.926
+111,Y,0.926,A-9 | Construction of Intake Chamber | 0.926
+111,Y,10,A-10 | Construction of  Rest House | 6.331
+111,Y,6.331,A-10 | Construction of  Rest House | 6.331
+111,Y,11,"A-11 | Construction of  Residences For Operation/Maintenance Supervisor, Laboratory Supervisor, Plant Manager, Building/Ground Supervisor (4 Units) | 15.793"
+111,Y,4,"A-11 | Construction of  Residences For Operation/Maintenance Supervisor, Laboratory Supervisor, Plant Manager, Building/Ground Supervisor (4 Units) | 15.793"
+111,Y,15.793,"A-11 | Construction of  Residences For Operation/Maintenance Supervisor, Laboratory Supervisor, Plant Manager, Building/Ground Supervisor (4 Units) | 15.793"
+111,Y,12,"A-12 | Construction of Quarters For Civil Technician, Lab Technician, Electronic/Instrumentation Technician, Mechanical Technician, Security Guard And Operators"
+111,Y,10,"A-12 | Construction of Quarters For Civil Technician, Lab Technician, Electronic/Instrumentation Technician, Mechanical Technician, Security Guard And Operators"
+111,Y,33.058,"A-12 | Construction of Quarters For Civil Technician, Lab Technician, Electronic/Instrumentation Technician, Mechanical Technician, Security Guard And Operators"
+111,Y,13,A-13 | Construction of Guard Room  (04 Nos) | 3.003
+111,Y,04,A-13 | Construction of Guard Room  (04 Nos) | 3.003
+111,Y,3.003,A-13 | Construction of Guard Room  (04 Nos) | 3.003
+111,Y,14,A-14 | Construction of Road From Dam Site to Treatment Plant And Inside Treatment Plant | 8.671
+111,Y,8.671,A-14 | Construction of Road From Dam Site to Treatment Plant And Inside Treatment Plant | 8.671
+111,Y,15,A-15 | Construction of Boundary Wall For Treatment Plant and Other Miscellaneou Civil Works in Treatment Plant | 7.240
+111,Y,7.240,A-15 | Construction of Boundary Wall For Treatment Plant and Other Miscellaneou Civil Works in Treatment Plant | 7.240
+111,Y,16,A-16 | Procurement And Installation  of Pumping Machinery  For Treatment Works    and Booster Station | 202.500
+111,Y,202.500,A-16 | Procurement And Installation  of Pumping Machinery  For Treatment Works    and Booster Station | 202.500
+111,Y,17,A-17 | Pumping Plant For Treatment Works and Other Miscellaneous Items | 37.806
+111,Y,37.806,A-17 | Pumping Plant For Treatment Works and Other Miscellaneous Items | 37.806
+111,Y,557.376,| SUB TOTAL A | 557.376
+111,Y,1,B-1 | Reservoir at Bosting Station & Gwadar W.Works  (Three Units) | 104.702
+111,Y,104.702,B-1 | Reservoir at Bosting Station & Gwadar W.Works  (Three Units) | 104.702
+111,Y,2,B-2 | Reservoir at Harani Bate 02 Nos | 49.253
+111,Y,02,B-2 | Reservoir at Harani Bate 02 Nos | 49.253
+111,Y,49.253,B-2 | Reservoir at Harani Bate 02 Nos | 49.253
+111,Y,3,B-3 | Reservoir at Bari Chote Balan 02 Nos | 30.690
+111,Y,02,B-3 | Reservoir at Bari Chote Balan 02 Nos | 30.690
+111,Y,30.690,B-3 | Reservoir at Bari Chote Balan 02 Nos | 30.690
+111,Y,4,"B-4 | Reservoir at Kasar Kabun, Kunchti (02 Units ) | 30.690"
+111,Y,02,"B-4 | Reservoir at Kasar Kabun, Kunchti (02 Units ) | 30.690"
+111,Y,30.690,"B-4 | Reservoir at Kasar Kabun, Kunchti (02 Units ) | 30.690"
+111,Y,5,B-5 | Reservoir at Qadir Baksh Bazar  02 Nos | 4.880
+111,Y,02,B-5 | Reservoir at Qadir Baksh Bazar  02 Nos | 4.880
+111,Y,4.880,B-5 | Reservoir at Qadir Baksh Bazar  02 Nos | 4.880
+111,Y,6,B-6 | Reservoir at Bari Chah 01 Nos | 1.200
+111,Y,01,B-6 | Reservoir at Bari Chah 01 Nos | 1.200
+111,Y,1.200,B-6 | Reservoir at Bari Chah 01 Nos | 1.200
+111,Y,7,B-7 | Reservoir at Kapar  02 Nos | 2.535
+111,Y,02,B-7 | Reservoir at Kapar  02 Nos | 2.535
+111,Y,2.535,B-7 | Reservoir at Kapar  02 Nos | 2.535
+111,Y,8,B-8 | Reservoir at Surbunder | 15.552
+111,Y,15.552,B-8 | Reservoir at Surbunder | 15.552
+111,Y,9,B-9 | Reservoir at Sunghi | 1.267
+111,Y,1.267,B-9 | Reservoir at Sunghi | 1.267
+111,Y,10,B-10 | Reservoir at Nelent | 2.574
+111,Y,2.574,B-10 | Reservoir at Nelent | 2.574
+111,Y,11,B-11 | Reservoir at Shinkar Dar | 1.267
+111,Y,1.267,B-11 | Reservoir at Shinkar Dar | 1.267
+111,Y,12,"B-12 | Reservoir at Khundan & Pushkan Kan, Pishkan & Jiwani  (05 Nos) | 12.199"
+111,Y,05,"B-12 | Reservoir at Khundan & Pushkan Kan, Pishkan & Jiwani  (05 Nos) | 12.199"
+111,Y,12.199,"B-12 | Reservoir at Khundan & Pushkan Kan, Pishkan & Jiwani  (05 Nos) | 12.199"
+111,Y,256.809,| SUB TOTAL-B | 256.809
+111,Y,1,C-1 | Procurement and Laying of Pipe Line  (201.35KM) | 18434.700
+111,Y,201.35,C-1 | Procurement and Laying of Pipe Line  (201.35KM) | 18434.700
+111,Y,18434.700,C-1 | Procurement and Laying of Pipe Line  (201.35KM) | 18434.700
+111,Y,18434.700,| SUB TOTAL-C | 18434.700
+111,Y,1,D-1 | Construction of Power Transmission Line | 132.843
+111,Y,132.843,D-1 | Construction of Power Transmission Line | 132.843
+111,Y,2,D-2 | Stand by Diesel Generators (6 Nos.) | 73.810
+111,Y,6,D-2 | Stand by Diesel Generators (6 Nos.) | 73.810
+111,Y,73.810,D-2 | Stand by Diesel Generators (6 Nos.) | 73.810
+111,Y,206.653,| SUB TOTAL-D | 206.653
+111,Y,1,E-1 | Telecommunication System for Operation and Maintenance of Pipeline | 10.140
+111,Y,10.140,E-1 | Telecommunication System for Operation and Maintenance of Pipeline | 10.140
+111,Y,10.140,| SUB TOTAL-E | 10.140
+111,Y,1,"F-1 | Land Acquiring for Treatment plant, Bosting station & Gwadar W. works | 30.200"
+111,Y,30.200,"F-1 | Land Acquiring for Treatment plant, Bosting station & Gwadar W. works | 30.200"
+111,Y,19495.879,| TOTAL (A+B+C+D+E+F) | 19495.879
+111,Y,1%,| Contigency 1% | 194.959
+111,Y,194.959,| Contigency 1% | 194.959
+111,Y,3%,| Detailed Design and Construction Supervision and Administration cost (3%) | 584.876
+111,Y,584.876,| Detailed Design and Construction Supervision and Administration cost (3%) | 584.876
+111,Y,04,| Vehicle (Double Cabin Hi Lux Revo Pickup) 04 No | 32.000
+111,Y,32.000,| Vehicle (Double Cabin Hi Lux Revo Pickup) 04 No | 32.000
+111,Y,25.000,| Environmental charges (plantation) | 25.000
+111,Y,6.5%,| Price Escalation during Construction @ 6.5% per year | 6335.87
+111,Y,6335.87,| Price Escalation during Construction @ 6.5% per year | 6335.87
+111,Y,25.000,| Project Implementation Unit Cost | 25.000
+111,Y,26693.6,| GRAND TOTAL | 26693.6
+112,Y,4.1,4.1/ 6.5 MGD to be dedicated for current domestic demand (conservative)
+112,Y,6.5 MGD,4.1/ 6.5 MGD to be dedicated for current domestic demand (conservative)
+112,Y,0.5 MGD,"Design, procurement, and instl of Reverse Osmosis (RO) units (each 0.5 MGD)"
+112,Y,26,Oct 26 Update ►
+113,Y,3,"Feasibility, Site Svy & Approvals: 3–4 months"
+113,Y,4,"Feasibility, Site Svy & Approvals: 3–4 months"
+113,Y,1,"Design, Tendering & Procurement: 1–6 months"
+113,Y,6,"Design, Tendering & Procurement: 1–6 months"
+113,Y,1,Instl & Commissioning: 1–10 months
+113,Y,10,Instl & Commissioning: 1–10 months
+113,Y,1,Total Duration: ~1 years
+113,Y,26,Oct 26 Update ►
+114,Y,2035,2035
+114,Y,2030,2030
+114,Y,26,Oct 26 Update ►
+115,Y,0.35 MGD,The existing laid pipeline consists of fol two segments with ltd capacity of 0.35 MGD flow
+115,Y,30 km,30 km of old concrete pipeline (10” Dia)
+115,Y,10,30 km of old concrete pipeline (10” Dia)
+115,Y,22.5 km,22.5 km of newly laid HDPE pipeline (8” Dia) Garok-Palleri
+115,Y,8,22.5 km of newly laid HDPE pipeline (8” Dia) Garok-Palleri
+115,Y,1.0 MGD,Sunster wells having sustainable potential of 1.0 MGD is under utilized due to ltd pipeline cap
+115,Y,0.4,"Will providing an addl 0.4-0.6 MGD in addn to already existing sup of 0.35 MGD, totaling 0.8-1.0 MGD."
+115,Y,0.6 MGD,"Will providing an addl 0.4-0.6 MGD in addn to already existing sup of 0.35 MGD, totaling 0.8-1.0 MGD."
+115,Y,0.35 MGD,"Will providing an addl 0.4-0.6 MGD in addn to already existing sup of 0.35 MGD, totaling 0.8-1.0 MGD."
+115,Y,0.8,"Will providing an addl 0.4-0.6 MGD in addn to already existing sup of 0.35 MGD, totaling 0.8-1.0 MGD."
+115,Y,1.0 MGD,"Will providing an addl 0.4-0.6 MGD in addn to already existing sup of 0.35 MGD, totaling 0.8-1.0 MGD."
+115,Y,20 Mn,20 Mn req for feasibility study
+115,Y,12,Suggested 12-14 ” dia HDP pipeline design
+115,Y,14,Suggested 12-14 ” dia HDP pipeline design
+115,Y,800 Mn,"Proj cost is around 800 Mn Pkr, under Omani grant"
+115,Y,"70,000","Expected to benefit over 70,000 residents"
+115,Y,45,New Proposed Pipeline 45 KM
+115,Y,26,Oct 26 Update ►

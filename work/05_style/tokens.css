@@ -1,0 +1,20 @@
+/* Running Dry: design tokens. Colours validated with the dataviz validator (dark mode, surface #0B2A3F). */
+@import url('fonts/fonts.css');
+:root{
+  --ocean:#0B2A3F;        /* background surface */
+  --ocean-deep:#071C2B;   /* vignette / title field */
+  --panel:#0E3550;        /* cards, lower-thirds (70% alpha over imagery) */
+  --text:#F2EDE4;         /* primary text 12.71:1 */
+  --text-2:#A9BBCB;       /* secondary text 7.52:1 */
+  --sand:#D9C29A;         /* accent, highlights 8.56:1 */
+  --source:#B9A784;       /* source lines 6.30:1 */
+  --alarm:#F0643F;        /* status: critical, used with icon/label 4.66:1 */
+  --teal:#2EC4B0;         /* status: positive / restored 6.80:1 */
+  --grid:rgba(169,187,203,.18);
+  /* categorical (supply source), fixed order, CVD-validated */
+  --c-dams:#338ced; --c-akra:#d28e05; --c-desal:#9887ef; --c-wells:#0aac23; --c-tankers:#e24d8b;
+  --serif:'Noto Serif',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+  --safe-x:96px; --safe-y:54px;
+  --t-min:42px;           /* minimum on-screen text */
+}

@@ -1,0 +1,1143 @@
+[
+ {
+  "file": "s1_1.png",
+  "slide": 1,
+  "shape_name": "Picture 3",
+  "alt": "",
+  "width": 1000,
+  "height": 824,
+  "bytes": 22124,
+  "description": "Dark brush-stroke graphic (title-slide decoration); no content",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s2_1.png",
+  "slide": 2,
+  "shape_name": "Picture 11",
+  "alt": "",
+  "width": 195,
+  "height": 204,
+  "bytes": 56769,
+  "description": "Military unit insignia: '23 Kashmir Sappers' maple-leaf badge. DO NOT USE in video",
+  "also_on_slides": [
+   3
+  ],
+  "use_in_video": "NO - insignia"
+ },
+ {
+  "file": "s2_2.png",
+  "slide": 2,
+  "shape_name": "Picture 13",
+  "alt": "",
+  "width": 143,
+  "height": 129,
+  "bytes": 27618,
+  "description": "Same '23 Kashmir Sappers' insignia, smaller. DO NOT USE",
+  "use_in_video": "NO - insignia"
+ },
+ {
+  "file": "s2_3.png",
+  "slide": 2,
+  "shape_name": "Picture 14",
+  "alt": "",
+  "width": 177,
+  "height": 160,
+  "bytes": 14049,
+  "description": "Formation emblem (red trident-like mark in grey ring). DO NOT USE",
+  "use_in_video": "NO - insignia"
+ },
+ {
+  "file": "s6_1.png",
+  "slide": 6,
+  "shape_name": "Storage Map",
+  "alt": "image.png",
+  "width": 4539,
+  "height": 1757,
+  "bytes": 13134024,
+  "description": "Irrigation Dept dam storage map of Gwadar district coast (updated 25 Oct 26): satellite basemap with callout boxes per dam, colour legend Under Const/Connected/Not Connected",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s8_1.png",
+  "slide": 8,
+  "shape_name": "Content Placeholder 5",
+  "alt": "",
+  "width": 2880,
+  "height": 1800,
+  "bytes": 612984,
+  "description": "Schematic of Gwadar city water supply network: pumping stations, tanks, pipelines on stylised coastline (Arabian Sea)",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s9_1.jpg",
+  "slide": 9,
+  "shape_name": "Dam photo",
+  "alt": "photo6.jpg",
+  "width": 1600,
+  "height": 1200,
+  "bytes": 190854,
+  "description": "Photo: Shadi Kaur Dam reservoir seen from blue-railed dam crest, water body and rocky hills",
+  "also_on_slides": [
+   48,
+   50,
+   97
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s10_1.jpg",
+  "slide": 10,
+  "shape_name": "Dam photo",
+  "alt": "photo4.jpg",
+  "width": 1280,
+  "height": 960,
+  "bytes": 188698,
+  "description": "Photo: Sawad Dam intake tower with low reservoir and exposed dry bed",
+  "also_on_slides": [
+   47,
+   94
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s11_1.jpg",
+  "slide": 11,
+  "shape_name": "Dam photo",
+  "alt": "photo2.jpg",
+  "width": 1280,
+  "height": 960,
+  "bytes": 207523,
+  "description": "Aerial photo: Shehzanik Dam construction site, embankment/road cutting through arid terrain with vehicles",
+  "also_on_slides": [
+   53,
+   89
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s13_1.png",
+  "slide": 13,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 1366,
+  "height": 768,
+  "bytes": 2092829,
+  "description": "Google Earth screenshot of Makran coast (Gwadar district) with route line; has Windows taskbar visible",
+  "also_on_slides": [
+   13,
+   13,
+   45,
+   45
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s27_1.png",
+  "slide": 27,
+  "shape_name": "Picture 5",
+  "alt": "",
+  "width": 163,
+  "height": 170,
+  "bytes": 39953,
+  "description": "'23 Kashmir Sappers' insignia (Thank-you slide). DO NOT USE",
+  "use_in_video": "NO - insignia"
+ },
+ {
+  "file": "s27_2.png",
+  "slide": 27,
+  "shape_name": "Picture 7",
+  "alt": "",
+  "width": 191,
+  "height": 186,
+  "bytes": 15082,
+  "description": "Formation emblem (Thank-you slide). DO NOT USE",
+  "use_in_video": "NO - insignia"
+ },
+ {
+  "file": "s28_1.jpg",
+  "slide": 28,
+  "shape_name": "Picture 2",
+  "alt": "G_land.png",
+  "width": 1021,
+  "height": 580,
+  "bytes": 76691,
+  "description": "Photo: Mirani Dam concrete spillway/embankment with turquoise reservoir (drone-style)",
+  "also_on_slides": [
+   49,
+   52,
+   92
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s29_1.png",
+  "slide": 29,
+  "shape_name": "Picture 8",
+  "alt": "",
+  "width": 745,
+  "height": 450,
+  "bytes": 126831,
+  "description": "Line chart image: projected population 2023-2050, baseline 1.86% vs high 3.7% growth (data in slides.json tables)",
+  "also_on_slides": [
+   29,
+   30,
+   30,
+   31,
+   31,
+   32,
+   34,
+   35,
+   35,
+   36,
+   36,
+   37,
+   38,
+   39,
+   39,
+   40,
+   40,
+   41
+  ],
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s30_1.png",
+  "slide": 30,
+  "shape_name": "Picture 36",
+  "alt": "",
+  "width": 745,
+  "height": 450,
+  "bytes": 126411,
+  "description": "Line chart image: projected population 2023-2050, baseline 1.86% vs high 3.7% growth (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s30_2.png",
+  "slide": 30,
+  "shape_name": "Picture 39",
+  "alt": "",
+  "width": 745,
+  "height": 450,
+  "bytes": 122765,
+  "description": "Line chart image: projected population 2023-2050, baseline 1.86% vs high 3.7% growth (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s31_1.png",
+  "slide": 31,
+  "shape_name": "Picture 9",
+  "alt": "",
+  "width": 745,
+  "height": 450,
+  "bytes": 124295,
+  "description": "Line chart image: projected population 2023-2050, baseline 1.86% vs high 3.7% growth (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s31_2.png",
+  "slide": 31,
+  "shape_name": "Picture 11",
+  "alt": "",
+  "width": 745,
+  "height": 450,
+  "bytes": 124701,
+  "description": "Line chart image: projected population 2023-2050, baseline 1.86% vs high 3.7% growth (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s32_1.png",
+  "slide": 32,
+  "shape_name": "Picture 8",
+  "alt": "",
+  "width": 745,
+  "height": 450,
+  "bytes": 124643,
+  "description": "Line chart image: projected population 2023-2050, baseline 1.86% vs high 3.7% growth (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s33_1.png",
+  "slide": 33,
+  "shape_name": "Picture 3",
+  "alt": "",
+  "width": 751,
+  "height": 450,
+  "bytes": 94924,
+  "description": "3D pie chart: water allocation framework Domestic 50, Industrial 20, Commercial 15, Envmt 5, Losses 10 (%)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s34_1.png",
+  "slide": 34,
+  "shape_name": "Picture 8",
+  "alt": "",
+  "width": 756,
+  "height": 450,
+  "bytes": 127762,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s35_1.png",
+  "slide": 35,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 756,
+  "height": 450,
+  "bytes": 124840,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "also_on_slides": [
+   35,
+   36,
+   36,
+   37,
+   39,
+   39,
+   40,
+   40
+  ],
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s35_3.png",
+  "slide": 35,
+  "shape_name": "Picture 9",
+  "alt": "",
+  "width": 756,
+  "height": 450,
+  "bytes": 125162,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "also_on_slides": [
+   39
+  ],
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s36_3.png",
+  "slide": 36,
+  "shape_name": "Picture 8",
+  "alt": "",
+  "width": 760,
+  "height": 450,
+  "bytes": 126986,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "also_on_slides": [
+   40
+  ],
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s36_4.png",
+  "slide": 36,
+  "shape_name": "Picture 10",
+  "alt": "",
+  "width": 760,
+  "height": 450,
+  "bytes": 125396,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "also_on_slides": [
+   40
+  ],
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s37_2.png",
+  "slide": 37,
+  "shape_name": "Picture 8",
+  "alt": "",
+  "width": 760,
+  "height": 450,
+  "bytes": 124839,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s38_1.png",
+  "slide": 38,
+  "shape_name": "Picture 22",
+  "alt": "",
+  "width": 751,
+  "height": 450,
+  "bytes": 119403,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s39_4.png",
+  "slide": 39,
+  "shape_name": "Picture 10",
+  "alt": "",
+  "width": 759,
+  "height": 450,
+  "bytes": 125628,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s39_5.png",
+  "slide": 39,
+  "shape_name": "Picture 12",
+  "alt": "",
+  "width": 759,
+  "height": 450,
+  "bytes": 125228,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s39_6.png",
+  "slide": 39,
+  "shape_name": "Picture 17",
+  "alt": "",
+  "width": 759,
+  "height": 450,
+  "bytes": 122481,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s39_7.png",
+  "slide": 39,
+  "shape_name": "Picture 22",
+  "alt": "",
+  "width": 759,
+  "height": 450,
+  "bytes": 121501,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s40_5.png",
+  "slide": 40,
+  "shape_name": "Picture 11",
+  "alt": "",
+  "width": 759,
+  "height": 450,
+  "bytes": 126108,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s40_6.png",
+  "slide": 40,
+  "shape_name": "Picture 17",
+  "alt": "",
+  "width": 759,
+  "height": 450,
+  "bytes": 121381,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s40_7.png",
+  "slide": 40,
+  "shape_name": "Picture 22",
+  "alt": "",
+  "width": 759,
+  "height": 450,
+  "bytes": 120626,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s41_1.png",
+  "slide": 41,
+  "shape_name": "Picture 10",
+  "alt": "",
+  "width": 759,
+  "height": 450,
+  "bytes": 123676,
+  "description": "Bar chart image: water demand by sector 2023-2050 (MGD), dark theme (data in slides.json tables)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s42_1.png",
+  "slide": 42,
+  "shape_name": "Picture 14",
+  "alt": "",
+  "width": 1201,
+  "height": 842,
+  "bytes": 427062,
+  "description": "Schematic map: Water supply scheme, Pasni sub-division (pipelines, tanks, wells)",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s43_1.png",
+  "slide": 43,
+  "shape_name": "Picture 3",
+  "alt": "",
+  "width": 1198,
+  "height": 842,
+  "bytes": 310091,
+  "description": "Schematic map: Water supply scheme, Ormara sub-division",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s44_1.jpg",
+  "slide": 44,
+  "shape_name": "Content Placeholder 4",
+  "alt": "",
+  "width": 2350,
+  "height": 1694,
+  "bytes": 1323222,
+  "description": "Satellite image: Jiwani / Gwadar bay coastline",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s46_1.jpg",
+  "slide": 46,
+  "shape_name": "Picture",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 141667,
+  "description": "Photo: Akra Dam reservoir area, largely dry silted bed among eroded hills",
+  "also_on_slides": [
+   90
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s51_1.jpg",
+  "slide": 51,
+  "shape_name": "Picture",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 178455,
+  "description": "Photo: GPA desalination plant, rack of reverse-osmosis membrane pressure vessels",
+  "also_on_slides": [
+   62,
+   83
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s51_2.jpg",
+  "slide": 51,
+  "shape_name": "Picture",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 119526,
+  "description": "Photo: GPA desalination plant, blue high-pressure pump motor and control panels",
+  "also_on_slides": [
+   62,
+   83
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s54_1.jpg",
+  "slide": 54,
+  "shape_name": "Picture 3",
+  "alt": "",
+  "width": 960,
+  "height": 540,
+  "bytes": 148680,
+  "description": "Photo: Surkaur Dam construction site with excavator in rocky valley",
+  "also_on_slides": [
+   91
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s55_1.png",
+  "slide": 55,
+  "shape_name": "Picture 3",
+  "alt": "",
+  "width": 1544,
+  "height": 920,
+  "bytes": 2558374,
+  "description": "Satellite image: Belar Dam reservoir in folded ridges terrain",
+  "also_on_slides": [
+   93
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s56_1.png",
+  "slide": 56,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 1164,
+  "height": 824,
+  "bytes": 1582704,
+  "description": "Satellite image: dendritic reservoir (Kanero/Shinzani dam slide), arid hills",
+  "also_on_slides": [
+   57,
+   95,
+   96
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s56_2.jpg",
+  "slide": 56,
+  "shape_name": "Picture 2",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 115769,
+  "description": "Photo: shallow reservoir water and dry flat lakebed (Kanero Dam)",
+  "also_on_slides": [
+   95
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s58_1.png",
+  "slide": 58,
+  "shape_name": "Picture 2",
+  "alt": "",
+  "width": 1500,
+  "height": 1225,
+  "bytes": 1530498,
+  "description": "Crop of Irr Dept storage map around Dosi/Shadi Kaur/Sawad callouts",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s59_1.png",
+  "slide": 59,
+  "shape_name": "Picture 2",
+  "alt": "",
+  "width": 1500,
+  "height": 1225,
+  "bytes": 1611194,
+  "description": "Crop of storage map around Basol/Makola callouts",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s60_1.png",
+  "slide": 60,
+  "shape_name": "Picture 2",
+  "alt": "",
+  "width": 1500,
+  "height": 1225,
+  "bytes": 1588767,
+  "description": "Crop of storage map around Makola Dam",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s61_1.png",
+  "slide": 61,
+  "shape_name": "Picture 2",
+  "alt": "",
+  "width": 1500,
+  "height": 1225,
+  "bytes": 1614927,
+  "description": "Crop of storage map around Rumro Dam",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s62_2.jpg",
+  "slide": 62,
+  "shape_name": "Picture 2",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 73465,
+  "description": "Photo: GPA desal plant, stainless control cabinets in clean hall",
+  "also_on_slides": [
+   83
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s62_4.jpg",
+  "slide": 62,
+  "shape_name": "Picture 5",
+  "alt": "A large green tank with pipes\n\nAI-generated content may be incorrect.",
+  "width": 1280,
+  "height": 960,
+  "bytes": 148861,
+  "description": "Photo: GPA desal plant, green pump and piping",
+  "also_on_slides": [
+   83
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s63_1.jpg",
+  "slide": 63,
+  "shape_name": "Picture 3",
+  "alt": "A building with a dirt road\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 504956,
+  "description": "Photo: GPA residential-area desal plant building exterior, dirt yard",
+  "also_on_slides": [
+   80
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s63_2.jpg",
+  "slide": 63,
+  "shape_name": "Picture 5",
+  "alt": "A machine with several cylinders\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 395384,
+  "description": "Photo: old dosing/filter units inside GPA residential plant",
+  "also_on_slides": [
+   80
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s63_3.jpg",
+  "slide": 63,
+  "shape_name": "Picture 7",
+  "alt": "A long shot of a factory\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 355817,
+  "description": "Photo: interior hall with idle RO pipework (GPA residential plant)",
+  "also_on_slides": [
+   80
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s63_4.jpg",
+  "slide": 63,
+  "shape_name": "Picture 10",
+  "alt": "A room with pipes and tanks\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 374257,
+  "description": "Photo: rows of blue filter vessels (GPA residential plant)",
+  "also_on_slides": [
+   80
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s64_1.jpg",
+  "slide": 64,
+  "shape_name": "Picture 1",
+  "alt": "A room with pipes and pipes\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 342242,
+  "description": "Photo: Karwat plant, large hall of RO pipework, dusty",
+  "also_on_slides": [
+   81
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s64_2.jpg",
+  "slide": 64,
+  "shape_name": "Picture 3",
+  "alt": "A large group of pipes in a factory\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 428339,
+  "description": "Photo: Karwat plant, membrane racks and dust-covered pipes",
+  "also_on_slides": [
+   81
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s64_3.jpg",
+  "slide": 64,
+  "shape_name": "Picture 4",
+  "alt": "A rusted metal box in a room\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 391379,
+  "description": "Photo: Karwat plant, rusted open electrical cabinet",
+  "also_on_slides": [
+   81
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s64_4.jpg",
+  "slide": 64,
+  "shape_name": "Picture 6",
+  "alt": "A group of containers in a desert\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 435763,
+  "description": "Photo: Karwat plant exterior, rusting shipping containers on shore",
+  "also_on_slides": [
+   81
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s65_1.jpg",
+  "slide": 65,
+  "shape_name": "Picture 4",
+  "alt": "A large white container next to a building\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 453813,
+  "description": "Photo: FWO plant containers and white storage tanks in open ground",
+  "also_on_slides": [
+   82
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s65_2.jpg",
+  "slide": 65,
+  "shape_name": "Picture 6",
+  "alt": "A large container in a trailer\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 358030,
+  "description": "Photo: FWO plant equipment inside container",
+  "also_on_slides": [
+   82
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s65_3.jpg",
+  "slide": 65,
+  "shape_name": "Picture 7",
+  "alt": "A large white cylindrical container\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 355666,
+  "description": "Photo: FWO white tanks labelled FWO",
+  "also_on_slides": [
+   82
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s65_4.jpg",
+  "slide": 65,
+  "shape_name": "Picture 11",
+  "alt": "A room with a door open and a blue object\n\nAI-generated content may be incorrect.",
+  "width": 1364,
+  "height": 909,
+  "bytes": 285649,
+  "description": "Photo: FWO pump inside container",
+  "also_on_slides": [
+   82
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s66_1.jpg",
+  "slide": 66,
+  "shape_name": "Picture 1",
+  "alt": "A large blue tanks in a room\n\nAI-generated content may be incorrect.",
+  "width": 1599,
+  "height": 720,
+  "bytes": 99934,
+  "description": "Photo: Golden Palm Society plant, blue vessels in hall",
+  "also_on_slides": [
+   84
+  ],
+  "use_in_video": "candidate",
+  "alt_note": "PowerPoint auto alt-text, not an AI image"
+ },
+ {
+  "file": "s66_2.jpg",
+  "slide": 66,
+  "shape_name": "Picture 3",
+  "alt": "",
+  "width": 720,
+  "height": 1599,
+  "bytes": 121985,
+  "description": "Photo: Golden Palm plant, pipe detail (portrait)",
+  "also_on_slides": [
+   84
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s66_3.jpg",
+  "slide": 66,
+  "shape_name": "Picture 4",
+  "alt": "",
+  "width": 1599,
+  "height": 720,
+  "bytes": 119270,
+  "description": "Photo: Golden Palm plant, blue tank with maker label",
+  "also_on_slides": [
+   84
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s66_4.jpg",
+  "slide": 66,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 1599,
+  "height": 720,
+  "bytes": 148496,
+  "description": "Photo: Golden Palm Society plant exterior with trees",
+  "also_on_slides": [
+   84
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s67_1.jpg",
+  "slide": 67,
+  "shape_name": "Picture 2",
+  "alt": "",
+  "width": 1364,
+  "height": 909,
+  "bytes": 353776,
+  "description": "Photo: Sanghar plant, old electrical panels",
+  "also_on_slides": [
+   85
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s67_2.jpg",
+  "slide": 67,
+  "shape_name": "Picture 5",
+  "alt": "",
+  "width": 1364,
+  "height": 909,
+  "bytes": 540228,
+  "description": "Photo: Sanghar plant building on coastal cliff with sea; small figures",
+  "also_on_slides": [
+   85
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s67_3.jpg",
+  "slide": 67,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 1364,
+  "height": 909,
+  "bytes": 412206,
+  "description": "Photo: Sanghar plant RO skids, corroded",
+  "also_on_slides": [
+   85
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s67_4.jpg",
+  "slide": 67,
+  "shape_name": "Picture 7",
+  "alt": "",
+  "width": 1364,
+  "height": 909,
+  "bytes": 437370,
+  "description": "Photo: Sanghar plant RO skid close",
+  "also_on_slides": [
+   85
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s68_1.jpg",
+  "slide": 68,
+  "shape_name": "Picture 1",
+  "alt": "",
+  "width": 1364,
+  "height": 909,
+  "bytes": 441719,
+  "description": "Photo: GIEDA/BDA containerised plant, red container in open with people (also used on BDA Pasni/Jiwani slides)",
+  "also_on_slides": [
+   70,
+   86,
+   88
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s68_2.jpg",
+  "slide": 68,
+  "shape_name": "Picture 3",
+  "alt": "",
+  "width": 1364,
+  "height": 909,
+  "bytes": 335308,
+  "description": "Photo: packed equipment bags inside container",
+  "also_on_slides": [
+   70,
+   86,
+   88
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s68_3.jpg",
+  "slide": 68,
+  "shape_name": "Picture 4",
+  "alt": "",
+  "width": 1364,
+  "height": 909,
+  "bytes": 375892,
+  "description": "Photo: RO skid inside container",
+  "also_on_slides": [
+   70,
+   86,
+   88
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s68_4.jpg",
+  "slide": 68,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 1364,
+  "height": 909,
+  "bytes": 277425,
+  "description": "Photo: large cream tank inside container",
+  "also_on_slides": [
+   70,
+   86,
+   88
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s69_1.jpg",
+  "slide": 69,
+  "shape_name": "Picture 1",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 99670,
+  "description": "Photo: Pasni BDA plant, small RO unit and tanks",
+  "also_on_slides": [
+   87
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s69_2.jpg",
+  "slide": 69,
+  "shape_name": "Picture 4",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 64372,
+  "description": "Photo: Pasni BDA plant control panels",
+  "also_on_slides": [
+   87
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s69_3.jpg",
+  "slide": 69,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 107377,
+  "description": "Photo: Pasni BDA plant RO racks with covered pump",
+  "also_on_slides": [
+   87
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s69_4.jpg",
+  "slide": 69,
+  "shape_name": "Picture 8",
+  "alt": "",
+  "width": 1280,
+  "height": 960,
+  "bytes": 76043,
+  "description": "Photo: Pasni BDA plant RO unit and tanks",
+  "also_on_slides": [
+   87
+  ],
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s78_1.png",
+  "slide": 78,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 2880,
+  "height": 1800,
+  "bytes": 773770,
+  "description": "Screenshot of Google Maps view of Makran coast (basemap for connectivity map)",
+  "also_on_slides": [
+   79
+  ],
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s98_1.png",
+  "slide": 98,
+  "shape_name": "Picture 2",
+  "alt": "",
+  "width": 1947,
+  "height": 954,
+  "bytes": 4772165,
+  "description": "Annotated satellite map: Sunstar (Suntsar) aquifer area, pipeline arrow toward Jiwani/Gwadar",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s110_1.png",
+  "slide": 110,
+  "shape_name": "Picture 4",
+  "alt": "",
+  "width": 625,
+  "height": 512,
+  "bytes": 31205,
+  "description": "Scanned PC-I extract: Mirani pipeline project schematic (pump sump -> treatment -> booster -> Gwadar)",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s110_2.png",
+  "slide": 110,
+  "shape_name": "Picture 6",
+  "alt": "",
+  "width": 452,
+  "height": 494,
+  "bytes": 28290,
+  "description": "Scanned PC-I extract: salient features table of Mirani water supply project",
+  "use_in_video": "reference only"
+ },
+ {
+  "file": "s115_1.png",
+  "slide": 115,
+  "shape_name": "Picture 4",
+  "alt": "",
+  "width": 1063,
+  "height": 540,
+  "bytes": 1361947,
+  "description": "Annotated satellite map: proposed Sunstar–Palleri direct pipeline (old vs new routes)",
+  "use_in_video": "candidate"
+ },
+ {
+  "file": "s115_2.jpg",
+  "slide": 115,
+  "shape_name": "Picture 5",
+  "alt": "WhatsApp Image 2025-12-02 at 10.14.57 AM",
+  "width": 960,
+  "height": 1280,
+  "bytes": 134695,
+  "description": "Photo (WhatsApp, 2 Dec 2025): workers laying HDPE pipeline in sandy trench",
+  "use_in_video": "candidate"
+ }
+]

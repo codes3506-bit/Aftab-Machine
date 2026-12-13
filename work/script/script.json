@@ -1,0 +1,115 @@
+{
+ "title": "Running Dry: Gwadar's Water Crisis",
+ "wpm": 145,
+ "scenes": [
+  {"id":"S01","section":"1 Cold open","lines":[
+   {"vo":"On the tenth of December, the reservoir behind Sawad Dam held about 200 acre-feet of water.","f":["F62"],"vis":"Photo s10_1 (Sawad intake tower, low water). Slow push-in 1.00 to 1.08. Lower-third: SAWAD DAM · 10 DEC 2026"},
+   {"vo":"Full, it holds 45,000. It was less than half of one percent full.","f":["F61","F125"],"vis":"Single gauge graphic over darkened photo: thin ring fills to 0.4% in alarm red; label 200 / 45,000 acre-ft"},
+   {"vo":"Officials expect it to stop supplying Gwadar city around the twentieth of December.","f":["F64"],"vis":"Date stamp types on: EXPECTED DRY · ~20 DEC 2026"},
+   {"vo":"Gwadar is a port city on the Arabian Sea, and it is running short of water to drink.","f":[],"vis":"Cut to satellite view of Gwadar peninsula (Esri imagery), slow drift"}
+  ]},
+  {"id":"S02","section":"Title","lines":[
+   {"vo":"","f":[],"vis":"Title card: RUNNING DRY / Gwadar's water crisis, 2025–2026. Music swell. Hold 5 s","hold":5}
+  ]},
+  {"id":"S03","section":"2 Where is Gwadar","lines":[
+   {"vo":"Gwadar lies on Pakistan's south-western coast, in Balochistan, close to the border with Iran.","f":["F122"],"vis":"Map zoom: Pakistan outline → Balochistan highlighted (sand) → Makran coast → Gwadar pin"},
+   {"vo":"Its deep-water port is a centrepiece of the China Pakistan Economic Corridor.","f":["F122"],"vis":"Hold on Gwadar; port marker label GWADAR PORT"},
+   {"vo":"At the 2023 census, Gwadar district had 305,160 people.","f":["F29"],"vis":"Stat tile: 305,160 · people, 2023 census (PBS)"},
+   {"vo":"At current growth, planners expect more than half a million by 2050.","f":["F31"],"vis":"Small line chart: 2023 305k → 2050 504k (baseline 1.86%/yr); dashed high-growth line 829k labelled 'if growth is 3.7%'"},
+   {"vo":"The land is arid. Apart from one aquifer at Suntsar, there is almost no drinkable groundwater.","f":["F128"],"vis":"Terrain hillshade of district (Copernicus DEM); Suntsar aquifer zone outlined in teal"},
+   {"vo":"So most of the district's water has to come from rain caught behind dams, or from the sea.","f":[],"vis":"Hillshade with seasonal river channels drawn in, flowing to coast"}
+  ]},
+  {"id":"S04","section":"3 Where the water comes from","lines":[
+   {"vo":"A dozen dams are spread across the district. Seasonal rivers fill them during the short winter rains.","f":["F38","F115"],"vis":"Dam markers pop on map one by one (real coordinates), colour = connected / not connected / under construction"},
+   {"vo":"Only some are joined to the city by pipeline. Gwadar relies mainly on two: Sawad, and Shadi Kaur near Pasni.","f":["F38","F56","F63"],"vis":"Unconnected dams dim; Sawad and Shadi Kaur glow"},
+   {"vo":"Their water travels through about 150 kilometres of pipeline to a pumping station at Chawad Dagar, and on to the city's tanks.","f":["F60"],"vis":"Animated pipeline line draws Shadi Kaur → Sawad → Chawad Dagar → Gwadar; water pulse travels along it"},
+   {"vo":"Dam storage is measured in acre-feet. One acre-foot is about 1,230 cubic metres, roughly half an Olympic swimming pool.","f":["F129"],"vis":"Explainer card: 1 acre-ft = 1,233 m³ ≈ ½ Olympic pool (simple pool icon half filled). Unit card also: MGD = million gallons per day"},
+   {"vo":"The second source is the sea. A desalination plant run by the Gwadar Port Authority is designed to produce 1.2 million gallons a day.","f":["F89"],"vis":"Photo s51_1 (RO membrane racks), lateral slide. Lower-third: GPA DESALINATION PLANT · 1.2 MGD design"},
+   {"vo":"The third is a set of wells at Suntsar, which supply about 0.3 million gallons a day to nearby villages and Jiwani.","f":["F103"],"vis":"Map: Suntsar wells marker, line to Jiwani"},
+   {"vo":"","f":[],"vis":"Supply-chain diagram (Mermaid-rendered, restyled): Rain → Dams → Pipeline → Chawad Dagar → City tanks → Homes; Sea → Desal plant → City; Wells → Jiwani; Mirani → (no pipe) → Tankers. Failure points in red: dry dams, idle plants, missing pipeline","hold":6}
+  ]},
+  {"id":"S05","section":"3b Mirani","lines":[
+   {"vo":"Then there is Mirani Dam, near Turbat. At 302,000 acre-feet, it is by far the largest reservoir in the region, and it is about half full.","f":["F43","F44"],"vis":"Photo s28_1 (Mirani spillway), push-in; map inset with Mirani far inland"},
+   {"vo":"No pipeline links it to Gwadar. In an emergency, its water can only arrive by road, in tankers.","f":["F47"],"vis":"Map: dashed red gap between Mirani and Gwadar; small tanker icons crawl along road"}
+  ]},
+  {"id":"S06","section":"4 Crisis: Sep 2025","lines":[
+   {"vo":"In September 2025, the system broke down. Akra, Sawad and Belar dams had run dry.","f":["F2"],"vis":"Map: Akra, Sawad, Belar markers turn red; label DRY · SEP 2025"},
+   {"vo":"Supply to Gwadar, Jiwani and the villages around them fell to 1.87 million gallons a day.","f":["F1"],"vis":"Chart A builds: horizontal stacked bar 1.87 MGD (Shadi Kaur 1.00, desal 0.60, wells 0.27)"},
+   {"vo":"To judge whether that is enough, the brief uses two standards: a minimum of 13 gallons per person per day, about 59 litres, and an ideal of 40 gallons, about 180 litres.","f":["F15","F16","F126"],"vis":"Two icon tiles: 13 gal ≈ 59 L (minimum) / 40 gal ≈ 182 L (ideal). Footnote: brief's planning standards; WHO cites ~20 L for basic access"},
+   {"vo":"In this chart, the coloured bar is the water delivered. The first dashed line marks the minimum need, 3.51 million gallons a day. The second marks the ideal, 9.2.","f":["F17","F18"],"vis":"Chart A: x-axis 0–10 MGD; dashed lines appear at 3.51 and 9.2 with labels"},
+   {"vo":"Supply covered about a fifth of the ideal. The shortfall was 79.6 percent.","f":["F21"],"vis":"Gap between bar end and 9.2 line fills with red hatch; label SHORTFALL 79.6%"}
+  ]},
+  {"id":"S07","section":"4 Crisis: Oct 2025","lines":[
+   {"vo":"In October, emergency measures began. Tankers and water bowsers hauled about 1.4 million gallons a day from Mirani.","f":["F3"],"vis":"Chart A morphs to Oct 2025: tanker segment (1.42) grows in"},
+   {"vo":"The desalination plant was pushed to just over a million gallons a day, 84 percent of its capacity.","f":["F91"],"vis":"Desal segment grows to 1.05; callout 84% of capacity"},
+   {"vo":"Total supply doubled, to 3.77 million gallons a day.","f":["F4"],"vis":"Bar total label counts 1.87 → 3.77"}
+  ]},
+  {"id":"S08","section":"4 Crisis: monthly supply","lines":[
+   {"vo":"In February 2026, the pipeline from Shadi Kaur, idle for more than three years, was restored, and the tankers stopped.","f":["F5","F60"],"vis":"Photo s9_1 (Shadi Kaur reservoir), slow pan. Lower-third: SHADI KAUR DAM · line restored Feb 2026"},
+   {"vo":"This line shows the monthly average supply to Gwadar city, in million gallons a day.","f":[],"vis":"Chart B axes draw: x = months Oct 2025 → Dec 2026, y = 0–5 MGD"},
+   {"vo":"It starts at 2.63 in October 2025, and rises through 2026 to a peak of 4.5 in October.","f":["F9","F10"],"vis":"Line draws left to right; dot + label at Oct 2026 peak 4.50"},
+   {"vo":"Then it falls. In December, with Sawad under maintenance and Shadi Kaur carrying the load, the average was 2.95.","f":["F11"],"vis":"Final segment drops, coloured alarm red; label Dec 2026 2.95"}
+  ]},
+  {"id":"S09","section":"4 Crisis: the gap","lines":[
+   {"vo":"The city needs about 4 million gallons a day.","f":["F13"],"vis":"Chart B: horizontal demand line at 4.0, labelled CITY DEMAND"},
+   {"vo":"Measured against the ideal standard for the wider area, the gap has narrowed from 79.6 percent in September 2025 to 64 percent in December 2026.","f":["F21","F23"],"vis":"Two donut KPIs side by side: 79.6% → 64% unmet (ideal standard)"},
+   {"vo":"Even after that improvement, nearly two thirds of the ideal need goes unmet.","f":["F23"],"vis":"64% donut pulses once; others dim"}
+  ]},
+  {"id":"S10","section":"4 Crisis: dam storage","lines":[
+   {"vo":"Here is what the dams hold. Each bar is one reservoir. The pale outline is its full capacity, and the solid part is the water in it on the tenth of December.","f":[],"vis":"Chart C: horizontal bars (capacity outline, fill = available), sorted by capacity, excl. Mirani (inset note). Source line: Irrigation Dept GoB / PCRWR, 10 Dec 2026"},
+   {"vo":"Shadi Kaur, now the city's main source, holds 12,500 acre-feet, about a third of its capacity.","f":["F55","F124"],"vis":"Shadi Kaur bar highlighted; label 12,500 / 37,000 (34%)"},
+   {"vo":"Sawad is close to empty. Akra, which serves Jiwani, has 500 acre-feet left.","f":["F62","F68"],"vis":"Sawad and Akra bars highlighted red"},
+   {"vo":"Basol, near Ormara, is two-thirds full, but it supplies Ormara, not Gwadar.","f":["F78","F79"],"vis":"Basol bar highlighted teal, tag 'serves Ormara'"},
+   {"vo":"Dosi and Shinzani hold water too, but no pipeline reaches them.","f":["F80","F81"],"vis":"Dosi, Shinzani bars with 'not connected' tag"},
+   {"vo":"The Irrigation Department estimates that Shadi Kaur can keep supplying Gwadar until about February or March 2027.","f":["F57"],"vis":"Timeline strip: Dec 2026 → Mar 2027, Shadi Kaur endurance band; Sawad ends ~20 Dec"}
+  ]},
+  {"id":"S11","section":"5 Why: rain","lines":[
+   {"vo":"The first cause is a lack of rain. Gwadar normally receives about 70 millimetres between December and February, most of its rain for the whole year.","f":["F115"],"vis":"Photo s46_1 (dry Akra bed) behind stat: 70 mm · Dec–Feb normal · 78% of annual rain"},
+   {"vo":"Each bar here shows how far a month's rain fell below normal across Balochistan in 2026.","f":["F119"],"vis":"Chart D axes: months Jul–Nov; y = % departure from normal (0 at top, bars hang down)"},
+   {"vo":"It was 68 percent below in September, 80 percent in October, and 79 percent in the first twenty days of November.","f":["F119"],"vis":"Bars drop in sequence: Jul −41, Aug −12, Sep −68, Oct −80, Nov* −79; asterisk note 'Nov = 1–20 Nov'"},
+   {"vo":"The Meteorological Department has issued a drought alert, and expects this winter to be drier and warmer than usual.","f":["F116","F117"],"vis":"Card: PMD drought alert · 21 Nov 2026; outlook Dec–Feb: rain slightly below normal, >1 °C warmer"}
+  ]},
+  {"id":"S12","section":"5 Why: silt","lines":[
+   {"vo":"The second cause is silt. Floods carry sediment into reservoirs, and over time it fills the space meant for water.","f":[],"vis":"Simple cross-section diagram of a reservoir: water level line, sediment layer rising"},
+   {"vo":"Akra Dam, built in 1995, has lost much of its storage this way. Its capacity is now about 6,000 acre-feet.","f":["F70","F67"],"vis":"Photo s46_1 (Akra, dry silted bed) slow pan; lower-third: AKRA DAM · built 1995"}
+  ]},
+  {"id":"S13","section":"5 Why: idle plants","lines":[
+   {"vo":"The third is equipment that stopped working. Seven other desalination plants in the district stand idle.","f":["F127"],"vis":"Grid of 7 plant photos fades in (s64_1, s65_1, s67_3, s68_1, s69_1, s63_3, s64_3), each tagged with name"},
+   {"vo":"The plant at Karwat, built to produce 2 million gallons a day, ran for one month.","f":["F97"],"vis":"Karwat photo s64_2 enlarges, slow push; tag: KARWAT · 2 MGD · ran 1 month (2004)"},
+   {"vo":"Another closed over unpaid bills and land rent.","f":["F98"],"vis":"FWO photo s65_1; tag: FWO PLANT · 0.2 MGD"},
+   {"vo":"Two plants meant for Pasni and Jiwani never went into service. Their equipment sits in shipping containers while the National Accountability Bureau investigates.","f":["F100"],"vis":"Photos s68_2/s68_3 (equipment inside containers)"},
+   {"vo":"The main plant, run by the port authority, now produces 0.4 million gallons a day, a third of its capacity.","f":["F93"],"vis":"Chart E step chart of GPA plant output vs 1.2 capacity line: Sep 25 0.6 → Oct 25 1.006 → 5 Nov 25 halted → Dec 26 0.40"}
+  ]},
+  {"id":"S14","section":"5 Why: projects and management","lines":[
+   {"vo":"Projects have also run late. Construction of Shehzanik Dam, meant to serve Jiwani and western Gwadar, started in 2022 with a target of June 2025.","f":["F76"],"vis":"Aerial photo s11_1 (Shehzanik site), slow drift; lower-third: SHEHZANIK DAM · under construction"},
+   {"vo":"No ground investigations were done before building began, which led to design changes, and the 2022 floods forced a redesign of the spillway.","f":["F77"],"vis":"Timeline: 2022 start · 2022 floods · Jun 2025 original target (struck through) · Dec 2026 40%"},
+   {"vo":"It is now 40 percent complete, and its estimated cost has almost tripled, from 2.63 to 7.29 billion rupees.","f":["F75","F73"],"vis":"Progress bar 40%; cost bars Rs 2.63 bn → Rs 7.29 bn"},
+   {"vo":"Management has been weak too. Until recently there were no water meters, no tiered prices and no billing records.","f":["F113"],"vis":"Three crossed-out icon tiles: meter / tariff / bill"}
+  ]},
+  {"id":"S15","section":"6 Human impact","lines":[
+   {"vo":"In October 2025, the city's tanks held enough water for about 19 hours. A burst pipe or a failed pump could leave taps dry the next day.","f":["F107"],"vis":"Network schematic (redrawn from s8_1) with storage tanks; clock graphic 19 h"},
+   {"vo":"That month, residents took to the streets in protest, The Friday Times reported.","f":["F123"],"vis":"Text card, no image: 'Oct 2025 · Residents protest water shortages' — source: The Friday Times, 11 Oct 2025"},
+   {"vo":"Water from tankers costs around five rupees a gallon.","f":["F52"],"vis":"Stat tile: ~Rs 5 per gallon (tanker water, 2026)"},
+   {"vo":"Outlying villages still need new pipelines and storage tanks to receive water reliably.","f":["F130"],"vis":"Photo s115_2 (workers laying pipeline), slow push; lower-third: PIPELINE WORK · Dec 2025"}
+  ]},
+  {"id":"S16","section":"7 What is being done","lines":[
+   {"vo":"Some things have improved. In August 2025, the Gwadar Development Authority took charge of the city's water supply.","f":["F110"],"vis":"Title strip: WHAT IS CHANGING (teal). Org card: GDA takes over from PHED · Aug 2025"},
+   {"vo":"Around 16,000 homes are now connected to its new network, and billing is being introduced.","f":["F109","F113"],"vis":"Counter 0 → 16,000 house connections"},
+   {"vo":"More storage has been built. The city now holds two to three days of supply, up from 19 hours.","f":["F107"],"vis":"Bar comparison: 19 h vs 48–72 h storage cover"},
+   {"vo":"The largest step is Mirani. On the tenth of October 2026, Pakistan's Executive Committee of the National Economic Council approved a 125-kilometre pipeline from Mirani Dam to Gwadar.","f":["F49","F51"],"vis":"Map: teal pipeline draws Mirani → Gwadar (125 km label); stamp APPROVED · ECNEC · 10 OCT 2026"},
+   {"vo":"The contract has not yet been awarded.","f":["F134"],"vis":"Stamp sub-line: contract award pending"}
+  ]},
+  {"id":"S17","section":"7 What could work","lines":[
+   {"vo":"The brief lists other steps: reviving idle desalination plants, a direct pipeline to draw more water from the Suntsar wells, finishing Shehzanik Dam, and recharging Akra and Sawad.","f":["F131","F105","F75","F132"],"vis":"Four teal option cards build one by one with icons"},
+   {"vo":"It also proposes that no major new development in Gwadar should go ahead without its own sustainable water source.","f":["F133"],"vis":"Quote card (paraphrase, attributed to the brief)"},
+   {"vo":"One measure costs little: a public campaign to save water. The brief records that none has been launched.","f":["F114"],"vis":"Card: Water-saving campaign · status: not launched"}
+  ]},
+  {"id":"S18","section":"8 Close","lines":[
+   {"vo":"For now, Gwadar depends mostly on one dam, Shadi Kaur, and on winter rain that forecasters expect to be below normal.","f":["F55","F117"],"vis":"Return to Shadi Kaur photo s9_1, wide, slow pull-out; music swells"},
+   {"vo":"The city needs about 4 million gallons of water a day. In December 2026, it received less than 3.","f":["F13","F11"],"vis":"Final key number card: NEEDS 4.0 · RECEIVED 2.95 (million gallons a day, Dec 2026)"}
+  ]},
+  {"id":"S19","section":"Sources","lines":[
+   {"vo":"","f":[],"vis":"Sources card (scroll-free, 2 columns): Irrigation Dept GoB; PCRWR; Gwadar Development Authority; Pakistan Meteorological Dept (drought alert 21 Nov 2026, DJF outlook); PBS Census 2023; Planning Commission (CDWP/ECNEC); press: APP, Daily Independent, Gwadar Pro, The Friday Times, Express Tribune, Business Recorder. Note: figures as reported in a December 2026 situation brief; units in imperial gallons.","hold":8}
+  ]}
+ ]
+}
